@@ -28,6 +28,8 @@ import ChangeList from "@/components/editor/ChangeList.vue";
 import { diffTrip, revertChange, type Change } from "@/services/diff";
 import { insertIndex, type Target } from "@/services/autoPlace";
 import AutoPlaceDialog from "@/components/editor/AutoPlaceDialog.vue";
+import SlotFill from "@/components/editor/SlotFill.vue";
+import { addToSet, fillSlotBlock, openSlots, slotAccept, slotHint, tripSlots } from "@/services/slots";
 
 const route = useRoute();
 const ed = useEditorStore();
@@ -93,7 +95,7 @@ function summary(x: Block): string {
     case "stamp": return `${x.data.value} ${x.data.label}`;
     case "spacer": return `ขนาด ${x.data.size}`;
     case "image": case "decoration": return media.value.get(x.data.item.mediaId)?.caption || x.data.item.caption || (x.data.item.mediaId ? "รูป" : "(ยังไม่เลือกรูป)");
-    case "images": return `${x.data.items.length} รูป${x.data.caption ? ` · ${toText(x.data.caption)}` : ""}`;
+    case "images": { const n = x.data.items.filter(i => "mediaId" in i).length; return `${n} รูป${x.data.caption ? ` · ${toText(x.data.caption)}` : ""}`; }
     case "placeholder": return x.data.label || "ช่องรอรูป";
     case "video": return x.data.caption || (x.data.mediaId ? "คลิป" : "(ยังไม่เลือกคลิป)");
   }
@@ -264,6 +266,16 @@ async function showField(field: string) {
   setTimeout(() => el.classList.remove("field-flash"), 1600);
 }
 
+// empty photo slots: fill one straight from the phone album, right in the list
+const waitingTrip = computed(() => (b.value ? tripSlots(b.value) : []));
+function fillRow(x: Block, assets: MediaAsset[]) {
+  onMedia(assets);
+  let ok = false;
+  ed.batch(() => { ok = x.type === "placeholder" ? fillSlotBlock(x, assets) : x.type === "images" ? addToSet(x.data.items, assets) > 0 : false; });
+  if (!ok) { toast("ช่องนี้รับไฟล์ชนิดนั้นไม่ได้", true); return; }
+  ed.selected = { day: dayIndex.value, blockId: x.id };
+}
+
 // photos from the computer: dropped on the list (at the line) or pasted (after the selected block)
 const uploading = ref<{ done: number; total: number } | null>(null);
 const { over: fileOver } = useFileDrop({
@@ -405,7 +417,7 @@ onBeforeRouteLeave(async () => {
               :aria-current="i === dayIndex" @click="ed.selected = { day: i, blockId: null }"
             >
               <span class="block font-medium">Day {{ pad2(d.dayNumber) }}</span>
-              <span class="block text-xs opacity-75">{{ d.date || "ไม่ระบุวันที่" }} · {{ d.blocks.length }} ส่วน</span>
+              <span class="block text-xs opacity-75">{{ d.date || "ไม่ระบุวันที่" }} · {{ d.blocks.length }} ส่วน<template v-if="openSlots(d)"> · 📷 รอรูป {{ openSlots(d) }}</template></span>
             </button>
           </li>
         </ol>
@@ -435,16 +447,40 @@ onBeforeRouteLeave(async () => {
           <template v-else-if="fileOver">{{ fileOver.overList ? "ปล่อยเพื่อวางรูปตรงเส้นสีเขียว" : "ลากมาบนรายการเนื้อหาเพื่อเลือกตำแหน่ง (ปล่อยตรงอื่น = ต่อจากส่วนที่เลือก)" }}</template>
           <template v-else>ปล่อยเพื่อวางตรงเส้นสีเขียว · ลากไปที่ปุ่ม Day เพื่อย้ายวัน · Esc ยกเลิก</template>
         </p>
+        <div v-if="waitingTrip.length" class="mb-2 grid gap-1.5">
+          <button
+            v-for="w in waitingTrip" :key="w.field" type="button"
+            class="flex items-center gap-2 rounded-lg border-2 border-dashed border-[#d9cfbd] bg-[#fcfaf6] px-3 py-2 text-left text-sm"
+            @click="showField(w.field)"
+          >
+            <span aria-hidden="true">📷</span><span class="flex-1">{{ w.hint }}</span><span class="text-forest">เพิ่ม →</span>
+          </button>
+        </div>
         <ol ref="blockList" class="relative grid grid-cols-[minmax(0,1fr)] gap-1.5">
           <li
             v-for="(x, i) in day.blocks" :key="x.id" data-row :data-row-id="x.id"
-            class="group flex min-w-0 cursor-grab items-stretch rounded-lg border bg-white"
-            :class="[x.id === ed.selected.blockId ? 'border-forest ring-1 ring-forest' : 'border-[#ece6da]', x.type === 'event' ? 'mt-3 bg-[#f4f1ea]' : '', drag?.from === i ? 'pointer-events-none relative z-20 opacity-90 shadow-xl' : drag ? '' : 'transition']"
+            class="group flex min-w-0 cursor-grab items-stretch rounded-lg border"
+            :class="[slotHint(x) ? 'border-2 border-dashed bg-[#fcfaf6]' : 'bg-white', x.id === ed.selected.blockId ? 'border-forest ring-1 ring-forest' : slotHint(x) ? 'border-[#d9cfbd]' : 'border-[#ece6da]', x.type === 'event' ? 'mt-3 bg-[#f4f1ea]' : '', drag?.from === i ? 'pointer-events-none relative z-20 opacity-90 shadow-xl' : drag ? '' : 'transition']"
             :style="drag?.from === i ? { transform: `translateY(${drag.dy}px) rotate(-0.4deg)` } : undefined"
             @pointerdown="startDrag($event, i, false)"
           >
             <span class="flex touch-none items-center px-1.5 text-muted" title="ลากเพื่อย้าย" aria-hidden="true" @pointerdown.stop="startDrag($event, i, true)">⋮⋮</span>
-            <button class="flex min-w-0 flex-1 items-center gap-2 py-2 text-left" :aria-pressed="x.id === ed.selected.blockId" @click="select(x.id)">
+            <div v-if="slotHint(x)" class="min-w-0 flex-1 py-2">
+              <button class="flex w-full min-w-0 items-start gap-2 text-left" :aria-pressed="x.id === ed.selected.blockId" @click="select(x.id)">
+                <span class="grid h-10 w-14 shrink-0 place-items-center rounded bg-[#efe9dd] text-lg" aria-hidden="true">{{ x.type === "placeholder" && slotAccept(x.data) === "video" ? "🎬" : "📷" }}</span>
+                <span class="min-w-0 flex-1">
+                  <span class="block text-[11px] uppercase tracking-wide text-muted">ช่องรอรูป{{ x.type === "images" ? " · ชุดรูป" : "" }}</span>
+                  <span class="block text-sm leading-snug">{{ slotHint(x) }}</span>
+                </span>
+              </button>
+              <SlotFill
+                class="mt-1.5" compact :library="false" :trip-id="b.trip.id"
+                :accept="x.type === 'placeholder' ? slotAccept(x.data) : 'image'"
+                :multiple="!(x.type === 'placeholder' && slotAccept(x.data) === 'video')"
+                @filled="a => fillRow(x, a)"
+              />
+            </div>
+            <button v-else class="flex min-w-0 flex-1 items-center gap-2 py-2 text-left" :aria-pressed="x.id === ed.selected.blockId" @click="select(x.id)">
               <img v-if="thumbOf(x)" :src="thumbOf(x)" alt="" class="h-10 w-14 shrink-0 rounded object-cover">
               <span class="min-w-0 flex-1">
                 <span class="block text-[11px] uppercase tracking-wide text-muted">{{ BLOCK_LABELS[x.type] }}</span>

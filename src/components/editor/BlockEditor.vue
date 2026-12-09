@@ -8,6 +8,8 @@ import { checkSize, LAYOUT_ADVICE, autoLayout } from "@/utils/media";
 import RichText from "./RichText.vue";
 import LinesField from "./LinesField.vue";
 import MediaPicker from "@/components/admin/MediaPicker.vue";
+import SlotFill from "./SlotFill.vue";
+import { addToSet, fillSetItem, fillSlotBlock, slotAccept } from "@/services/slots";
 
 const props = defineProps<{ block: Block; media: Map<string, MediaAsset>; tripId: string }>();
 const emit = defineEmits<{ media: [MediaAsset[]] }>();
@@ -58,8 +60,17 @@ function picked(assets: MediaAsset[]) {
   if (!main.length) return;
   if ((x.type === "image" || x.type === "decoration") && t === "item") x.data.item = { ...x.data.item, mediaId: main[0].id };
   else if (x.type === "video") x.data.mediaId = main[0].id;
-  else if (x.type === "images" && t === "add") x.data.items.push(...main.map(a => ({ mediaId: a.id })));
-  else if (x.type === "images" && typeof t === "object") x.data.items.splice(t.index, 1, { mediaId: main[0].id });
+  else if (x.type === "images" && t === "add") addToSet(x.data.items, assets);
+  else if (x.type === "images" && typeof t === "object") fillSetItem(x.data.items, t.index, assets);
+}
+/** A slot filled from the album or the library becomes a photo, set or clip right here. */
+function fillSlot(assets: MediaAsset[]) {
+  emit("media", assets);
+  fillSlotBlock(b.value, assets);
+}
+function addToSetFrom(assets: MediaAsset[]) {
+  emit("media", assets);
+  if (b.value.type === "images") addToSet(b.value.data.items, assets);
 }
 function moveItem(items: SetItem[], i: number, d: number) {
   const j = i + d;
@@ -67,6 +78,7 @@ function moveItem(items: SetItem[], i: number, d: number) {
   [items[i], items[j]] = [items[j], items[i]];
 }
 const refOf = (it: SetItem) => it as MediaRef;
+const waiting = computed(() => (b.value.type === "images" ? b.value.data.items.some(isPlaceholder) : false));
 </script>
 
 <template>
@@ -128,7 +140,10 @@ const refOf = (it: SetItem) => it as MediaRef;
       <div class="flex items-center gap-3">
         <img v-if="asset(b.data.item.mediaId)" :src="thumb(asset(b.data.item.mediaId))" :alt="asset(b.data.item.mediaId)!.alt" class="h-24 w-32 rounded object-cover">
         <div v-else class="grid h-24 w-32 place-items-center rounded bg-[#efe9dd] text-xs text-muted">ยังไม่มีรูป</div>
-        <button type="button" class="btn btn-ghost" @click="openPicker('item')">{{ b.data.item.mediaId ? "เปลี่ยนรูป" : "เลือกรูป" }}</button>
+        <div class="grid gap-1.5">
+          <button type="button" class="btn btn-ghost" @click="openPicker('item')">{{ b.data.item.mediaId ? "เปลี่ยนรูป" : "เลือกรูป" }}</button>
+          <RouterLink v-if="asset(b.data.item.mediaId)" :to="{ path: '/admin/media', query: { id: b.data.item.mediaId } }" class="text-xs text-forest underline">ครอป / ตั้งจุดสำคัญของภาพ</RouterLink>
+        </div>
       </div>
       <template v-if="b.type === 'image'">
         <div class="grid grid-cols-2 gap-2">
@@ -178,19 +193,30 @@ const refOf = (it: SetItem) => it as MediaRef;
           <button type="button" class="px-1 text-danger" :aria-label="`เอารูปที่ ${i + 1} ออก`" @click="b.data.items.splice(i, 1)">✕</button>
         </li>
       </ol>
-      <div class="flex gap-2">
-        <button type="button" class="btn btn-ghost" @click="openPicker('add')">+ เพิ่มรูป</button>
+      <SlotFill :trip-id="tripId" multiple :library="false" :layout="b.data.layout" @filled="addToSetFrom" />
+      <p v-if="waiting" class="text-xs text-muted">รูปที่เลือกจะเข้าไปแทนช่องรอรูปช่องแรก · เลือกได้หลายรูปพร้อมกัน</p>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" class="btn btn-ghost" @click="openPicker('add')">+ เพิ่มจากคลัง</button>
         <button type="button" class="btn btn-ghost" @click="b.data.items.push({ placeholder: '' })">+ ช่องรอรูป</button>
       </div>
     </template>
 
     <template v-else-if="b.type === 'placeholder'">
+      <div class="grid gap-2 rounded-xl border-2 border-dashed border-[#d9cfbd] bg-[#fcfaf6] p-3">
+        <p class="hand text-lg leading-snug">{{ b.data.label || "ช่องรอรูป" }}</p>
+        <SlotFill :trip-id="tripId" :accept="slotAccept(b.data)" :multiple="slotAccept(b.data) !== 'video'" :layout="b.data.setLayout || b.data.layout" @filled="fillSlot" />
+        <p class="text-xs text-muted">
+          {{ slotAccept(b.data) === "video" ? "เลือกคลิป 1 คลิป" : b.data.setLayout && !b.data.layout ? "เลือกได้หลายรูปพร้อมกัน — จะกลายเป็นชุดรูปตรงนี้" : "1 รูป = รูปเดี่ยว · หลายรูป = ชุดรูป" }}{{ slotAccept(b.data) === "any" ? " · หรือเลือกคลิปแทนก็ได้" : "" }}
+        </p>
+      </div>
       <label class="field"><span>ป้าย (บอกว่ารอรูปอะไร)</span><input v-model="b.data.label" class="input"></label>
       <div class="grid grid-cols-2 gap-2">
-        <label class="field"><span>รูปแบบ</span><select v-model="b.data.layout" class="input"><option v-for="[v, l] in IMAGE_LAYOUTS" :key="v" :value="v">{{ l }}</option></select></label>
+        <label class="field"><span>รูปแบบ (1 รูป)</span><select v-model="b.data.layout" class="input"><option v-for="[v, l] in IMAGE_LAYOUTS" :key="v" :value="v">{{ l }}</option></select></label>
+        <label class="field"><span>รูปแบบ (หลายรูป)</span><select :value="b.data.setLayout || ''" class="input" @change="b.data.setLayout = ($event.target as HTMLSelectElement).value as never"><option v-for="[v, l] in SET_LAYOUTS" :key="v" :value="v">{{ l }}</option></select></label>
         <label class="field"><span>ตำแหน่ง</span><select v-model="b.data.position" class="input"><option v-for="[v, l] in POSITIONS" :key="v" :value="v">{{ l }}</option></select></label>
+        <label class="field"><span>รับ</span><select :value="slotAccept(b.data)" class="input" @change="b.data.accept = ($event.target as HTMLSelectElement).value as never"><option value="image">รูป</option><option value="video">วิดีโอ</option><option value="any">รูปหรือวิดีโอ</option></select></label>
       </div>
-      <p class="text-xs text-muted">ช่องรอรูปไม่แสดงบนหน้าเว็บจริง (ยกเว้นเปิดด้วย ?slots)</p>
+      <p class="text-xs text-muted">ช่องรอรูปไม่แสดงบนหน้าเว็บจริง ผู้อ่านจะไม่เห็นช่องว่าง — ไม่ใช้แล้วลบทิ้งได้เลย</p>
     </template>
 
     <template v-else-if="b.type === 'video'">
@@ -208,7 +234,7 @@ const refOf = (it: SetItem) => it as MediaRef;
     <p v-for="n in sizeNotes" :key="n" class="text-xs text-earth">⚠ {{ n }}</p>
 
     <MediaPicker
-      ref="picker" :kind="b.type === 'video' ? 'video' : 'image'" :multiple="b.type === 'images' && pickFor === 'add'"
+      ref="picker" :kind="b.type === 'video' ? 'video' : 'image'" :multiple="b.type === 'images' && pickFor !== 'item'"
       :trip-id="tripId" :layout="b.type === 'decoration' ? 'decoration' : 'layout' in b.data ? b.data.layout : ''" @pick="picked"
     />
   </div>

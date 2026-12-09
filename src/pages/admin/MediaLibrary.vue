@@ -6,6 +6,7 @@
  * descriptions, edits many at once, and sets the focal point that cropped layouts keep in frame.
  */
 import { computed, nextTick, onMounted, ref } from "vue";
+import { useRoute } from "vue-router";
 import type { MediaAsset, TripSummary } from "@/types/content";
 import { useBackend } from "@/services";
 import { useToast } from "@/composables/useToast";
@@ -25,6 +26,7 @@ const kind = ref<"" | "image" | "video">("");
 const trip = ref<string>("");
 const album = ref("");
 const sel = ref<MediaAsset | null>(null);
+const route = useRoute();
 const form = ref({ caption: "", alt: "", tags: "", album: "", tripId: "", location: "", takenDate: "", takenTime: "", camera: "", note: "" });
 const showUpload = ref(false);
 const working = ref(false);
@@ -50,7 +52,13 @@ async function load() {
   catch (e) { toast((e as Error).message, true); }
   finally { loading.value = false; }
 }
-onMounted(load);
+// "?id=…" from the trip editor: open that file's details (crop, focal point, caption)
+onMounted(async () => {
+  await load();
+  const id = route.query.id;
+  const m = typeof id === "string" ? media.value.find(x => x.id === id) : undefined;
+  if (m) { select(m); await nextTick(); document.querySelector("[data-media-detail]")?.scrollIntoView({ block: "start", behavior: "smooth" }); }
+});
 
 const byId = computed(() => new Map(media.value.map(m => [m.id, m])));
 const posters = computed(() => new Set(media.value.map(m => m.posterId).filter(Boolean)));
@@ -222,7 +230,7 @@ async function uploaded(assets: MediaAsset[]) { toast(`อัปโหลด ${a
         </form>
       </aside>
 
-      <aside v-else-if="sel" class="card h-fit p-4 lg:sticky lg:top-20" aria-label="รายละเอียดไฟล์">
+      <aside v-else-if="sel" data-media-detail class="card h-fit scroll-mt-20 p-4 lg:sticky lg:top-20" aria-label="รายละเอียดไฟล์">
         <video v-if="sel.kind === 'video'" :src="repo.mediaUrl(sel)" :poster="sel.posterId && byId.get(sel.posterId) ? repo.mediaUrl(byId.get(sel.posterId)!) : undefined" controls playsinline muted class="w-full rounded" />
         <template v-else>
           <FocusPicker v-model="focus" :src="repo.mediaUrl(sel, 1000)" :alt="sel.alt" />

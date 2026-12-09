@@ -82,7 +82,11 @@ export interface BlockDataMap {
   stamp: { value: string; label: string; sub: string };
   image: { item: MediaRef; layout: ImageLayout | ""; position: Position | ""; tone: "" | "forest" | "night"; reveal: "" | "slow"; besideCount: number; text: string[] };
   images: { items: SetItem[]; layout: SetLayout | ""; caption: string; position: Position | "" };
-  placeholder: { label: string; layout: ImageLayout | ""; position: Position | "" };
+  /**
+   * An empty slot waiting for a picture; `label` says what belongs there. Filling it turns it into an
+   * image (one photo), images (several, or when setLayout is given) or video block in the same spot.
+   */
+  placeholder: { label: string; layout: ImageLayout | ""; position: Position | ""; setLayout?: SetLayout | ""; accept?: "image" | "video" | "any" };
   video: { mediaId: string; caption: string; label: string };
   decoration: { item: MediaRef; position: "" | "left" | "right" };
 }
