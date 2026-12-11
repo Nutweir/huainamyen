@@ -67,5 +67,26 @@ export const thaiNbsp = (html: string): string => html.replace(/ ๆ/g, " ๆ")
 
 /** Links people can follow: web, phone and e-mail only (no javascript:, data:, …). */
 export const safeHref = (href: string): string => (/^(https?:\/\/|tel:|mailto:)/i.test((href || "").trim()) ? href.trim() : "");
-/** Map frames may only show Google Maps embeds. */
-export const safeMapEmbed = (src: string): string => (/^https:\/\/(www\.)?google\.com\/maps\/embed\?/i.test((src || "").trim()) ? src.trim() : "");
+/** Map frames may only show Google Maps embeds (Google's own embed link, or a map of coordinates built by mapEmbedOf). */
+export const safeMapEmbed = (src: string): string => {
+  const s = (src || "").trim();
+  return /^https:\/\/(www\.)?google\.com\/maps\/embed\?/i.test(s) || /^https:\/\/www\.google\.com\/maps\?q=-?\d+(\.\d+)?,-?\d+(\.\d+)?&z=\d+&output=embed$/.test(s) ? s : "";
+};
+/** "18.36, 98.47", or a Google Maps link that has them (…/@18.36,98.47,15z, ?q=18.36,98.47) → [lat, lng]. */
+export function coordsOf(s: string): [number, number] | null {
+  const m = (s || "").match(/(?<![\d.])(-?\d{1,2}\.\d+)\s*,\s*(-?\d{1,3}\.\d+)/);
+  if (!m) return null;
+  const [lat, lng] = [Number(m[1]), Number(m[2])];
+  return Math.abs(lat) <= 90 && Math.abs(lng) <= 180 ? [lat, lng] : null;
+}
+/**
+ * What a place's map frame shows: its embed link (on its own, or inside the <iframe> code Google gives
+ * under Share → Embed a map), otherwise a map of its coordinates. "" when neither is usable.
+ */
+export function mapEmbedOf(p: { embed: string; coordinates: string }): string {
+  const raw = (p.embed || "").match(/src\s*=\s*["']([^"']+)["']/i)?.[1]?.replace(/&amp;/g, "&") ?? p.embed;
+  const embed = safeMapEmbed(raw);
+  if (embed) return embed;
+  const c = coordsOf(p.coordinates) || coordsOf(p.embed);
+  return c ? `https://www.google.com/maps?q=${c[0]},${c[1]}&z=14&output=embed` : "";
+}

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { safeHref, safeMapEmbed, sanitizeInline, sanitizeNotes } from "@/utils/sanitize";
+import { coordsOf, mapEmbedOf, safeHref, safeMapEmbed, sanitizeInline, sanitizeNotes } from "@/utils/sanitize";
 
 describe("sanitizeInline (story text)", () => {
   it("keeps emphasis, line breaks and safe links", () => {
@@ -40,5 +40,22 @@ describe("URL guards", () => {
     expect(safeMapEmbed("https://www.google.com/maps/embed?pb=!1m18")).toBe("https://www.google.com/maps/embed?pb=!1m18");
     expect(safeMapEmbed("https://evil.example/maps/embed?x")).toBe("");
     expect(safeMapEmbed("javascript:alert(1)")).toBe("");
+  });
+});
+
+describe("maps from what people paste", () => {
+  const pb = "https://www.google.com/maps/embed?pb=!1m18!1m12";
+  it("takes the src out of Google's <iframe> code", () => {
+    expect(mapEmbedOf({ embed: `<iframe src="${pb}&amp;x=1" width="600" height="450"></iframe>`, coordinates: "" })).toBe(`${pb}&x=1`);
+  });
+  it("falls back to the coordinates, from the field or a pasted Maps link", () => {
+    expect(mapEmbedOf({ embed: "", coordinates: "18.3591, 98.4726" })).toBe("https://www.google.com/maps?q=18.3591,98.4726&z=14&output=embed");
+    expect(mapEmbedOf({ embed: "https://www.google.com/maps/place/x/@18.3591,98.4726,15z", coordinates: "" })).toContain("q=18.3591,98.4726");
+    expect(safeMapEmbed(mapEmbedOf({ embed: "", coordinates: "18.3591, 98.4726" }))).not.toBe("");
+  });
+  it("nothing usable → no frame", () => {
+    expect(mapEmbedOf({ embed: "https://maps.app.goo.gl/abc", coordinates: "" })).toBe("");
+    expect(mapEmbedOf({ embed: '<iframe src="https://evil.example/x"></iframe>', coordinates: "" })).toBe("");
+    expect(coordsOf("123.4, 98.1")).toBeNull();
   });
 });

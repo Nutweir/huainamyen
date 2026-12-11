@@ -1,7 +1,7 @@
 import { clone } from "@/utils/format";
 import type { Block, MediaAsset, MediaRef, SetItem, TripBundle, TripSummary } from "@/types/content";
 import { isPlaceholder } from "@/types/content";
-import { safeHref, safeMapEmbed, sanitizeInline, sanitizeNotes } from "@/utils/sanitize";
+import { mapEmbedOf, safeHref, sanitizeInline, sanitizeNotes } from "@/utils/sanitize";
 
 /** Every media id a bundle points at (photos, sets, decorations, clips + posters, cover, share image, ending, gallery). */
 export function referencedMedia(bundle: TripBundle): Set<string> {
@@ -38,7 +38,7 @@ export function sanitizeBundle(bundle: TripBundle): TripBundle {
   if (clean.notes) {
     clean.notes.sections = clean.notes.sections.map(s => ({ ...s, html: sanitizeNotes(s.html) }));
     clean.notes.contacts = clean.notes.contacts.map(c => ({ ...c, href: safeHref(c.href) }));
-    clean.notes.places = clean.notes.places.map(p => ({ ...p, embed: safeMapEmbed(p.embed) }));
+    clean.notes.places = clean.notes.places.map(p => ({ ...p, embed: mapEmbedOf(p) }));
   }
   return clean;
 }

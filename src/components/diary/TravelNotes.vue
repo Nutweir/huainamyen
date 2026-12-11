@@ -2,7 +2,7 @@
 /* "For anyone who wants to follow": practical notes after the story, in a field-notebook style. */
 import { computed, ref } from "vue";
 import type { TravelNotes } from "@/types/content";
-import { safeHref, safeMapEmbed, sanitizeNotes } from "@/utils/sanitize";
+import { coordsOf, mapEmbedOf, safeHref, sanitizeNotes } from "@/utils/sanitize";
 import { pad2 } from "@/utils/format";
 
 const props = defineProps<{ notes: TravelNotes }>();
@@ -14,7 +14,8 @@ const shared = computed(() => {
   const n = group.value, total = props.notes.split.reduce((s, [, a]) => s + a, 0);
   return `${props.notes.split.map(([l, a]) => `${l} ${money(a / n)}`).join(" · ")} · รวม ${money(total / n)} บาท/คน`;
 });
-const mapsLink = (coords: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(coords)}`;
+const mapsLink = (coords: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(coordsOf(coords)?.join(",") || coords)}`;
+const embed = computed(() => (current.value ? mapEmbedOf(current.value) : ""));
 </script>
 
 <template>
@@ -34,9 +35,9 @@ const mapsLink = (coords: string) => `https://www.google.com/maps/search/?api=1&
             <div class="map-tabs" role="group" aria-label="เลือกสถานที่บนแผนที่">
               <button v-for="(p, i) in notes.places" :key="p.key" type="button" :aria-pressed="i === place" @click="place = i">{{ p.name }}</button>
             </div>
-            <div class="map-frame"><iframe :src="safeMapEmbed(current.embed)" :title="`แผนที่ ${current.name}`" width="600" height="380" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" /></div>
+            <div v-if="embed" class="map-frame"><iframe :src="embed" :title="`แผนที่ ${current.name}`" width="600" height="380" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" /></div>
             <p class="map-place"><b>{{ current.name }}</b> <span>{{ current.area }}</span></p>
-            <p><a class="note-link" :href="mapsLink(current.coordinates)" target="_blank" rel="noopener">เปิดใน Google Maps ↗</a></p>
+            <p v-if="current.coordinates.trim()"><a class="note-link" :href="mapsLink(current.coordinates)" target="_blank" rel="noopener">เปิดใน Google Maps ↗</a></p>
             <p class="small">{{ notes.mapNote }}</p>
           </div>
 

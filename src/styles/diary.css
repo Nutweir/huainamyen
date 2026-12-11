@@ -145,7 +145,8 @@ body.diary::after {
 @media (min-width: 900px) {
   .cover { grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 4rem; max-width: var(--wide); margin: 0 auto; padding: 2.5rem 24px 4rem; min-height: calc(100svh - var(--nav-h)); }
   .cover-text { padding: 0; }
-  .cover-photo img { width: auto; height: min(calc(100svh - var(--nav-h) - 13rem), 720px); min-height: 360px; aspect-ratio: auto; }
+  .cover { grid-template-columns: minmax(18rem, 1fr) auto; }
+  .cover-photo img { width: auto; max-width: min(46vw, 560px); height: min(calc(100svh - var(--nav-h) - 13rem), 720px); min-height: 360px; aspect-ratio: auto; object-fit: cover; }
   .cover-meta { margin: 1.25rem 0 0; max-width: 420px; }
 }
 

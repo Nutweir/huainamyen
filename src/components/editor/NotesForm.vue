@@ -1,7 +1,8 @@
 <script setup lang="ts">
 /* Travel notes at the end of a journal: facts, sections, places, expenses and contacts. */
 import { computed } from "vue";
-import type { TravelNotes, TripBundle } from "@/types/content";
+import type { Place, TravelNotes, TripBundle } from "@/types/content";
+import { mapEmbedOf } from "@/utils/sanitize";
 
 const props = defineProps<{ bundle: TripBundle }>();
 const n = computed(() => props.bundle.notes);
@@ -15,6 +16,11 @@ const parse = (v: string) => v.split("\n").map(l => l.split(/:\s*/)).filter(p =>
 const facts = computed({ get: () => pairs(n.value?.facts || []), set: v => { n.value!.facts = parse(v); } });
 const split = computed({ get: () => pairs(n.value?.split || []), set: v => { n.value!.split = parse(v).map(([k, x]) => [k, Number(x.replace(/[^\d.]/g, "")) || 0]); } });
 const anchorOf = (kind: string) => `#${n.value?.sections.find(s => s.kind === kind)?.anchor || "notes"}`;
+/** Where this place's map will come from, said in the form. */
+function mapFrom(p: Place): "" | "embed" | "coords" {
+  const e = mapEmbedOf(p);
+  return !e ? "" : e.includes("/maps/embed?") ? "embed" : "coords";
+}
 const total = computed(() => (n.value?.expenses || []).reduce((s, e) => s + (Number(String(e.amount).replace(/[^\d.]/g, "")) || 0), 0));
 </script>
 
@@ -56,8 +62,11 @@ const total = computed(() => (n.value?.expenses || []).reduce((s, e) => s + (Num
       <div v-for="(p, i) in n.places" :key="i" class="grid gap-2 rounded-lg border border-[#ece6da] p-3 md:grid-cols-2">
         <label class="field"><span>ชื่อ</span><input v-model="p.name" class="input"></label>
         <label class="field"><span>พื้นที่</span><input v-model="p.area" class="input"></label>
-        <label class="field"><span>พิกัด</span><input v-model="p.coordinates" class="input" placeholder="17.xxxx, 98.xxxx"></label>
-        <label class="field"><span>ลิงก์ฝังแผนที่ (https://www.google.com/maps/embed?…)</span><input v-model="p.embed" class="input"></label>
+        <label class="field"><span>พิกัด (ละติจูด, ลองจิจูด)</span><input v-model="p.coordinates" class="input" placeholder="18.3591, 98.4726"></label>
+        <label class="field"><span>แผนที่จาก Google Maps (ไม่ใส่ก็ได้ ถ้ามีพิกัด)</span><input v-model="p.embed" class="input" placeholder="วางโค้ด <iframe> จาก แชร์ → ฝังแผนที่ หรือลิงก์ Google Maps"></label>
+        <p class="text-xs md:col-span-2" :class="mapFrom(p) ? 'text-forest' : 'text-danger'" role="status">
+          {{ mapFrom(p) === "embed" ? "✓ แผนที่จากโค้ดฝังของ Google Maps" : mapFrom(p) === "coords" ? "✓ แผนที่จากพิกัด" : "ยังแสดงแผนที่ไม่ได้ — ใส่พิกัด เช่น 18.3591, 98.4726 (ใน Google Maps กดค้างที่จุด แล้วคัดลอกตัวเลข) หรือวางโค้ดฝังแผนที่" }}
+        </p>
         <button type="button" class="btn btn-danger w-fit" @click="n.places.splice(i, 1)">ลบ</button>
       </div>
       <button type="button" class="btn btn-ghost w-fit" @click="n.places.push({ key: `place-${n.places.length + 1}`, name: '', area: '', coordinates: '', embed: '' })">+ เพิ่มสถานที่</button>
