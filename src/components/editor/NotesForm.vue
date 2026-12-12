@@ -1,5 +1,6 @@
 <script setup lang="ts">
 /* Travel notes at the end of a journal: facts, sections, places, expenses and contacts. */
+import { parsePairs } from "@/utils/format";
 import { computed } from "vue";
 import type { Place, TravelNotes, TripBundle } from "@/types/content";
 import { mapEmbedOf } from "@/utils/sanitize";
@@ -12,7 +13,7 @@ function create() {
   props.bundle.notes = notes;
 }
 const pairs = (list: [string, string | number][]) => list.map(([k, v]) => `${k}: ${v}`).join("\n");
-const parse = (v: string) => v.split("\n").map(l => l.split(/:\s*/)).filter(p => p[0]?.trim()).map(([k, ...r]) => [k.trim(), r.join(": ").trim()] as [string, string]);
+const parse = parsePairs;
 const facts = computed({ get: () => pairs(n.value?.facts || []), set: v => { n.value!.facts = parse(v); } });
 const split = computed({ get: () => pairs(n.value?.split || []), set: v => { n.value!.split = parse(v).map(([k, x]) => [k, Number(x.replace(/[^\d.]/g, "")) || 0]); } });
 const anchorOf = (kind: string) => `#${n.value?.sections.find(s => s.kind === kind)?.anchor || "notes"}`;

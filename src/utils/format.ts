@@ -39,3 +39,11 @@ export const isTime = (s: string): boolean => /^\d{1,2}:\d{2}$/.test(s);
 
 /** Deep copy of plain JSON content. Works on Vue reactive proxies, which structuredClone refuses. */
 export const clone = <T>(x: T): T => JSON.parse(JSON.stringify(x)) as T;
+
+/** "หัวข้อ: ค่า" lines → pairs. Only the first colon splits, so a value keeps its own colons (05:30, 22:41). */
+export const parsePairs = (text: string): [string, string][] =>
+  text.split("\n").flatMap(line => {
+    const i = line.indexOf(":");
+    const k = (i < 0 ? line : line.slice(0, i)).trim();
+    return k ? [[k, i < 0 ? "" : line.slice(i + 1).trim()] as [string, string]] : [];
+  });
