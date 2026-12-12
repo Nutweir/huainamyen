@@ -16,6 +16,13 @@ const shared = computed(() => {
 });
 const mapsLink = (coords: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(coordsOf(coords)?.join(",") || coords)}`;
 const embed = computed(() => (current.value ? mapEmbedOf(current.value) : ""));
+// places were filled in but no section is set to show the map: show it after the others, so they are never silently lost
+const sections = computed(() => {
+  const list = props.notes.sections;
+  if (!props.notes.places.length || list.some(s => s.kind === "map")) return list;
+  const anchor = list.some(s => s.anchor === "map") ? "notes-map" : "map";
+  return [...list, { anchor, title: "แผนที่", en: "Map", kind: "map" as const, html: "" }];
+});
 </script>
 
 <template>
@@ -26,7 +33,7 @@ const embed = computed(() => (current.value ? mapEmbedOf(current.value) : ""));
       <dl class="facts"><div v-for="([k, v], i) in notes.facts" :key="i"><dt>{{ k }}</dt><dd>{{ v }}</dd></div></dl>
     </header>
     <div class="notes-body flow">
-      <section v-for="(s, n) in notes.sections" :id="s.anchor" :key="s.anchor" class="note-sec" :aria-labelledby="`${s.anchor}-t`">
+      <section v-for="(s, n) in sections" :id="s.anchor" :key="s.anchor" class="note-sec" :aria-labelledby="`${s.anchor}-t`">
         <h3 :id="`${s.anchor}-t`"><span class="no">{{ pad2(n + 1) }}</span><span>{{ s.title }}<small>{{ s.en }}</small></span></h3>
         <div class="note-body">
           <div v-if="s.kind === 'html'" v-html="sanitizeNotes(s.html)" />
