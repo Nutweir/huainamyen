@@ -31,3 +31,26 @@ describe("Travel Notes map", () => {
     expect(w.findAll(".note-sec")).toHaveLength(1);
   });
 });
+
+describe("Travel Notes route drawing", () => {
+  const route = { viewBox: "0 0 10 40", d: "M1 1L9 1L9 39Z", stats: [["12.63", "กม."], ["4:46:19", "เวลาเดิน"]] as [string, string][], note: "Garmin · ไป–กลับ" };
+
+  it("draws the route and its numbers in the header", () => {
+    const w = mount(TravelNotes, { props: { notes: notes({ route }) } });
+    expect(w.find(".notes-head--route").exists()).toBe(true);
+    expect(w.find(".route path").attributes("d")).toBe(route.d);
+    expect(w.find(".route svg").attributes("aria-hidden")).toBe("true");
+    expect(w.find(".route figcaption").text()).toContain("12.63 กม.");
+    expect(w.find(".route figcaption").text()).toContain("Garmin · ไป–กลับ");
+  });
+
+  it("leaves out a route whose path is not plain numbers", () => {
+    const w = mount(TravelNotes, { props: { notes: notes({ route: { ...route, d: "M1 1\"/><script>x</script>" } }) } });
+    expect(w.find(".route").exists()).toBe(false);
+    expect(w.find(".notes-head--route").exists()).toBe(false);
+  });
+
+  it("has no route figure when the trip has none", () => {
+    expect(mount(TravelNotes, { props: { notes: notes() } }).find(".route").exists()).toBe(false);
+  });
+});

@@ -2,7 +2,7 @@
 /* "For anyone who wants to follow": practical notes after the story, in a field-notebook style. */
 import { computed, ref } from "vue";
 import type { TravelNotes } from "@/types/content";
-import { coordsOf, mapEmbedOf, notesText, safeHref, sanitizeNotes } from "@/utils/sanitize";
+import { coordsOf, mapEmbedOf, notesText, safeHref, safeRoute, sanitizeNotes } from "@/utils/sanitize";
 import { pad2 } from "@/utils/format";
 
 const props = defineProps<{ notes: TravelNotes }>();
@@ -15,6 +15,7 @@ const shared = computed(() => {
   return `${props.notes.split.map(([l, a]) => `${l} ${money(a / n)}`).join(" · ")} · รวม ${money(total / n)} บาท/คน`;
 });
 const mapsLink = (coords: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(coordsOf(coords)?.join(",") || coords)}`;
+const route = computed(() => safeRoute(props.notes.route));
 const embed = computed(() => (current.value ? mapEmbedOf(current.value) : ""));
 // places were filled in but no section is set to show the map: show it after the others, so they are never silently lost
 const sections = computed(() => {
@@ -27,9 +28,16 @@ const sections = computed(() => {
 
 <template>
   <section id="notes" class="notes" data-mood="notes" aria-labelledby="notes-t">
-    <header class="notes-head flow">
+    <header :class="['notes-head', 'flow', route && 'notes-head--route']">
       <h2 id="notes-t"><span class="kicker">Travel Notes</span>{{ notes.lede }}</h2>
       <p class="disclaimer">{{ notes.disclaimer }}</p>
+      <figure v-if="route" class="route">
+        <svg :viewBox="route.viewBox" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" :d="route.d" /></svg>
+        <figcaption>
+          <span v-for="([v, l], i) in route.stats" :key="i" class="route-stat"><b>{{ v }}</b> {{ l }}</span>
+          <small v-if="route.note">{{ route.note }}</small>
+        </figcaption>
+      </figure>
       <dl class="facts"><div v-for="([k, v], i) in notes.facts" :key="i"><dt>{{ k }}</dt><dd>{{ v }}</dd></div></dl>
     </header>
     <div class="notes-body flow">

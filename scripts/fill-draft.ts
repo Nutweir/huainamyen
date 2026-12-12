@@ -4,6 +4,7 @@
  *   npm run draft:fill -- pull mon-jong <out.json>     # the draft as it is now, read only
  *   npm run draft:fill -- apply mon-jong <plan.json>   # upload the plan's files, put them in the draft's empty slots
  *   npm run draft:fill -- v2 mon-jong <backup.json>    # Mon Jong Version 2 words into the draft (saves the draft as it was first)
+ *   npm run draft:fill -- route mon-jong <route.json>  # the walked route drawing for the Travel Notes header ({viewBox, d, stats, note})
  *
  * Signs in as the owner (asks e-mail + password, hidden; RLS applies, no service-role key). `apply`:
  *   - stops if the draft changed since `pull` (the plan says which save it was made from),
@@ -27,12 +28,12 @@ import { basename, dirname, resolve } from "node:path";
 import { JSDOM } from "jsdom";
 import { createClient } from "@supabase/supabase-js";
 import { createInterface } from "node:readline";
-import { useWindow } from "../src/utils/sanitize";
+import { safeRoute, useWindow } from "../src/utils/sanitize";
 import { SupabaseRepository } from "../src/services/supabase/SupabaseRepository";
 import { addToSet, fillSlotBlock } from "../src/services/slots";
 import { isPlaceholder } from "../src/types/content";
 import { rewriteMonJong } from "./drafts/mon-jong-v2";
-import type { MediaAsset } from "../src/types/content";
+import type { MediaAsset, TripRoute } from "../src/types/content";
 import type { PreparedImage, PreparedVideo } from "../src/services/files";
 
 function loadEnv(file: string): Record<string, string> {
@@ -76,7 +77,7 @@ const dims = (u: { width: number; height: number }, edge: number) => {
 
 async function main() {
   const [cmd, slug, file] = process.argv.slice(2);
-  if (!["pull", "apply", "v2"].includes(cmd) || !slug || !file) throw new Error("Use: npm run draft:fill -- pull|apply|v2 <slug> <file.json>");
+  if (!["pull", "apply", "v2", "route"].includes(cmd) || !slug || !file) throw new Error("Use: npm run draft:fill -- pull|apply|v2|route <slug> <file.json>");
   useWindow(new JSDOM("").window as never);
   const plan: Plan | null = cmd === "apply" ? JSON.parse(readFileSync(file, "utf8")) : null;
   if (plan && plan.slug !== slug) throw new Error(`the plan is for ${plan.slug}, not ${slug}`);
@@ -117,6 +118,16 @@ async function main() {
       const at = await repo.saveTrip(next, savedAt);
       console.log(`✓ Version 2 saved to the draft (${count(bundle)} → ${count(next)} blocks, ${next.days.flatMap(d => d.blocks).filter(b => b.type === "placeholder").length} empty slots) at ${at}`);
       console.log(`  readers still see Version 1 until you press Publish in /admin/trips/${trip.id}`);
+      return;
+    }
+
+    if (cmd === "route") {
+      const route = safeRoute(JSON.parse(readFileSync(file, "utf8")) as TripRoute);
+      if (!route || !Array.isArray(route.stats)) throw new Error(`${file} is not a route drawing ({viewBox, d, stats, note}) — nothing saved`);
+      if (!bundle.notes) throw new Error("this trip has no Travel Notes yet — nothing saved");
+      bundle.notes.route = { viewBox: route.viewBox, d: route.d, stats: route.stats.map(([v, l]) => [String(v), String(l)]), note: String(route.note || "") };
+      const at = await repo.saveTrip(bundle, savedAt);
+      console.log(`✓ route drawing saved to the Travel Notes draft at ${at} — readers see it after you publish`);
       return;
     }
 

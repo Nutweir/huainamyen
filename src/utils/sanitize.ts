@@ -52,6 +52,12 @@ export function useWindow(win: WindowLike): void {
 export const sanitizeInline = (html: string): string => String(get().sanitize(html ?? "", INLINE));
 export const sanitizeNotes = (html: string): string => String(get().sanitize(html ?? "", NOTES));
 
+/** A route drawing is kept only if its path is plain move/line/close numbers — nothing that could carry markup. */
+export function safeRoute<T extends { viewBox: string; d: string }>(r: T | undefined): T | undefined {
+  if (!r) return undefined;
+  return /^[\d.\s-]+$/.test(r.viewBox) && /^[MLZ\d.\s,-]+$/.test(r.d) && r.d.length < 200_000 ? r : undefined;
+}
+
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 /** Travel Notes text typed as plain text (no tags): blank lines → paragraphs, lines starting "- " or "• " → a list,
  *  other line breaks kept. Text that already has HTML tags is returned as it is. */

@@ -136,6 +136,18 @@ export interface TravelNotes {
   contacts: Contact[];
   /** Old anchors that should land on a section, e.g. { omkoi: "getting-there" }. */
   aliases: Record<string, string>;
+  /** The walked route traced from a GPS watch, drawn in the notes header. */
+  route?: TripRoute;
+}
+
+export interface TripRoute {
+  /** SVG viewBox and outline path (M/L/Z only) of the route line. */
+  viewBox: string;
+  d: string;
+  /** e.g. [["12.63", "กม."], ["4:46:19", "เวลาเดิน"]] */
+  stats: [string, string][];
+  /** Where the numbers come from, e.g. "Garmin · ไป–กลับ · ไม่รวมเวลาพัก". */
+  note: string;
 }
 
 export interface TripEnding {

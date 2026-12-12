@@ -38,6 +38,17 @@ const singleLayout = computed(() => (single.value && single.value.photo.asset.wi
 const caption = computed(() => sanitizeInline(props.data.caption || ""));
 const tiltFor = (i: number, p: ResolvedPhoto) => (layout.value === "memory-stack" ? p.rotation ?? preset.value.tilt![i % preset.value.tilt!.length] : p.rotation);
 const cellStyle = (i: number, p: ResolvedPhoto) => { const t = tiltFor(i, p); return t != null ? { "--tilt": `${t}deg` } : undefined; };
+// film strip: when every photo faces the same way, give all frames the shape most of them have, like a real roll
+const frame = computed(() => {
+  const ps = photos.value.map(c => c.photo.asset).filter(a => a.width > 0 && a.height > 0);
+  if (layout.value !== "film-strip" || ps.length < 2) return null;
+  const wide = ps.map(a => a.width > a.height);
+  if (wide.some(w => w !== wide[0])) return null;
+  const count = new Map<string, number>();
+  for (const a of ps) { const r = (a.width / a.height).toFixed(2); count.set(r, (count.get(r) || 0) + 1); }
+  const [ratio] = [...count].sort((x, y) => y[1] - x[1])[0];
+  return { "--frame": ratio };
+});
 const lbMeta = (p: ResolvedPhoto) => [backOfPhoto(p, props.dayDate), p.camera].filter(Boolean).join(" · ");
 </script>
 
@@ -48,7 +59,7 @@ const lbMeta = (p: ResolvedPhoto) => [backOfPhoto(p, props.dayDate), p.camera].f
     :media="media" :url="url" :srcset="srcset" :day-date="dayDate"
   />
   <figure v-else-if="cells.length" :class="['set', `set--${layout}`, `set--n${Math.min(cells.length, 4)}`, photos.length === 0 && 'set--empty', data.position && `ph--${data.position}`]" data-reveal>
-    <div v-if="layout === 'film-strip'" class="strip strip--inline" tabindex="0" role="region" :aria-label="data.caption || 'ภาพชุด'">
+    <div v-if="layout === 'film-strip'" :class="['strip', 'strip--inline', frame && 'strip--even']" :style="frame || undefined" tabindex="0" role="region" :aria-label="data.caption || 'ภาพชุด'">
       <ol>
         <li v-for="(c, i) in cells" :key="i" :class="c.kind === 'photo' ? 'set-item' : undefined">
           <div v-if="c.kind === 'slot'" class="slot"><span class="slot-label">ยังไม่ได้แปะรูป</span><span class="hand">{{ c.label }}</span></div>

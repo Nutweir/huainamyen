@@ -318,6 +318,9 @@ figcaption .hand { font-size: 1.1rem; }
 .set--film-strip { grid-column: full; width: auto; justify-self: stretch; }
 .set--film-strip .set-item img, .strip--inline .slot { width: auto; height: clamp(150px, 28vw, 220px); aspect-ratio: auto; }
 .strip--inline .slot { aspect-ratio: 4 / 5; }
+.strip--even .set-item img { aspect-ratio: var(--frame); object-fit: cover; }
+/* a short roll sits in the middle instead of stopping partway across */
+.strip.strip--inline ol { margin-inline: auto; }
 .set--film-strip figcaption { padding: 0 var(--gutter); justify-content: center; }
 /* gallery: many photos as a contact sheet */
 .set--gallery .set-grid { grid-template-columns: repeat(auto-fill, minmax(min(150px, 30%), 1fr)); gap: 6px; }
@@ -402,6 +405,18 @@ figcaption .hand { font-size: 1.1rem; }
   background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
   background-size: 28px 28px; background-position: -1px -1px; }
 .notes-head { margin-bottom: 1rem; }
+/* the walked route, traced from a GPS watch: a quiet drawing beside the header */
+.route { margin: 0; display: flex; align-items: flex-end; gap: 1rem; color: var(--accent); }
+.route svg { height: 200px; width: auto; flex: none; opacity: .85; }
+.route figcaption { display: grid; gap: .2rem; padding-bottom: .4rem; font-size: .92rem; color: var(--muted); }
+.route-stat b { font-family: var(--f-display); font-size: 1.35rem; font-weight: 500; color: var(--ink); font-variant-numeric: tabular-nums; }
+.route small { font-size: .8rem; }
+@media (min-width: 1160px) {
+  /* wide screens: the drawing stands in the margin beside the header text */
+  .notes-head--route .route { grid-column: text-end / wide-end; grid-row: 1 / span 3; align-self: start; justify-self: end; width: 180px;
+    flex-direction: column; align-items: center; text-align: center; padding-top: 1.4rem; }
+  .notes-head--route .route svg { height: 300px; }
+}
 .notes-head h2 { font-family: var(--f-display); font-size: clamp(1.45rem, 4.5vw, 2rem); line-height: 1.5; padding: 1.4rem 0 .4rem; }
 .notes-head h2 .kicker { margin-bottom: .6rem; }
 .notes-head .disclaimer { padding-bottom: 1rem; }
