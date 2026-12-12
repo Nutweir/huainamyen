@@ -19,6 +19,8 @@
  *                  { "key": "h", "kind": "existing", "id": "<media id already in the trip>", "moveOutOfSets": true } ],
  *     "slots": [ { "blockId": "<empty slot id, or a photo set with a waiting spot>", "keys": ["a", "b"] } ],
  *     "cover": "a", "ending": "b" }
+ *   A slot entry may also name a photo set that has no waiting spot, with "add": "start" | "end" — the photos join it there.
+ *   "replaceCover": true changes the cover even when one is set (the old cover stays in the library).
  */
 import { readFileSync, writeFileSync, existsSync } from "node:fs";
 import { basename, dirname, resolve } from "node:path";
@@ -60,7 +62,7 @@ interface ImageUpload { key: string; kind: "image"; main: string; variants: Reco
 interface VideoUpload { key: string; kind: "video"; file: string; poster: string | null; width: number; height: number; alt?: string; caption?: string }
 /** A photo already in this trip, put in a slot too; `moveOutOfSets` takes it out of the photo sets it is in now. */
 interface ExistingPick { key: string; kind: "existing"; id: string; moveOutOfSets?: boolean }
-interface Plan { slug: string; basedOn: string; uploads: (ImageUpload | VideoUpload | ExistingPick)[]; slots: { blockId: string; keys: string[] }[]; cover?: string | null; ending?: string | null }
+interface Plan { slug: string; basedOn: string; uploads: (ImageUpload | VideoUpload | ExistingPick)[]; slots: { blockId: string; keys: string[]; add?: "start" | "end" }[]; cover?: string | null; replaceCover?: boolean; ending?: string | null }
 
 const MIME: Record<string, string> = { heic: "image/heic", heif: "image/heif", webp: "image/webp", jpg: "image/jpeg", jpeg: "image/jpeg", png: "image/png", mp4: "video/mp4", mov: "video/quicktime" };
 function fileAt(path: string): File {
@@ -121,7 +123,7 @@ async function main() {
     if (savedAt !== plan!.basedOn) throw new Error("the draft changed since the plan was made (someone saved in /admin) — pull again; nothing uploaded");
     const blocks = new Map(bundle.days.flatMap(d => d.blocks).map(b => [b.id, b]));
     const waiting = (b: ReturnType<typeof blocks.get>) => b?.type === "placeholder" || (b?.type === "images" && b.data.items.some(isPlaceholder));
-    for (const s of plan!.slots) if (!waiting(blocks.get(s.blockId))) throw new Error(`slot ${s.blockId} is no longer empty — pull again; nothing uploaded`);
+    for (const s of plan!.slots) if (!(s.add ? blocks.get(s.blockId)?.type === "images" : waiting(blocks.get(s.blockId)))) throw new Error(`slot ${s.blockId} is no longer empty — pull again; nothing uploaded`);
     for (const u of plan!.uploads) if (u.kind === "existing" && !bundle.media.some(m => m.id === u.id)) throw new Error(`photo ${u.id} is not in this trip`);
 
     // upload, in plan order
@@ -159,9 +161,14 @@ async function main() {
     let filled = 0;
     for (const s of plan!.slots) {
       const b = blocks.get(s.blockId)!;
-      if (b.type === "images" ? addToSet(b.data.items, pick(s.keys)) > 0 : fillSlotBlock(b, pick(s.keys))) filled++;
+      if (s.add && b.type === "images") {
+        const have = new Set(b.data.items.map(i => ("mediaId" in i ? i.mediaId : "")));
+        const add = pick(s.keys).filter(a => a.kind === "image" && !have.has(a.id)).map(a => ({ mediaId: a.id }));
+        b.data.items.splice(s.add === "start" ? 0 : b.data.items.length, 0, ...add);
+        if (add.length) filled++;
+      } else if (b.type === "images" ? addToSet(b.data.items, pick(s.keys)) > 0 : fillSlotBlock(b, pick(s.keys))) filled++;
     }
-    if (plan!.cover && !bundle.trip.coverId) bundle.trip.coverId = pick([plan!.cover])[0].id;
+    if (plan!.cover && (!bundle.trip.coverId || plan!.replaceCover)) bundle.trip.coverId = pick([plan!.cover])[0].id;
     if (plan!.ending && bundle.ending && !bundle.ending.photo) bundle.ending.photo = { mediaId: pick([plan!.ending])[0].id };
     // the trip's status is left as it is: saving changes the working copy only, readers see the last published version
 
