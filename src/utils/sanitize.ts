@@ -52,6 +52,31 @@ export function useWindow(win: WindowLike): void {
 export const sanitizeInline = (html: string): string => String(get().sanitize(html ?? "", INLINE));
 export const sanitizeNotes = (html: string): string => String(get().sanitize(html ?? "", NOTES));
 
+const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+/** Travel Notes text typed as plain text (no tags): blank lines → paragraphs, lines starting "- " or "• " → a list,
+ *  other line breaks kept. Text that already has HTML tags is returned as it is. */
+export function notesText(text: string): string {
+  const t = String(text ?? "").replace(/\r\n?/g, "\n");
+  if (/<\/?[a-z][^>]*>/i.test(t)) return t;
+  const out: string[] = [];
+  for (const block of t.split(/\n\s*\n/)) {
+    const lines = block.split("\n").map(l => l.trim()).filter(Boolean);
+    let para: string[] = [], items: string[] = [];
+    const flush = () => {
+      if (para.length) out.push(`<p>${para.map(esc).join("<br>")}</p>`);
+      if (items.length) out.push(`<ul>${items.map(i => `<li>${esc(i)}</li>`).join("")}</ul>`);
+      para = []; items = [];
+    };
+    for (const l of lines) {
+      const m = /^[-•*]\s+(.*)$/.exec(l);
+      if (m) { if (para.length) flush(); items.push(m[1]); }
+      else { if (items.length) flush(); para.push(l); }
+    }
+    flush();
+  }
+  return out.join("");
+}
+
 /** Plain text (for alt, titles, meta tags). */
 export function toText(html: string): string {
   return sanitizeInline(html).replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "")

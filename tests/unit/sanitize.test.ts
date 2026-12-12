@@ -59,3 +59,19 @@ describe("maps from what people paste", () => {
     expect(coordsOf("123.4, 98.1")).toBeNull();
   });
 });
+
+describe("notesText", () => {
+  it("turns plain text into paragraphs and a list", async () => {
+    const { notesText } = await import("@/utils/sanitize");
+    const html = notesText("ควรเตรียม\n\n- เต็นท์\n- ถุงนอน <0°C>\n\nสำหรับผม\nบรรทัดสอง");
+    expect(html).toBe("<p>ควรเตรียม</p><ul><li>เต็นท์</li><li>ถุงนอน &lt;0°C&gt;</li></ul><p>สำหรับผม<br>บรรทัดสอง</p>");
+  });
+  it("splits a list that follows a line with no blank line", async () => {
+    const { notesText } = await import("@/utils/sanitize");
+    expect(notesText("ของที่ต้องมี:\n- ไฟฉาย")).toBe("<p>ของที่ต้องมี:</p><ul><li>ไฟฉาย</li></ul>");
+  });
+  it("leaves text that is already HTML alone", async () => {
+    const { notesText } = await import("@/utils/sanitize");
+    expect(notesText("<p>a</p>\n- b")).toBe("<p>a</p>\n- b");
+  });
+});

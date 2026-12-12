@@ -2,7 +2,7 @@
 /* "For anyone who wants to follow": practical notes after the story, in a field-notebook style. */
 import { computed, ref } from "vue";
 import type { TravelNotes } from "@/types/content";
-import { coordsOf, mapEmbedOf, safeHref, sanitizeNotes } from "@/utils/sanitize";
+import { coordsOf, mapEmbedOf, notesText, safeHref, sanitizeNotes } from "@/utils/sanitize";
 import { pad2 } from "@/utils/format";
 
 const props = defineProps<{ notes: TravelNotes }>();
@@ -36,7 +36,7 @@ const sections = computed(() => {
       <section v-for="(s, n) in sections" :id="s.anchor" :key="s.anchor" class="note-sec" :aria-labelledby="`${s.anchor}-t`">
         <h3 :id="`${s.anchor}-t`"><span class="no">{{ pad2(n + 1) }}</span><span>{{ s.title }}<small>{{ s.en }}</small></span></h3>
         <div class="note-body">
-          <div v-if="s.kind === 'html'" v-html="sanitizeNotes(s.html)" />
+          <div v-if="s.kind === 'html'" v-html="sanitizeNotes(notesText(s.html))" />
 
           <div v-else-if="s.kind === 'map' && current" class="map">
             <div class="map-tabs" role="group" aria-label="เลือกสถานที่บนแผนที่">
