@@ -18,7 +18,7 @@ const items = computed(() => shopItems(props.shop));
       </header>
       <ul class="shop-list">
         <li v-for="(it, i) in items" :key="i" class="shop-item">
-          <a :href="safeShopUrl(it.url)" target="_blank" rel="sponsored nofollow noopener noreferrer" class="shop-link">
+          <a :href="safeShopUrl(it.url)" target="_blank" rel="sponsored nofollow noopener noreferrer" class="shop-link" :title="it.name">
             <span class="shop-ph">
               <img v-if="it.image" :src="url(it.image, 500)" :alt="it.image.alt || it.name" loading="lazy" decoding="async" :style="it.image.focus ? { objectPosition: it.image.focus } : undefined">
               <span v-else class="shop-ph-empty" aria-hidden="true">🛒</span>

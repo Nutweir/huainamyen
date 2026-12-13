@@ -667,7 +667,8 @@ body.diary .about-story p.f-hand { font-family: var(--f-hand); color: var(--hand
 .shop-ph img { width: 100%; height: 100%; object-fit: cover; }
 .shop-ph-empty { display: grid; place-items: center; height: 100%; font-size: 2.4rem; opacity: .45; }
 .shop-body { display: flex; flex-direction: column; gap: .35rem; flex: 1; padding: .85rem .95rem 1rem; }
-.shop-name { font-weight: 600; line-height: 1.5; }
+/* long Shopee titles: two lines, the full name stays in the tooltip and for screen readers */
+.shop-name { font-weight: 600; line-height: 1.5; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
 .shop-note { font-size: .9rem; color: var(--muted); line-height: 1.6; }
 .shop-foot { margin-top: auto; padding-top: .5rem; display: flex; align-items: baseline; justify-content: space-between; gap: .5rem; flex-wrap: wrap; }
 .shop-price { font-family: var(--f-display); font-size: 1.1rem; font-variant-numeric: tabular-nums; }
