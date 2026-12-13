@@ -1,6 +1,6 @@
 <script setup lang="ts">
 /* Several photos arranged together: two-column, collage, memory-stack, film-strip or gallery. */
-import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
+import { computed, ref, watch } from "vue";
 import type { BlockDataMap, MediaAsset, MediaRef, SetLayout } from "@/types/content";
 import { isPlaceholder } from "@/types/content";
 import { SET_PRESETS, autoSetLayout, backOfPhoto, resolvePhoto, type ResolvedPhoto } from "@/utils/media";
@@ -38,29 +38,48 @@ const singleLayout = computed(() => (single.value && single.value.photo.asset.wi
 const caption = computed(() => sanitizeInline(props.data.caption || ""));
 const tiltFor = (i: number, p: ResolvedPhoto) => (layout.value === "memory-stack" ? p.rotation ?? preset.value.tilt![i % preset.value.tilt!.length] : p.rotation);
 
-/* memory-stack: the prints can be shuffled (a button, or by themselves every few seconds while on screen).
-   Each print takes the place of a "spot" in the pile; shuffling sends the top print to the bottom. */
+/* memory-stack: a pile of prints you shuffle like cards. Grab any print (mouse or finger, sideways on
+   a phone so the page still scrolls) and toss it: past a short distance it goes to the bottom of the pile,
+   otherwise it springs back. A plain click still opens the photo; the button shuffles from the keyboard. */
 const SPOTS = [[-24, 0], [22, 9], [-2, 20], [12, 30], [-14, 14], [18, 24]];
 const order = ref<number[]>([]);
 watch(() => cells.value.length, n => { order.value = Array.from({ length: n }, (_, i) => i); }, { immediate: true });
 const stack = computed(() => layout.value === "memory-stack" && cells.value.length > 1);
-function shuffle() { const o = order.value; if (o.length > 1) order.value = [o[o.length - 1], ...o.slice(0, -1)]; }
+const toBottom = (i: number) => { order.value = [i, ...order.value.filter(x => x !== i)]; };
+function shuffle() { const o = order.value; if (o.length > 1) toBottom(o[o.length - 1]); }
+const drag = ref<{ i: number; id: number; x0: number; y0: number; x: number; y: number; lift: boolean } | null>(null);
+let moved = false;
+const TOSS = 70;
+function grab(e: PointerEvent, i: number) {
+  if (!stack.value || e.button !== 0) return;
+  moved = false;
+  drag.value = { i, id: e.pointerId, x0: e.clientX, y0: e.clientY, x: 0, y: 0, lift: false };
+}
+function pull(e: PointerEvent) {
+  const d = drag.value;
+  if (!d || e.pointerId !== d.id) return;
+  d.x = e.clientX - d.x0; d.y = e.clientY - d.y0;
+  if (!d.lift && Math.hypot(d.x, d.y) > 6) { d.lift = true; moved = true; (e.currentTarget as HTMLElement).setPointerCapture?.(d.id); }
+}
+function drop(e: PointerEvent) {
+  const d = drag.value;
+  if (!d || e.pointerId !== d.id) return;
+  if (d.lift && Math.hypot(d.x, d.y) > TOSS) toBottom(d.i);
+  drag.value = null;
+}
+// a drag ends with a click on the photo: don't open it
+function swallow(e: MouseEvent) { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }
 const cellStyle = (i: number, p: ResolvedPhoto) => {
   if (!stack.value) { const t = tiltFor(i, p); return t != null ? { "--tilt": `${t}deg` } : undefined; }
   const spot = order.value.indexOf(i);
   const [dx, dy] = SPOTS[spot % SPOTS.length];
-  return { "--tilt": `${tiltFor(spot, p) ?? 0}deg`, "--dx": `${dx}%`, "--dy": `${dy}%`, zIndex: spot + 1 };
+  const d = drag.value?.i === i && drag.value.lift ? drag.value : null;
+  return {
+    "--tilt": `${tiltFor(spot, p) ?? 0}deg`, "--dx": `${dx}%`, "--dy": `${dy}%`,
+    ...(d ? { "--gx": `${d.x}px`, "--gy": `${d.y}px`, "--gr": `${d.x / 18}deg` } : {}),
+    zIndex: d ? 50 : spot + 1,
+  };
 };
-const root = ref<HTMLElement | null>(null);
-let timer = 0, io: IntersectionObserver | null = null, inView = false, held = false;
-onMounted(() => {
-  if (!stack.value || !root.value || matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
-  io = new IntersectionObserver(([e]) => { inView = e.isIntersecting; });
-  io.observe(root.value);
-  timer = window.setInterval(() => { if (inView && !held && !document.hidden && !document.querySelector("dialog[open]")) shuffle(); }, 4200);
-});
-onBeforeUnmount(() => { clearInterval(timer); io?.disconnect(); });
-const hold = (v: boolean) => { held = v; };
 // film strip with three or more photos drifts on its own and loops (useDiaryBehaviour.roll); copies make the loop seamless
 const copies = computed(() => (layout.value === "film-strip" && photos.value.length >= 3 && cells.value.length === photos.value.length ? 2 : 0));
 // film strip: when every photo faces the same way, give all frames the shape most of them have, like a real roll
@@ -83,7 +102,7 @@ const lbMeta = (p: ResolvedPhoto) => [backOfPhoto(p, props.dayDate), p.camera].f
     :data="{ item: { ...single.ref, ...(data.caption ? { caption: data.caption } : {}) }, layout: singleLayout, position: '', tone: '', reveal: '', besideCount: 3, text: [] }"
     :media="media" :url="url" :srcset="srcset" :day-date="dayDate"
   />
-  <figure v-else-if="cells.length" ref="root" :class="['set', `set--${layout}`, `set--n${Math.min(cells.length, 4)}`, photos.length === 0 && 'set--empty', data.position && `ph--${data.position}`]" data-reveal>
+  <figure v-else-if="cells.length" :class="['set', `set--${layout}`, `set--n${Math.min(cells.length, 4)}`, photos.length === 0 && 'set--empty', data.position && `ph--${data.position}`]" data-reveal>
     <div v-if="layout === 'film-strip'" :class="['strip', 'strip--inline', frame && 'strip--even']" :data-copies="copies || undefined" :style="frame || undefined" tabindex="0" role="region" :aria-label="data.caption || 'ภาพชุด'">
       <ol>
         <li v-for="(c, i) in cells" :key="i" :class="c.kind === 'photo' ? 'set-item' : undefined">
@@ -97,16 +116,19 @@ const lbMeta = (p: ResolvedPhoto) => [backOfPhoto(p, props.dayDate), p.camera].f
         </template>
       </ol>
     </div>
-    <div v-else class="set-grid" @pointerenter="hold(true)" @pointerleave="hold(false)" @focusin="hold(true)" @focusout="hold(false)">
+    <div v-else class="set-grid" @click.capture="swallow">
       <template v-for="(c, i) in cells" :key="i">
         <div v-if="c.kind === 'slot'" class="slot"><span class="slot-label">ยังไม่ได้แปะรูป</span><span class="hand">{{ c.label }}</span></div>
-        <div v-else class="set-item" :style="cellStyle(i, c.photo)">
+        <div
+          v-else :class="['set-item', drag?.i === i && drag.lift && 'is-held']" :style="cellStyle(i, c.photo)"
+          @pointerdown="grab($event, i)" @pointermove="pull" @pointerup="drop" @pointercancel="drag = null" @dragstart.prevent
+        >
           <PhotoCell :photo="c.photo" :url="url" :srcset="srcset" :sizes="preset.sizes" :meta="lbMeta(c.photo)" />
           <span v-if="layout === 'two-column' && c.photo.caption" class="set-cap" v-html="sanitizeInline(c.photo.caption)" />
         </div>
       </template>
     </div>
-    <button v-if="stack" type="button" class="stack-shuffle" @click="shuffle">สับรูป ↻</button>
+    <button v-if="stack" type="button" class="stack-shuffle" @click="shuffle">ลากรูปเพื่อสับ · หรือกดที่นี่ ↻</button>
     <figcaption v-if="caption" class="hand" v-html="caption" />
   </figure>
 </template>

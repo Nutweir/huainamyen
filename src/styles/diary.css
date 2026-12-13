@@ -347,7 +347,9 @@ figcaption .hand { font-size: 1.1rem; }
 /* memory-stack: prints dropped on top of each other */
 .set--memory-stack { width: min(100%, 520px); }
 .set--memory-stack .set-grid { grid-template-columns: 1fr; grid-template-areas: "s"; padding: 4% 0 18%; }
-.set--memory-stack .set-item { grid-area: s; justify-self: center; width: 56%; background: var(--polaroid); padding: 8px 8px 24px; box-shadow: 0 1px 2px rgb(0 0 0 / .14), 0 12px 26px -14px rgb(0 0 0 / .4); transform: translate(var(--dx, 0), var(--dy, 0)) rotate(var(--tilt, 0deg)); transition: transform .9s var(--ease), box-shadow .9s var(--ease); }
+.set--memory-stack .set-item { grid-area: s; justify-self: center; width: 56%; background: var(--polaroid); padding: 8px 8px 24px; box-shadow: 0 1px 2px rgb(0 0 0 / .14), 0 12px 26px -14px rgb(0 0 0 / .4); transform: translate(calc(var(--dx, 0%) + var(--gx, 0px)), calc(var(--dy, 0%) + var(--gy, 0px))) rotate(calc(var(--tilt, 0deg) + var(--gr, 0deg))); transition: transform .55s var(--ease), box-shadow .55s var(--ease); cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.set--memory-stack .set-item img { -webkit-user-drag: none; }
+.set--memory-stack .set-item.is-held { transition: none; cursor: grabbing; box-shadow: 0 2px 4px rgb(0 0 0 / .18), 0 26px 40px -18px rgb(0 0 0 / .55); }
 .stack-shuffle { display: block; margin: -.5rem auto 0; padding: .35rem .9rem; border: 1px solid var(--rule); border-radius: 999px; background: none; color: var(--muted); font: inherit; font-size: .85rem; letter-spacing: .04em; cursor: pointer; }
 .stack-shuffle:hover { color: var(--ink); border-color: currentColor; }
 .set--memory-stack .set-item:nth-child(1) { --dx: -24%; }
@@ -355,7 +357,7 @@ figcaption .hand { font-size: 1.1rem; }
 .set--memory-stack .set-item:nth-child(3) { --dx: -2%; --dy: 20%; }
 .set--memory-stack .set-item:nth-child(4) { --dx: 12%; --dy: 30%; }
 .set--memory-stack.set--n4 .set-grid { padding-bottom: 28%; }
-.set--memory-stack .set-item:is(:hover, :focus-within) { z-index: 20 !important; }
+.set--memory-stack .set-item:focus-within { z-index: 40 !important; }
 /* film-strip: a short roll inside the story (the trip roll is separate) */
 .set--film-strip { grid-column: full; width: auto; justify-self: stretch; }
 .set--film-strip .set-item img, .strip--inline .slot { width: auto; height: clamp(150px, 28vw, 220px); aspect-ratio: auto; }
