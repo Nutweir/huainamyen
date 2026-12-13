@@ -61,7 +61,7 @@ async function askCredentials(): Promise<{ email: string; password: string }> {
   } finally { rl.close(); }
 }
 
-interface ImageUpload { key: string; kind: "image"; main: string; variants: Record<string, string>; original: string; width: number; height: number; taken: { date: string; time: string } | null; alt?: string; caption?: string }
+interface ImageUpload { key: string; kind: "image"; main: string; variants: Record<string, string>; original: string; width: number; height: number; taken: { date: string; time: string } | null; alt?: string; caption?: string; focus?: string }
 interface VideoUpload { key: string; kind: "video"; file: string; poster: string | null; width: number; height: number; alt?: string; caption?: string }
 /** A photo already in this trip, put in a slot too; `moveOutOfSets` takes it out of the photo sets it is in now. */
 interface ExistingPick { key: string; kind: "existing"; id: string; moveOutOfSets?: boolean }
@@ -133,7 +133,10 @@ async function main() {
       return;
     }
 
-    if (savedAt !== plan!.basedOn) throw new Error("the draft changed since the plan was made (someone saved in /admin) — pull again; nothing uploaded");
+    // "latest" is only for a plan that fills nothing (e.g. a cover change): there are no slots that could have moved
+    const coverOnly = !plan!.slots.length && !(plan!.newSets || []).length;
+    if (plan!.basedOn === "latest" && !coverOnly) throw new Error('"basedOn": "latest" works only for a plan with no slots or new sets — pull and use savedAt');
+    if (plan!.basedOn !== "latest" && savedAt !== plan!.basedOn) throw new Error("the draft changed since the plan was made (someone saved in /admin) — pull again; nothing uploaded");
     const blocks = new Map(bundle.days.flatMap(d => d.blocks).map(b => [b.id, b]));
     const waiting = (b: ReturnType<typeof blocks.get>) => b?.type === "placeholder" || (b?.type === "images" && b.data.items.some(isPlaceholder));
     for (const s of plan!.slots) if (!(s.add ? blocks.get(s.blockId)?.type === "images" : waiting(blocks.get(s.blockId)))) throw new Error(`slot ${s.blockId} is no longer empty — pull again; nothing uploaded`);
@@ -149,7 +152,7 @@ async function main() {
         if (u.moveOutOfSets) for (const b of blocks.values()) if (b.type === "images") b.data.items = b.data.items.filter(i => isPlaceholder(i) || i.mediaId !== u.id);
         continue;
       }
-      const meta: Partial<MediaAsset> = { tripId: bundle.trip.id, alt: u.alt || "", caption: u.caption || "" };
+      const meta: Partial<MediaAsset> = { tripId: bundle.trip.id, alt: u.alt || "", caption: u.caption || "", ...(u.kind === "image" && u.focus ? { focus: u.focus } : {}) };
       let assets: MediaAsset[];
       if (u.kind === "image") {
         const prepared: PreparedImage = {
