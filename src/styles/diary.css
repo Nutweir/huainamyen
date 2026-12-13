@@ -282,7 +282,9 @@ figcaption .hand { font-size: 1.1rem; }
 
 .ph--wide { grid-column: wide; }
 .ph--wide img { aspect-ratio: 3 / 2; object-fit: cover; }
-.ph--inline img { width: auto; max-width: 100%; max-height: 85svh; margin-inline: auto; }
+/* a tall photo is held to the screen height; the frame takes the photo's width so the date sits under its edge */
+.ph--inline { justify-self: center; width: min(100%, calc(85svh / var(--r, .01))); }
+.ph--inline img { width: 100%; }
 .ph--portrait { grid-column: wide; justify-self: center; width: min(100%, var(--w, 460px)); }
 
 /* polaroid: a print tucked into the page, used sparingly */
