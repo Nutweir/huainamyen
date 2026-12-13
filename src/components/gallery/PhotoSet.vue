@@ -128,7 +128,10 @@ const lbMeta = (p: ResolvedPhoto) => [backOfPhoto(p, props.dayDate), p.camera].f
         </div>
       </template>
     </div>
-    <button v-if="stack" type="button" class="stack-shuffle" @click="shuffle">ลากรูปเพื่อสับ · หรือกดที่นี่ ↻</button>
+    <template v-if="stack">
+      <p class="stack-hint" aria-hidden="true"><span class="stack-hint-mouse">ลากรูปออกเพื่อสับ</span><span class="stack-hint-touch">ปัดรูปซ้าย–ขวาเพื่อสับ</span></p>
+      <button type="button" class="stack-shuffle" @click="shuffle">สับรูป ↻</button>
+    </template>
     <figcaption v-if="caption" class="hand" v-html="caption" />
   </figure>
 </template>
