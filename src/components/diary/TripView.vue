@@ -54,6 +54,7 @@ onBeforeUnmount(() => removeEventListener("hashchange", jumpToHash));
 
 <template>
   <div ref="root" class="trip-view">
+    <div class="sky" aria-hidden="true"><span class="sky-glow" /><span class="sky-stars" /><span class="sky-shade" /></div>
     <TopBar :title="bundle.trip.title" :days="bundle.days.map(d => d.dayNumber)" :has-notes="!!bundle.notes" :back-to="backTo" />
     <main id="journal" tabindex="-1">
       <article class="journal">

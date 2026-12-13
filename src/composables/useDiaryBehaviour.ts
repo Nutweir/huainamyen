@@ -23,9 +23,23 @@ export function useDiaryBehaviour() {
       timer = window.setTimeout(() => { meta!.content = getComputedStyle(document.body).getPropertyValue("--page").trim() || "#f6f1e7"; }, reducedMotion() ? 0 : 1700);
     };
     set(sections[0].dataset.mood || "morning");
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) set((e.target as HTMLElement).dataset.mood || "morning"); }), { rootMargin: "-50% 0px -50% 0px" });
+    let current: HTMLElement = sections[0];
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { current = e.target as HTMLElement; set(current.dataset.mood || "morning"); onScroll(); }
+    }), { rootMargin: "-50% 0px -50% 0px" });
     sections.forEach(s => io.observe(s));
-    cleanups.push(() => { io.disconnect(); clearTimeout(timer); });
+    // how far the reader is into the current part of the day: the sky's light rises with it
+    let ticking = false;
+    const rise = () => {
+      ticking = false;
+      const r = current.getBoundingClientRect();
+      const p = Math.min(1, Math.max(0, (innerHeight * 0.5 - r.top) / Math.max(r.height, 1)));
+      document.body.style.setProperty("--rise", p.toFixed(3));
+    };
+    const onScroll = () => { if (!ticking) { ticking = true; requestAnimationFrame(rise); } };
+    addEventListener("scroll", onScroll, { passive: true });
+    rise();
+    cleanups.push(() => { io.disconnect(); clearTimeout(timer); removeEventListener("scroll", onScroll); document.body.style.removeProperty("--rise"); });
   }
 
   function progress(bar: HTMLElement | null, links: HTMLAnchorElement[]) {
@@ -52,6 +66,8 @@ export function useDiaryBehaviour() {
     document.documentElement.classList.add("motion");
     const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px", threshold: 0.12 });
     root.querySelectorAll("[data-reveal]").forEach(el => io.observe(el));
+    // words arrive as you reach them: paragraphs, thoughts, chapter openers, moment headings
+    root.querySelectorAll(".event > p, .event > .thought, .event > .mark, .event-head, .chapter-open > *").forEach(el => { el.classList.add("rv"); io.observe(el); });
     cleanups.push(() => { io.disconnect(); document.documentElement.classList.remove("motion"); });
   }
 

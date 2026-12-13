@@ -19,6 +19,11 @@ const props = defineProps<{
 }>();
 const html = (s: string) => thaiNbsp(sanitizeInline(s));
 const b = computed(() => props.block);
+/** "Chapter 06 · Walking on the Whale" or "Day 02 · Chasing the First Light" → a chapter opener. */
+const chapterOf = (t: string) => {
+  const m = /^\s*(Chapter|Day|Part|บทที่)\s+(\d{1,2})\s*[·•:—-]\s*(.+)$/i.exec(t || "");
+  return m ? { word: m[1], no: m[2].padStart(2, "0"), title: m[3].trim() } : null;
+};
 </script>
 
 <template>
@@ -39,6 +44,9 @@ const b = computed(() => props.block);
     <p v-for="(l, i) in b.data.lines" :key="i" class="hand">{{ l }}</p>
   </div>
   <p v-else-if="b.type === 'pause'" class="pause">{{ b.data.text }}</p>
+  <p v-else-if="b.type === 'mark' && chapterOf(b.data.text)" class="mark mark--chapter">
+    <template v-if="!/^day$/i.test(chapterOf(b.data.text)!.word)"><span class="mark-word">{{ chapterOf(b.data.text)!.word }}</span><span class="mark-no">{{ chapterOf(b.data.text)!.no }}</span></template><span class="mark-title">{{ chapterOf(b.data.text)!.title }}</span>
+  </p>
   <p v-else-if="b.type === 'mark'" class="mark">{{ b.data.text }}</p>
   <div v-else-if="b.type === 'spacer'" :class="['spacer', `spacer--${b.data.size}`]" aria-hidden="true" />
   <p v-else-if="b.type === 'stamp'" class="stamp" :aria-label="`${b.data.value} ${b.data.label} ${b.data.sub}`">
