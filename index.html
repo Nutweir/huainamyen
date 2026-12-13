@@ -6,6 +6,17 @@
 <title>Journeys by Nutweir · บันทึกการเดินทาง</title>
 <meta name="description" content="บันทึกการเดินทาง ความทรงจำจากแต่ละทริป">
 <meta name="theme-color" content="#f6f1e7">
+<script>
+/* After a deploy, a page the browser kept from before asks for code files that are gone: fetch the page fresh and reload once. */
+window.__staleReload = function () {
+  try { var t = +sessionStorage.getItem("stale-reload") || 0; if (Date.now() - t < 30000) return; sessionStorage.setItem("stale-reload", String(Date.now())); } catch (e) { return; }
+  fetch(location.href, { cache: "reload" }).catch(function () {}).then(function () { location.reload(); });
+};
+addEventListener("error", function (e) {
+  var el = e.target;
+  if (el && ((el.tagName === "SCRIPT" && /\/assets\//.test(el.src)) || (el.tagName === "LINK" && el.rel === "stylesheet" && /\/assets\//.test(el.href)))) window.__staleReload();
+}, true);
+</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
