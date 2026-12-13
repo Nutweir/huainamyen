@@ -164,8 +164,8 @@ body.diary::after {
 .cover-body { display: grid; gap: 2rem; max-width: var(--wide); margin: 0 auto; padding: 2.75rem var(--gutter) 0; }
 .cover--wide .cover-meta { margin: 0; }
 .cover--text-right .cover-hero-text { text-align: right; }
-@media (max-width: 599px) {
-  /* phones: the photo is too narrow to share with the title, so the title follows it */
+@media (max-width: 899px) {
+  /* phones and small tablets: the photo is too narrow to share with the title, so the title follows it */
   .cover-hero img { height: auto; min-height: 0; aspect-ratio: 4 / 3; }
   .cover-hero::after { display: none; }
   .cover-hero-text { position: static; color: var(--ink); padding-top: 1.75rem; padding-bottom: 0; }
