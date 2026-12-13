@@ -2,7 +2,7 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import type {
   Block, ContentVersion, MediaAsset, SiteSettings, TravelNotes, Trip, TripBundle, TripDay, TripStatus, TripSummary,
 } from "@/types/content";
-import { AuthError, ConflictError, type ContentRepository } from "../repository";
+import { AuthError, ConflictError, type ContentRepository, type ViewCount } from "../repository";
 import { buildSnapshot, referencedMedia, sanitizeBundle } from "../snapshot";
 import type { PreparedImage, PreparedVideo } from "../files";
 import { clone, uid } from "@/utils/format";
@@ -82,6 +82,15 @@ export class SupabaseRepository implements ContentRepository {
     return (v?.snapshot as TripBundle) || null;
   }
 
+  async recordView(page: string, newReader: boolean, newVisitor: boolean): Promise<void> {
+    try { await this.sb.rpc("record_view", { p_page: page, p_new_reader: newReader, p_new_visitor: newVisitor }); } catch { /* counting must never break reading */ }
+  }
+  async viewStats(since: string): Promise<ViewCount[] | null> {
+    const { data, error } = await this.sb.from("page_views").select("day, page, views, readers").gte("day", since).order("day");
+    if (error && /page_views|relation|schema cache/i.test(error.message)) return null;
+    this.fail(error, "โหลดจำนวนผู้อ่าน");
+    return (data || []) as ViewCount[];
+  }
   async getSite(): Promise<SiteSettings> {
     const { data, error } = await this.sb.from("site_settings").select("value").eq("key", "site").maybeSingle();
     this.fail(error, "โหลดการตั้งค่า");

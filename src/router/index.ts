@@ -27,6 +27,7 @@ const routes: RouteRecordRaw[] = [
       { path: "trips/:id", name: "trip-editor", component: () => import("@/pages/admin/TripEditor.vue") },
       { path: "media", name: "media", component: () => import("@/pages/admin/MediaLibrary.vue") },
       { path: "about", name: "about-editor", component: () => import("@/pages/admin/AboutEditor.vue") },
+      { path: "shop", name: "shop-editor", component: () => import("@/pages/admin/ShopEditor.vue") },
       { path: "settings", name: "settings", component: () => import("@/pages/admin/SiteSettings.vue") },
     ],
   },

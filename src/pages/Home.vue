@@ -1,6 +1,7 @@
 <script setup lang="ts">
 /* "/" — Journeys by Nutweir: the latest journal first, then the shelf. */
 import { computed, onMounted, ref } from "vue";
+import { countVisit } from "@/composables/useReaderCount";
 import type { SiteSettings, TripSummary } from "@/types/content";
 import { useBackend } from "@/services";
 import JourneyShelf from "@/components/diary/JourneyShelf.vue";
@@ -12,6 +13,7 @@ const trips = ref<TripSummary[]>([]);
 const site = ref<SiteSettings | null>(null);
 const loaded = ref(false);
 onMounted(async () => {
+  countVisit("home");
   [trips.value, site.value] = await Promise.all([repo.listPublished(), repo.getSite()]);
   loaded.value = true;
 });

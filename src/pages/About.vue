@@ -6,6 +6,7 @@
  * Embedded (?embed, the admin's live preview): shows the unsaved draft the editor sends by postMessage.
  */
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
+import { countVisit } from "@/composables/useReaderCount";
 import { useRoute } from "vue-router";
 import type { SiteSettings, TripSummary } from "@/types/content";
 import { useBackend } from "@/services";
@@ -31,6 +32,7 @@ function onMessage(e: MessageEvent) {
 // in the preview, links stay put
 const stay = (e: MouseEvent) => { if ((e.target as HTMLElement).closest("a")) e.preventDefault(); };
 onMounted(async () => {
+  if (!embed) countVisit("about");
   void repo.listPublished().then(t => { trips.value = t; }).catch(() => undefined);
   if (embed) {
     addEventListener("message", onMessage);

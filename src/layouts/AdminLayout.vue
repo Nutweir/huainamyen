@@ -17,6 +17,7 @@ const nav = [
   { to: "/admin/trips", label: "ทริป" },
   { to: "/admin/media", label: "คลังรูปและวิดีโอ" },
   { to: "/admin/about", label: "เกี่ยวกับผู้เขียน" },
+  { to: "/admin/shop", label: "ปักตะกร้า" },
   { to: "/admin/settings", label: "ตั้งค่าและสำรองข้อมูล" },
 ];
 async function signOut() { await auth.signOut(); await router.replace("/admin/login"); }

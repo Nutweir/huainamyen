@@ -11,6 +11,10 @@ import DayChapter from "./DayChapter.vue";
 import TripEnding from "./TripEnding.vue";
 import FilmRoll from "./FilmRoll.vue";
 import TravelNotes from "./TravelNotes.vue";
+import ShopShelf from "./ShopShelf.vue";
+import type { ShopSettings } from "@/types/content";
+import { useBackend } from "@/services";
+import { shopItems } from "@/utils/shop";
 import Lightbox from "@/components/gallery/Lightbox.vue";
 
 const props = defineProps<{ bundle: TripBundle; showSlots?: boolean; backTo?: string; live?: boolean }>();
@@ -18,6 +22,11 @@ const bundleRef = toRef(props, "bundle");
 const { byId, url, srcset } = useMedia(bundleRef as never);
 const root = ref<HTMLElement | null>(null);
 const behaviour = useDiaryBehaviour();
+// ปักตะกร้า: the same shelf on every journey, from the site settings (shown only when it has products)
+const { repo } = useBackend();
+const shop = ref<ShopSettings | null>(null);
+const hasShop = computed(() => shopItems(shop.value).length > 0);
+onMounted(async () => { shop.value = (await repo.getSite().catch(() => null))?.shop || null; });
 const showSlots = computed(() => !!props.showSlots && props.bundle.trip.showPlaceholders);
 const firstDay = computed(() => (props.bundle.days[0] ? `day-${pad2(props.bundle.days[0].dayNumber)}` : "notes"));
 
@@ -44,7 +53,8 @@ onMounted(async () => {
   behaviour.progress(el.querySelector(".tb-progress span"), [...el.querySelectorAll<HTMLAnchorElement>(".tb-links a")]);
   if (!props.live) behaviour.reveal(el); // the live admin preview re-renders as you type: show everything at once
   behaviour.videos(el);
-  behaviour.roll(el.querySelector(".roll .strip"), el.querySelector(".roll-toggle"));
+  behaviour.roll(el.querySelector(".roll .strip"), el.querySelector<HTMLButtonElement>(".roll-toggle"));
+  el.querySelectorAll<HTMLElement>(".strip--inline[data-copies]").forEach(s => behaviour.roll(s));
   jumpToHash();
   addEventListener("hashchange", jumpToHash);
 });
@@ -55,7 +65,7 @@ onBeforeUnmount(() => removeEventListener("hashchange", jumpToHash));
 <template>
   <div ref="root" class="trip-view">
     <div class="sky" aria-hidden="true"><span class="sky-glow" /><span class="sky-stars" /><span class="sky-shade" /></div>
-    <TopBar :title="bundle.trip.title" :days="bundle.days.map(d => d.dayNumber)" :has-notes="!!bundle.notes" :back-to="backTo" />
+    <TopBar :title="bundle.trip.title" :days="bundle.days.map(d => d.dayNumber)" :has-notes="!!bundle.notes" :has-shop="hasShop" :back-to="backTo" />
     <main id="journal" tabindex="-1">
       <article class="journal">
         <TripCover :trip="bundle.trip" :first-day-id="firstDay" :mood="bundle.days[0]?.mood || 'morning'" :media="byId" :url="url" :srcset="srcset" />
@@ -64,6 +74,7 @@ onBeforeUnmount(() => removeEventListener("hashchange", jumpToHash));
       </article>
       <FilmRoll :ids="bundle.gallery" :media="byId" :url="url" :srcset="srcset" />
       <TravelNotes v-if="bundle.notes" :notes="bundle.notes" />
+      <ShopShelf v-if="shop && hasShop" :shop="shop" :url="url" />
     </main>
     <footer class="site-foot flow" data-mood="notes">
       <p v-if="bundle.notes">{{ bundle.notes.disclaimer }}</p>

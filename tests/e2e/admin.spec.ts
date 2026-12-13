@@ -323,3 +323,28 @@ test("swapping days asks first, and days out of date order can be put back with 
   await expect(page.locator('[data-day-drop="1"]')).toContainText("2026-10-04");
   await expect(page.getByRole("button", { name: "เรียงวันตามวันที่" })).toHaveCount(0);
 });
+
+test("ปักตะกร้า: products saved in admin show at the end of every journey, with a tab", async ({ page }) => {
+  await signIn(page);
+  await expect(page.getByRole("heading", { name: "ผู้อ่าน" })).toBeVisible();
+  await page.getByRole("link", { name: "ปักตะกร้า" }).first().click();
+  await expect(page.getByRole("heading", { name: "ปักตะกร้า", level: 1 })).toBeVisible();
+  await page.getByRole("button", { name: "+ เพิ่มสินค้า" }).click();
+  await page.getByLabel("ชื่อสินค้า").fill("ไฟฉายคาดหัว");
+  await page.getByLabel("ลิงก์ Shopee", { exact: true }).fill("javascript:alert(1)");
+  await expect(page.getByText("ลิงก์ต้องขึ้นต้นด้วย https://")).toBeVisible();
+  await page.getByLabel("ลิงก์ Shopee", { exact: true }).fill("https://s.shopee.co.th/test123");
+  await page.getByLabel("ราคา (ไม่ใส่ก็ได้)").fill("฿290");
+  await page.getByRole("button", { name: "บันทึก (ขึ้นเว็บทันที)" }).click();
+  await expect(page.getByText("บันทึกแล้ว — แสดงท้ายทุกทริปแล้ว")).toBeVisible();
+
+  for (const slug of ["huai-nam-yen"]) {
+    await page.goto(`journeys/${slug}`);
+    await expect(page.locator("#shop")).toBeAttached();
+    await expect(page.locator(".tb-links a[href='#shop']")).toBeAttached();
+    const link = page.locator("#shop a.shop-link");
+    await expect(link).toHaveAttribute("href", "https://s.shopee.co.th/test123");
+    await expect(link).toHaveAttribute("rel", /sponsored/);
+    await expect(link).toContainText("฿290");
+  }
+});

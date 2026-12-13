@@ -7,6 +7,7 @@ import { useBackend } from "@/services";
 import TripView from "@/components/diary/TripView.vue";
 import StatusPage from "@/components/common/StatusPage.vue";
 import { usePageMeta, siteUrl } from "@/composables/usePageMeta";
+import { countVisit } from "@/composables/useReaderCount";
 
 const route = useRoute();
 const { repo } = useBackend();
@@ -19,6 +20,7 @@ async function load(slug: string) {
   try {
     bundle.value = await repo.getPublished(slug);
     state.value = bundle.value ? "ready" : "missing";
+    if (bundle.value) countVisit(bundle.value.trip.slug);
   } catch (e) { error.value = (e as Error).message; state.value = "error"; }
 }
 watch(() => route.params.slug as string, s => load(s), { immediate: true });

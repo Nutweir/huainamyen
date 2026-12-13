@@ -238,6 +238,26 @@ export interface SiteSettings {
   facts?: [string, string][];
   /** Handwritten caption under the photo. */
   photoCaption?: string;
+  /** ปักตะกร้า: one list of products shown at the end of every journey. */
+  shop?: ShopSettings;
+}
+
+export interface ShopItem {
+  name: string;
+  /** Link to the product (Shopee affiliate link); must start with https://. */
+  url: string;
+  price?: string;
+  /** One short line, e.g. why it came along on the trip. */
+  note?: string;
+  /** A copy of the asset, since readers can't read the media table. */
+  image?: MediaAsset | null;
+}
+export interface ShopSettings {
+  title?: string;
+  intro?: string;
+  /** Small print under the list, e.g. that these are affiliate links. */
+  disclosure?: string;
+  items: ShopItem[];
 }
 
 export const isPlaceholder = (x: SetItem): x is Placeholder => "placeholder" in x;

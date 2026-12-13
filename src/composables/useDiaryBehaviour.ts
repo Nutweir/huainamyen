@@ -96,11 +96,12 @@ export function useDiaryBehaviour() {
   }
 
   /** The film roll drifts slowly and loops; pauses on hover, focus, touch, off-screen, or with its button. */
-  function roll(strip: HTMLElement | null, toggle: HTMLButtonElement | null) {
+  function roll(strip: HTMLElement | null, toggle: HTMLButtonElement | null = null) {
     const firstDup = strip?.querySelector<HTMLElement>("[data-dup]");
-    if (!strip || !firstDup || !toggle) return;
-    if (reducedMotion()) { strip.querySelectorAll("[data-dup]").forEach(li => li.remove()); return; }
-    toggle.hidden = false;
+    if (!strip || !firstDup) return;
+    if (reducedMotion()) { if (toggle) strip.querySelectorAll("[data-dup]").forEach(li => li.remove()); return; }
+    strip.classList.add("is-rolling");
+    if (toggle) toggle.hidden = false;
     const SPEED = 28;
     let pos = strip.scrollLeft, last = 0, visible = false, stopped = false, held = 0, raf = 0, touchTimer = 0;
     const loop = () => firstDup.offsetLeft - (strip.querySelector("li") as HTMLElement).offsetLeft;
@@ -125,11 +126,11 @@ export function useDiaryBehaviour() {
     strip.addEventListener("focusout", hold(-1));
     strip.addEventListener("touchstart", () => { clearTimeout(touchTimer); held = Math.max(held, 1); }, { passive: true });
     strip.addEventListener("touchend", () => { touchTimer = window.setTimeout(() => { held = 0; run(); }, 2500); }, { passive: true });
-    toggle.addEventListener("click", () => { stopped = !stopped; toggle.setAttribute("aria-pressed", String(stopped)); toggle.textContent = stopped ? "เล่นต่อ" : "หยุด"; run(); });
+    toggle?.addEventListener("click", () => { stopped = !stopped; toggle.setAttribute("aria-pressed", String(stopped)); toggle.textContent = stopped ? "เล่นต่อ" : "หยุด"; run(); });
     document.addEventListener("visibilitychange", run);
     const io = new IntersectionObserver(([e]) => { visible = e.isIntersecting; run(); });
     io.observe(strip);
-    cleanups.push(() => { io.disconnect(); cancelAnimationFrame(raf); document.removeEventListener("visibilitychange", run); });
+    cleanups.push(() => { io.disconnect(); cancelAnimationFrame(raf); document.removeEventListener("visibilitychange", run); strip.classList.remove("is-rolling"); });
   }
 
   return { moods, progress, reveal, videos, roll };

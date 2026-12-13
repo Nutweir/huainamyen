@@ -14,6 +14,8 @@ export interface ContentRepository {
   listPublished(): Promise<TripSummary[]>;
   getPublished(slug: string): Promise<TripBundle | null>;
   getSite(): Promise<SiteSettings>;
+  /** Count one visit (record_view: add-only, no personal data). Never throws. */
+  recordView(page: string, newReader: boolean, newVisitor: boolean): Promise<void>;
 
   // ── editors ──
   listTrips(): Promise<TripSummary[]>;
@@ -31,6 +33,8 @@ export interface ContentRepository {
   saveVersion(bundle: TripBundle, label: string): Promise<void>;
   saveSite(site: SiteSettings): Promise<void>;
   isSlugTaken(slug: string, exceptId?: string): Promise<boolean>;
+  /** Daily reader counts since `since` (YYYY-MM-DD); null when the counter isn't set up in the database yet. */
+  viewStats(since: string): Promise<ViewCount[] | null>;
 
   // ── media ──
   listMedia(filter?: { tripId?: string | null; q?: string }): Promise<MediaAsset[]>;
@@ -44,6 +48,9 @@ export interface ContentRepository {
   /** URL of the file (or of a smaller copy when `edge` is given and exists). Synchronous on purpose. */
   mediaUrl(asset: MediaAsset, edge?: number): string;
 }
+
+/** One page's numbers for one day (Bangkok time); page "*" is the whole site. */
+export interface ViewCount { day: string; page: string; views: number; readers: number }
 
 export class ConflictError extends Error {
   constructor(message = "บันทึกนี้ถูกแก้จากที่อื่นระหว่างนี้") { super(message); this.name = "ConflictError"; }

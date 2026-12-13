@@ -1,6 +1,6 @@
 import { openDB, type IDBPDatabase } from "idb";
 import type { ContentVersion, MediaAsset, SiteSettings, TripBundle, TripStatus, TripSummary } from "@/types/content";
-import { ConflictError, type ContentRepository } from "../repository";
+import { ConflictError, type ContentRepository, type ViewCount } from "../repository";
 import { buildSnapshot, referencedMedia, sanitizeBundle, summarize } from "../snapshot";
 import type { PreparedImage, PreparedVideo } from "../files";
 import { clone, uid } from "@/utils/format";
@@ -81,6 +81,8 @@ export class LocalRepository implements ContentRepository {
     return v ? v.snapshot : null;
   }
 
+  async recordView(): Promise<void> { /* local mode counts nothing */ }
+  async viewStats(): Promise<ViewCount[] | null> { return []; }
   async getSite(): Promise<SiteSettings> { await this.ready; return (await this.db.get("meta", "site")) as SiteSettings; }
   async saveSite(site: SiteSettings): Promise<void> { await this.ready; await this.db.put("meta", clone(site), "site"); }
 

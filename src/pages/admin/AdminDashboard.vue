@@ -7,6 +7,7 @@ import { useBackend } from "@/services";
 import { dateRange } from "@/utils/format";
 import NewTripDialog from "@/components/admin/NewTripDialog.vue";
 import StatusChip from "@/components/admin/StatusChip.vue";
+import ReaderStats from "@/components/admin/ReaderStats.vue";
 
 const { repo } = useBackend();
 const router = useRouter();
@@ -44,6 +45,8 @@ const thumb = (m: MediaAsset) => repo.mediaUrl(m.kind === "video" && m.posterId 
         <div class="card p-4"><p class="text-sm text-muted">ฉบับร่าง</p><p class="font-display text-3xl text-earth">{{ count("draft") }}</p></div>
         <div class="card p-4"><p class="text-sm text-muted">รูปและวิดีโอ</p><p class="font-display text-3xl">{{ media.length }}</p></div>
       </section>
+
+      <div class="mt-6"><ReaderStats :trips="trips" /></div>
 
       <div class="mt-6 grid gap-6 lg:grid-cols-[2fr_1fr]">
         <section class="card p-4" aria-labelledby="recent-h">

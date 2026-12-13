@@ -157,6 +157,28 @@ async function main() {
     assert((await as("anon", `select id from public.trips`)).length === 1, "republish failed");
   });
 
+  console.log("reader counts");
+  await check("anyone can add a view to a published journey, and nothing else", async () => {
+    await as("anon", `select public.record_view('published-trip', true, true)`);
+    await as("anon", `select public.record_view('published-trip', false, false)`);
+    await as("anon", `select public.record_view('draft-trip', true, true)`); // a draft: ignored
+    await as("anon", `select public.record_view('made-up', true, true)`); // not a page: ignored
+    await as("anon", `select public.record_view('home', true, false)`);
+    const rows = (await db.query(`select page, views, readers from public.page_views order by page`)).rows;
+    const got = Object.fromEntries(rows.map((r: { page: string; views: number; readers: number }) => [r.page, [r.views, r.readers]]));
+    assert(JSON.stringify(got) === JSON.stringify({ "*": [3, 1], "home": [1, 1], "published-trip": [2, 1] }), `counts ${JSON.stringify(got)}`);
+  });
+  await check("visitors cannot read, write or wipe the counts; only editors read them", async () => {
+    assert(await denied(as("anon", `select * from public.page_views`)), "anon can read counts");
+    assert(await denied(as("anon", `insert into public.page_views (day, page, views) values (current_date, 'x', 999)`)), "anon insert allowed");
+    assert(await denied(as("anon", `update public.page_views set views = 999`)), "anon update allowed");
+    assert(await denied(as("anon", `delete from public.page_views`)), "anon delete allowed");
+    assert((await as("stranger", `select * from public.page_views`)).length === 0, "a signed-in reader sees counts");
+    assert(await denied(as("stranger", `update public.page_views set views = 999`)), "reader update allowed");
+    assert((await as("owner", `select * from public.page_views`)).length === 3, "owner cannot read counts");
+    assert(await denied(as("owner", `update public.page_views set views = 999`)), "counts editable");
+  });
+
   console.log("signed-in non-editor");
   await check("a signed-in reader cannot write or read drafts", async () => {
     assert(await denied(as("stranger", `insert into public.trips (slug, title) values ('y','y')`)), "insert allowed");
