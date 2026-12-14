@@ -1,10 +1,357 @@
 {
   "kind": "journeys-backup",
   "version": 1,
-  "createdAt": "2026-12-07T00:53:52.886Z",
+  "createdAt": "2026-12-14T08:27:51.015Z",
   "scope": "published-only",
   "site": {
     "note": "",
+    "shop": {
+      "intro": "",
+      "items": [
+        {
+          "url": "https://s.shopee.co.th/AUwJHNLU8z",
+          "name": "Decathlon Waterproof Bag Ipx6 5L กระเป๋ากันน้ำ Ipx6 ขนาด 5 ลิตร",
+          "note": "",
+          "image": {
+            "id": "827ab9f4-272e-4fed-859e-11dc389cfd78",
+            "alt": "",
+            "kind": "image",
+            "mime": "image/webp",
+            "note": "",
+            "path": "2026/827ab9f4-272e-4fed-859e-11dc389cfd78/mxli6dkp.webp",
+            "tags": [],
+            "album": null,
+            "bytes": 15804,
+            "focus": null,
+            "width": 1000,
+            "camera": "",
+            "height": 1000,
+            "tripId": null,
+            "caption": "",
+            "location": "",
+            "posterId": null,
+            "variants": {
+              "500": "2026/827ab9f4-272e-4fed-859e-11dc389cfd78/mxli6dkp-500.webp"
+            },
+            "createdAt": "2026-12-13T07:09:12.604043+00:00",
+            "legacyKey": null,
+            "takenDate": null,
+            "takenTime": null,
+            "updatedAt": "2026-12-13T07:09:12.604043+00:00",
+            "originalPath": null
+          },
+          "price": ""
+        },
+        {
+          "url": "https://s.shopee.co.th/8po5IKvKYA",
+          "name": "Naturehike เต็นท์รุ่น Cloud Up Pro สำหรับ 1-3 คน",
+          "note": "",
+          "image": {
+            "id": "13b554b8-4701-46b0-965a-0910f43a5df1",
+            "alt": "",
+            "kind": "image",
+            "mime": "image/webp",
+            "note": "",
+            "path": "2026/13b554b8-4701-46b0-965a-0910f43a5df1/mxli6bvh.webp",
+            "tags": [],
+            "album": null,
+            "bytes": 121614,
+            "focus": null,
+            "width": 1024,
+            "camera": "",
+            "height": 1024,
+            "tripId": null,
+            "caption": "",
+            "location": "",
+            "posterId": null,
+            "variants": {
+              "500": "2026/13b554b8-4701-46b0-965a-0910f43a5df1/mxli6bvh-500.webp"
+            },
+            "createdAt": "2026-12-13T07:09:11.072912+00:00",
+            "legacyKey": null,
+            "takenDate": null,
+            "takenTime": null,
+            "updatedAt": "2026-12-13T07:09:11.072912+00:00",
+            "originalPath": null
+          },
+          "price": ""
+        },
+        {
+          "url": "https://s.shopee.co.th/AAJSsndouH",
+          "name": "Decathlon Inflatable Trekking Pillow Mt500 หมอนเป่าลมสำหรับการเทรคกิ้งรุ่น Mt500 - Grey",
+          "note": "",
+          "image": {
+            "id": "ee0dba0e-de53-4b9f-9fd1-4ba6d651301f",
+            "alt": "",
+            "kind": "image",
+            "mime": "image/webp",
+            "note": "",
+            "path": "2026/ee0dba0e-de53-4b9f-9fd1-4ba6d651301f/mxli7l2q.webp",
+            "tags": [],
+            "album": null,
+            "bytes": 107828,
+            "focus": null,
+            "width": 1000,
+            "camera": "",
+            "height": 1000,
+            "tripId": null,
+            "caption": "",
+            "location": "",
+            "posterId": null,
+            "variants": {
+              "500": "2026/ee0dba0e-de53-4b9f-9fd1-4ba6d651301f/mxli7l2q-500.webp"
+            },
+            "createdAt": "2026-12-13T07:10:09.193881+00:00",
+            "legacyKey": null,
+            "takenDate": null,
+            "takenTime": null,
+            "updatedAt": "2026-12-13T07:10:09.193881+00:00",
+            "originalPath": null
+          },
+          "price": ""
+        },
+        {
+          "url": "https://s.shopee.co.th/4fyWKhksd2",
+          "name": "Decathlon Swimming Microfibre Towel Size L 80 X 130 Cm ผ้าขนหนูไมโครไฟเบอร์ขนาด L 80 X 130 เซนติเมตร - Black",
+          "note": "",
+          "image": {
+            "id": "e4aa44df-1329-490f-a403-131d7399e1d9",
+            "alt": "",
+            "kind": "image",
+            "mime": "image/webp",
+            "note": "",
+            "path": "2026/e4aa44df-1329-490f-a403-131d7399e1d9/mxlibfot.webp",
+            "tags": [],
+            "album": null,
+            "bytes": 32740,
+            "focus": null,
+            "width": 1000,
+            "camera": "",
+            "height": 1000,
+            "tripId": null,
+            "caption": "",
+            "location": "",
+            "posterId": null,
+            "variants": {
+              "500": "2026/e4aa44df-1329-490f-a403-131d7399e1d9/mxlibfot-500.webp"
+            },
+            "createdAt": "2026-12-13T07:13:08.571595+00:00",
+            "legacyKey": null,
+            "takenDate": null,
+            "takenTime": null,
+            "updatedAt": "2026-12-13T07:13:08.571595+00:00",
+            "originalPath": null
+          },
+          "price": ""
+        },
+        {
+          "url": "https://s.shopee.co.th/40ipXUQG8m",
+          "name": "Xiaomi 67W Power Bank 20000",
+          "note": "",
+          "image": {
+            "id": "25119180-9f5c-469b-b779-e5c5c2dfeb7a",
+            "alt": "",
+            "kind": "image",
+            "mime": "image/webp",
+            "note": "",
+            "path": "2026/25119180-9f5c-469b-b779-e5c5c2dfeb7a/mxlibgu2.webp",
+            "tags": [],
+            "album": null,
+            "bytes": 35256,
+            "focus": null,
+            "width": 1024,
+            "camera": "",
+            "height": 1024,
+            "tripId": null,
+            "caption": "",
+            "location": "",
+            "posterId": null,
+            "variants": {
+              "500": "2026/25119180-9f5c-469b-b779-e5c5c2dfeb7a/mxlibgu2-500.webp"
+            },
+            "createdAt": "2026-12-13T07:13:10.023894+00:00",
+            "legacyKey": null,
+            "takenDate": null,
+            "takenTime": null,
+            "updatedAt": "2026-12-13T07:13:10.023894+00:00",
+            "originalPath": null
+          },
+          "price": ""
+        },
+        {
+          "url": "https://s.shopee.co.th/8VBEtlvJpQ",
+          "name": "Decathlon Battery Torchlight - 100 Lumen - Tl100 ไฟฉายแบบใช้แบตเตอรี่ความสว่าง 100 ลูเมนรุ่น Tl100 Khaki",
+          "note": "",
+          "image": {
+            "id": "5aa168eb-e4af-43a7-bcfc-58e7890c789c",
+            "alt": "",
+            "kind": "image",
+            "mime": "image/webp",
+            "note": "",
+            "path": "2026/5aa168eb-e4af-43a7-bcfc-58e7890c789c/mxlibhyx.webp",
+            "tags": [],
+            "album": null,
+            "bytes": 23292,
+            "focus": null,
+            "width": 1000,
+            "camera": "",
+            "height": 1000,
+            "tripId": null,
+            "caption": "",
+            "location": "",
+            "posterId": null,
+            "variants": {
+              "500": "2026/5aa168eb-e4af-43a7-bcfc-58e7890c789c/mxlibhyx-500.webp"
+            },
+            "createdAt": "2026-12-13T07:13:11.566483+00:00",
+            "legacyKey": null,
+            "takenDate": null,
+            "takenTime": null,
+            "updatedAt": "2026-12-13T07:13:11.566483+00:00",
+            "originalPath": null
+          },
+          "price": ""
+        },
+        {
+          "url": "https://s.shopee.co.th/4qHwX2wdY3",
+          "name": "Decathlon 50L Hiking Backpack Black - Mt100 เป้เดินป่าเทรคกิ้งขนาด 50 ลิตรรุ่น Mt100 - Black",
+          "note": "",
+          "image": {
+            "id": "d165ad6c-615e-47b9-8531-4eb1efe3fd22",
+            "alt": "",
+            "kind": "image",
+            "mime": "image/webp",
+            "note": "",
+            "path": "2026/d165ad6c-615e-47b9-8531-4eb1efe3fd22/mxlibj5w.webp",
+            "tags": [],
+            "album": null,
+            "bytes": 50162,
+            "focus": null,
+            "width": 1000,
+            "camera": "",
+            "height": 1000,
+            "tripId": null,
+            "caption": "",
+            "location": "",
+            "posterId": null,
+            "variants": {
+              "500": "2026/d165ad6c-615e-47b9-8531-4eb1efe3fd22/mxlibj5w-500.webp"
+            },
+            "createdAt": "2026-12-13T07:13:12.793279+00:00",
+            "legacyKey": null,
+            "takenDate": null,
+            "takenTime": null,
+            "updatedAt": "2026-12-13T07:13:12.793279+00:00",
+            "originalPath": null
+          },
+          "price": ""
+        },
+        {
+          "url": "https://s.shopee.co.th/BW6yTwXMk",
+          "name": "Decathlon Self-Inflating Camping Mattress Comfort ที่นอนพองลมอัตโนมัติสำหรับ 1 คน รุ่น Comfort ขนาด 65 ซม. - Blue",
+          "note": "",
+          "image": {
+            "id": "7ae21e78-2e12-4dd0-aa1c-fb4933ed1297",
+            "alt": "",
+            "kind": "image",
+            "mime": "image/webp",
+            "note": "",
+            "path": "2026/7ae21e78-2e12-4dd0-aa1c-fb4933ed1297/mxlibk18.webp",
+            "tags": [],
+            "album": null,
+            "bytes": 32356,
+            "focus": null,
+            "width": 1000,
+            "camera": "",
+            "height": 1000,
+            "tripId": null,
+            "caption": "",
+            "location": "",
+            "posterId": null,
+            "variants": {
+              "500": "2026/7ae21e78-2e12-4dd0-aa1c-fb4933ed1297/mxlibk18-500.webp"
+            },
+            "createdAt": "2026-12-13T07:13:14.125173+00:00",
+            "legacyKey": null,
+            "takenDate": null,
+            "takenTime": null,
+            "updatedAt": "2026-12-13T07:13:14.125173+00:00",
+            "originalPath": null
+          },
+          "price": ""
+        },
+        {
+          "url": "https://s.shopee.co.th/qlnlibrJU",
+          "name": "Decathlon Trekking Sleeping Bag Synthetic ถุงนอนเดินป่าบุวัสดุสังเคราะห์สำหรับสภาพอากาศ 0°C รุ่น Mt500 - Green",
+          "note": "",
+          "image": {
+            "id": "cf41191f-068d-42e0-968a-30812d6415bc",
+            "alt": "",
+            "kind": "image",
+            "mime": "image/webp",
+            "note": "",
+            "path": "2026/cf41191f-068d-42e0-968a-30812d6415bc/mxlibl9v.webp",
+            "tags": [],
+            "album": null,
+            "bytes": 16898,
+            "focus": null,
+            "width": 1000,
+            "camera": "",
+            "height": 1000,
+            "tripId": null,
+            "caption": "",
+            "location": "",
+            "posterId": null,
+            "variants": {
+              "500": "2026/cf41191f-068d-42e0-968a-30812d6415bc/mxlibl9v-500.webp"
+            },
+            "createdAt": "2026-12-13T07:13:15.6778+00:00",
+            "legacyKey": null,
+            "takenDate": null,
+            "takenTime": null,
+            "updatedAt": "2026-12-13T07:13:15.6778+00:00",
+            "originalPath": null
+          },
+          "price": ""
+        },
+        {
+          "url": "https://s.shopee.co.th/40ipXYCXo0",
+          "name": "OWLLADE กางเกง cargo baggy สำหรับผู้ชาย สีดำ ยืดได้ กันน้ำ แห้งไว ไซส์ 2T",
+          "note": "",
+          "image": {
+            "id": "9ef84193-3d96-4e7f-bc32-2a7ffa3503eb",
+            "alt": "",
+            "kind": "image",
+            "mime": "image/webp",
+            "note": "",
+            "path": "2026/9ef84193-3d96-4e7f-bc32-2a7ffa3503eb/mxlibmep.webp",
+            "tags": [],
+            "album": null,
+            "bytes": 35010,
+            "focus": null,
+            "width": 800,
+            "camera": "",
+            "height": 800,
+            "tripId": null,
+            "caption": "",
+            "location": "",
+            "posterId": null,
+            "variants": {
+              "500": "2026/9ef84193-3d96-4e7f-bc32-2a7ffa3503eb/mxlibmep-500.webp"
+            },
+            "createdAt": "2026-12-13T07:13:17.054716+00:00",
+            "legacyKey": null,
+            "takenDate": null,
+            "takenTime": null,
+            "updatedAt": "2026-12-13T07:13:17.054716+00:00",
+            "originalPath": null
+          },
+          "price": ""
+        }
+      ],
+      "title": "",
+      "disclosure": ""
+    },
     "facts": [],
     "links": [
       {
@@ -19,32 +366,32 @@
       }
     ],
     "photo": {
-      "id": "aa167747-23db-47b3-8170-50a9cd2fbabb",
-      "alt": "",
+      "id": "f9e494ab-89ff-48f3-81b4-22e82e29440f",
+      "alt": "ผมสะพายเป้สีส้มที่ป้ายทางเดินขึ้นม่อนจอง",
       "kind": "image",
       "mime": "image/webp",
       "note": "",
-      "path": "2026/aa167747-23db-47b3-8170-50a9cd2fbabb/mv0m7tbs.webp",
+      "path": "2026/f9e494ab-89ff-48f3-81b4-22e82e29440f/mxkgsqbo.webp",
       "tags": [],
       "album": null,
-      "bytes": 245414,
+      "bytes": 948146,
       "focus": null,
-      "width": 1600,
+      "width": 1125,
       "camera": "",
       "height": 2000,
-      "tripId": "8e911f9b-d977-5c36-b6b4-ff7a2eec3c76",
+      "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
       "caption": "",
       "location": "",
       "posterId": null,
       "variants": {
-        "500": "2026/aa167747-23db-47b3-8170-50a9cd2fbabb/mv0m7tbs-500.webp",
-        "1000": "2026/aa167747-23db-47b3-8170-50a9cd2fbabb/mv0m7tbs-1000.webp"
+        "500": "2026/f9e494ab-89ff-48f3-81b4-22e82e29440f/mxkgsqbo-500.webp",
+        "1000": "2026/f9e494ab-89ff-48f3-81b4-22e82e29440f/mxkgsqbo-1000.webp"
       },
-      "createdAt": "2026-10-09T06:59:42.832502+00:00",
+      "createdAt": "2026-12-12T13:43:00.123063+00:00",
       "legacyKey": null,
-      "takenDate": "2026-10-03",
-      "takenTime": "15:41",
-      "updatedAt": "2026-10-09T06:59:42.832502+00:00",
+      "takenDate": "2026-12-07",
+      "takenTime": "11:24",
+      "updatedAt": "2026-12-12T13:43:00.123063+00:00",
       "originalPath": null
     },
     "title": "Journeys by Nutweir",
@@ -54,6 +401,4743 @@
     "photoCaption": ""
   },
   "published": [
+    {
+      "days": [
+        {
+          "id": "d246b27b-bd15-43e3-adca-c3997c4b1c3d",
+          "date": "2026-12-07",
+          "mood": "morning",
+          "route": [
+            "เชียงใหม่",
+            "อมก๋อย",
+            "บ้านมูเซอ",
+            "ม่อนจอง"
+          ],
+          "blocks": [
+            {
+              "id": "bfa5f437-b7cb-4a15-9ddb-2b74b5157c9e",
+              "data": {
+                "text": "Day 01 · The Road to Mon Jong"
+              },
+              "type": "mark"
+            },
+            {
+              "id": "18e0a709-560e-410f-88ec-2665a9249757",
+              "data": {
+                "html": "การเดินทางสู่สิ่งที่ไม่เคยรู้จัก"
+              },
+              "type": "heading"
+            },
+            {
+              "id": "26bfb735-3ea6-439c-a92f-7924e928b249",
+              "data": {
+                "mood": "notes",
+                "time": "Prologue",
+                "title": "ก่อนที่การเดินทางจะเริ่มต้น",
+                "anchor": "prologue",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "507cfdec-610a-4abc-8791-9933674be224",
+              "data": {
+                "html": "<i>Every journey begins somewhere.</i>"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "ed27fe41-79b2-4616-9709-4c3832b1f138",
+              "data": {
+                "html": "ม่อนจองเป็นหนึ่งในสถานที่ที่ผมอยากมาตั้งแต่ปีที่แล้วครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "a89df550-8bc5-4930-b322-b9cbb4c8f7e7",
+              "data": {
+                "html": "ทุกครั้งที่เห็นภาพทุ่งหญ้าสีทอง แนวสันเขา และแสงอาทิตย์ที่ค่อย ๆ ส่องลงมาบนภูเขา ผมมักจะคิดอยู่เสมอว่า ถ้ามีโอกาสสักครั้ง อยากไปยืนอยู่ตรงนั้นด้วยตัวเองเหมือนกัน"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "d0457acf-6ab8-4249-b97c-d08997249151",
+              "data": {
+                "html": "จนกระทั่งทริปน้ำตกห้วยน้ำเย็นที่ผ่านมา ผมได้รู้จักกับพี่ ๆ ที่ชอบเดินป่าและออกเดินทางเหมือนกัน พี่ ๆ แนะนำให้ลองไปม่อนจองกับทุลักทุเลทริปดู"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "4d8ae232-78a9-4ee3-ae87-b7e44a73cc05",
+              "data": {
+                "html": "ตอนนั้นก็คิดอยู่เหมือนกันครับ เพราะเป็นการเดินทางกับกลุ่มคนที่ผมยังไม่คุ้นเคยนัก"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "1d6a123f-898c-45e4-b378-5050fada405f",
+              "data": {
+                "html": "แต่สุดท้ายก็ตัดสินใจว่า ลองดูสักครั้งก็ไม่เสียหาย"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "ed9df3c7-5439-4c63-94ff-af3e71e6de88",
+              "data": {
+                "html": "<b>ลุยก็ลุยครับ!</b>"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "69e0f507-7f41-4ce2-bf95-79662927e64a",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "667eee21-8909-4e5e-b473-f7a32d0b9e89"
+                  },
+                  {
+                    "mediaId": "07e1d28e-69cc-40ff-84e3-4601e6ee85ac"
+                  }
+                ],
+                "layout": "two-column",
+                "caption": "",
+                "position": "right"
+              },
+              "type": "images"
+            },
+            {
+              "id": "6eee3197-6d15-4e39-a3d0-adede0e7cef0",
+              "data": {
+                "mood": "notes",
+                "time": "ก่อนออกเดินทาง",
+                "title": "เตรียมตัวก่อนขึ้นภูเขา",
+                "anchor": "before-trip",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "39493899-7aa3-40b5-8d28-491fe1084489",
+              "data": {
+                "html": "พอตัดสินใจว่าจะไปแล้ว คราวนี้ก็ถึงเวลาเตรียมอุปกรณ์ครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "be388ac3-8aa2-45d4-8b29-678feb872b99",
+              "data": {
+                "html": "ทั้งกระเป๋าเดินป่า เต็นท์ ถุงนอน แผ่นรองนอน และอีกสารพัดอย่างที่ตอนแรกคิดว่าคงไม่ได้ซื้อเยอะขนาดนั้น"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "1011e300-479b-4885-8a9d-056a14bd680c",
+              "data": {
+                "html": "สรุปจัดมาเกือบครบเซ็ตครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "c82e44f2-7381-42c3-aa3b-42e4e7cd275d",
+              "data": {
+                "html": "ตัวยังไม่ได้ออกเดินทาง แต่เงินในกระเป๋าเดินทางไปก่อนแล้ว"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "506f8800-11d2-45e8-abd0-5488fe50c1c6",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "31464c09-e5d6-4cb0-809f-af61f8e0dc96"
+                  },
+                  {
+                    "mediaId": "b3b2e22b-0730-4e40-84b2-b7538b0a08db"
+                  }
+                ],
+                "layout": "collage",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "fbd2ceff-6c21-40d8-ad7f-d3c4adf10a36",
+              "data": {
+                "html": "อีกอย่างที่ผมตั้งใจไว้สำหรับทริปนี้คือ อยากแบกสัมภาระทั้งหมดขึ้นไปด้วยตัวเอง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "98d554eb-aa0d-4d22-8717-6c674425231d",
+              "data": {
+                "html": "น้ำหนักรวมประมาณ 15 กิโลกรัมครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "447fd54b-5089-4c78-95e9-5969f651e796",
+              "data": {
+                "html": "ช่วงก่อนเดินทาง ผมออกกำลังกายประมาณ 5–6 วันต่อสัปดาห์ ทั้งฝึกความแข็งแรงและความอึดของร่างกาย"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "25c04a70-22fb-403b-8018-550de44cf584",
+              "data": {
+                "html": "ส่วนหนึ่งก็เพราะอยากรู้เหมือนกันว่า ร่างกายที่เราดูแลและฝึกฝนมาตลอด จะพาเราไปได้ไกลแค่ไหน"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "fabd1935-8fdd-4a17-a854-2fce3f09c0a2",
+              "data": {
+                "html": "ผมไม่ได้อยากแข่งขันกับใคร แค่อยากลองท้าทายตัวเองดูสักครั้ง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "ff659ce1-cd21-4532-8cea-b6017fdc365b",
+              "data": {
+                "html": "สำหรับใครที่อยากไปแต่ไม่อยากแบกสัมภาระหนัก ๆ ที่ม่อนจองมีบริการลูกหาบด้วยนะครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "b98b6a77-7757-4e2e-b87e-cde0eb96b959",
+              "data": {
+                "html": "ใช้เงินแก้ปัญหาได้ครับทุกคน"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "1044b17e-13f6-4825-aa8d-e9176e8ded3b",
+              "data": {
+                "html": "ภูเขาไม่ได้เล็กลง แต่เราแข็งแกร่งขึ้นจากทุกวันที่พยายาม<br><i>The mountain didn't get smaller. I grew stronger.</i>",
+                "size": ""
+              },
+              "type": "thought"
+            },
+            {
+              "id": "563fefab-ce90-4080-a0d7-da5082a7dbac",
+              "data": {
+                "item": {
+                  "mediaId": "f9e494ab-89ff-48f3-81b4-22e82e29440f"
+                },
+                "text": [],
+                "tone": "",
+                "layout": "full",
+                "reveal": "",
+                "position": "",
+                "besideCount": 3
+              },
+              "type": "image"
+            },
+            {
+              "id": "c2d70ca3-4842-44a6-ab51-895d229bda49",
+              "data": {
+                "mood": "night",
+                "time": "03:30",
+                "title": "ออกเดินทางจากเชียงใหม่",
+                "anchor": "d1-0330",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "d5ccc37a-d96e-47ce-a9c5-db0c2ff1a825",
+              "data": {
+                "html": "คืนก่อนเดินทาง ผมแทบไม่ได้นอนเลยครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "d8a32a6d-6d62-4c5a-b749-b913af21d61b",
+              "data": {
+                "html": "ตื่นเต้นด้วย คิดนู่นคิดนี่ด้วย เช็กของแล้วเช็กของอีก กลัวว่าจะลืมอะไรสำคัญไว้ที่ห้อง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "eac263d4-e9f2-4896-b07d-2c46e88d068c",
+              "data": {
+                "html": "สุดท้ายก็ได้เวลาออกเดินทางจากสถานีขนส่งอาเขต 3 ตอนตีสามครึ่ง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "78ea171f-db08-463f-86ec-e56b3bfc9035",
+              "data": {
+                "html": "พอขึ้นรถเท่านั้นแหละครับ หลับทันที"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "d9bdeabe-dd71-41b4-8b7f-c6d7618959ce",
+              "data": {
+                "html": "ตื่นมาอีกทีถึงอมก๋อยเฉยเลย"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "ec7656d0-04dd-4478-a3d3-57b741a8bb96",
+              "data": {
+                "html": "เหมือนกดข้ามเวลาไปหลายชั่วโมง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "72a069fd-c24d-47e1-818e-d5bb1f4109c6",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "87b9c3c3-27a4-426e-9287-52c83c5f325d"
+                  },
+                  {
+                    "mediaId": "ac94b101-222e-4fdc-b0f2-7911ca820be1"
+                  },
+                  {
+                    "mediaId": "fa1ad95b-2fac-4afe-aeca-065255e2caaa"
+                  },
+                  {
+                    "mediaId": "5e9fe1ee-289a-4311-a943-131e0469534c"
+                  },
+                  {
+                    "mediaId": "7cec7d03-a26c-437c-a454-60d12c0f640c"
+                  }
+                ],
+                "layout": "film-strip",
+                "caption": "",
+                "position": "center"
+              },
+              "type": "images"
+            },
+            {
+              "id": "5f3a32cc-f5e0-4018-915f-dd1cc9f72659",
+              "data": {
+                "mood": "dawn",
+                "time": "06:35",
+                "title": "ถึงอำเภออมก๋อย",
+                "anchor": "d1-0635",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "0a273018-0561-48b3-b505-f801dcda7e95",
+              "data": {
+                "html": "พวกเราเดินทางมาถึงอำเภออมก๋อยในช่วงเช้า แวะพัก ซื้อเสบียงและหาอะไรกินก่อนเดินทางต่อ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "9a07dbb8-e215-4768-914e-8c5c9ea44648",
+              "data": {
+                "html": "ตอนนั้นเริ่มรู้สึกแล้วครับว่า อีกไม่นานเราจะได้ไปเจอกับสถานที่ที่อยากมานานสักที"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "472dd4d3-13cc-4606-831f-c6f8eb963b21",
+              "data": {
+                "item": {
+                  "mediaId": "5accb782-e087-4dbd-8896-a03621b7b204"
+                },
+                "text": [],
+                "tone": "",
+                "layout": "inline",
+                "reveal": "",
+                "position": "",
+                "besideCount": 3
+              },
+              "type": "image"
+            },
+            {
+              "id": "950e7216-8f2a-41d8-98f8-e1f69303d72f",
+              "data": {
+                "mood": "morning",
+                "time": "08:10",
+                "title": "ลงทะเบียนขึ้นม่อนจอง",
+                "anchor": "d1-0810",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "6d474816-7dd3-4b51-b501-a737c26dfa59",
+              "data": {
+                "item": {
+                  "mediaId": "2ddfb6dc-69d3-4c08-baa6-8239c056227f"
+                },
+                "text": [],
+                "tone": "",
+                "layout": "polaroid",
+                "reveal": "",
+                "position": "left",
+                "besideCount": 3
+              },
+              "type": "image"
+            },
+            {
+              "id": "bab0fb99-5b1f-4012-ac56-df948bf4f2a2",
+              "data": {
+                "html": "ก่อนขึ้นม่อนจอง เราต้องแวะยืนยันตัวตนและลงทะเบียนที่ทำการเขตรักษาพันธุ์สัตว์ป่าอมก๋อย บริเวณปางตึง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "43cbceeb-9005-45a6-acea-ddb4836d63c3",
+              "data": {
+                "html": "ได้รับตราประทับและลายเซ็นจากเจ้าหน้าที่ด้วยครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "4ff1957e-7000-42b2-bf9f-fcb5ca990947",
+              "data": {
+                "html": "ผมชอบลายเซ็นของเจ้าหน้าที่มาก น่ารักดี เป็นรายละเอียดเล็ก ๆ ที่อยากเก็บไว้ในบันทึกการเดินทางครั้งนี้เหมือนกัน"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "13295624-55a0-4c75-bb54-c6072bcaa087",
+              "data": {
+                "mood": "morning",
+                "time": "09:38",
+                "title": "บ้านมูเซอ",
+                "anchor": "d1-0938",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "d51dc50e-1b9f-4c60-abc7-8ce3aa48b03c",
+              "data": {
+                "html": "ตอนมาถึงบ้านมูเซอ ผมคิดว่าเราน่าจะใกล้ได้เริ่มเดินแล้ว"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "ea474658-1ee7-4ba3-a1dc-909f367eafd9",
+              "data": {
+                "html": "แต่ยังครับ!",
+                "size": ""
+              },
+              "type": "thought"
+            },
+            {
+              "id": "e811b85b-8e48-41d9-8007-20fbb123ca9e",
+              "data": {
+                "html": "จากตรงนี้เราต้องเปลี่ยนไปนั่งรถ 4x4 ของชาวบ้าน เพื่อเดินทางต่อไปยังจุดเริ่มเดินจริง ๆ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "e64a484d-77a6-41e5-9db3-64ec5c6f8904",
+              "data": {
+                "html": "ผมลองถามชาวบ้านว่าระยะทางประมาณกี่กิโลเมตร"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "aba15646-4d38-47f4-8772-99f00c07b0bf",
+              "data": {
+                "html": "เขาบอกว่าประมาณ 6 กิโลเมตรครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "c5788e24-a561-4359-8eff-222a51366717",
+              "data": {
+                "html": "แต่ด้วยสภาพเส้นทางที่ขรุขระและค่อนข้างโหด ทำให้ใช้เวลาเดินทางนานพอสมควร"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "626ea3e3-a67f-45b1-82a5-411bc03a6501",
+              "data": {
+                "item": {
+                  "mediaId": "8eec6121-68a1-4e4c-aa85-36fc79eaf1b7"
+                },
+                "text": [],
+                "tone": "",
+                "layout": "wide",
+                "reveal": "",
+                "position": "",
+                "besideCount": 3
+              },
+              "type": "image"
+            },
+            {
+              "id": "6d36ec3f-1479-4547-8045-c7e517220136",
+              "data": {
+                "html": "รถโยกไปโยกมา จนเริ่มสงสัยว่าเราจะหมดแรงก่อนเริ่มเดินหรือเปล่า"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "dcf7b0a6-45ef-44b9-9f7d-cb009b55924d",
+              "data": {
+                "html": "เป็นอีกช่วงหนึ่งของทริปที่สนุกมากครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "800b1c55-7ba7-4770-b068-654109faa4e0",
+              "data": {
+                "label": "วิดีโอรถ 4x4 ระหว่างทาง สภาพเส้นทางจริงและบรรยากาศบนรถ",
+                "caption": "",
+                "mediaId": "9143295e-eff6-4600-a349-77b865b3aa31"
+              },
+              "type": "video"
+            },
+            {
+              "id": "4fbd082b-1610-419e-9521-9f442f0a0687",
+              "data": {
+                "text": "Chapter 01 · Into the Mountains"
+              },
+              "type": "mark"
+            },
+            {
+              "id": "96b597b0-1499-4bbd-b70a-4ef6fb06bbce",
+              "data": {
+                "mood": "day",
+                "time": "11:24",
+                "title": "ได้เวลาเริ่มเดิน",
+                "anchor": "d1-1124",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "3b4a8bea-663b-4d9d-a988-27a7659261c6",
+              "data": {
+                "html": "ในที่สุดเราก็มาถึงจุดเริ่มเดินขึ้นม่อนจองจริง ๆ สักทีครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "235bdadf-edbe-4f5e-851f-9f1d98dce782",
+              "data": {
+                "html": "ก่อนออกเดิน พวกเราถ่ายรูปรวมกันเป็นที่ระลึก"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "9b5330d6-2825-473c-be7b-3039f2670d85",
+              "data": {
+                "item": {
+                  "mediaId": "a02ef8f8-8fa2-4717-819d-ceb717bf767c"
+                },
+                "text": [],
+                "tone": "",
+                "layout": "wide",
+                "reveal": "",
+                "position": "",
+                "besideCount": 3
+              },
+              "type": "image"
+            },
+            {
+              "id": "45bef76b-954e-48c4-9a14-733d138a13b8",
+              "data": {
+                "html": "ต้องยอมรับว่าก่อนมาทริปนี้ ผมแอบกังวลอยู่เหมือนกันว่าจะเข้ากับคนอื่นได้ไหม จะมีเรื่องคุยกันหรือเปล่า หรือบรรยากาศจะเป็นอย่างไร"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "ef423225-c923-4979-ab14-0f5111eebd7c",
+              "data": {
+                "html": "แต่พอได้มาเจอกันจริง ๆ ความกังวลทั้งหมดก็ค่อย ๆ หายไป"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "00b43cb8-94fc-470e-ad58-a4cadf0346e0",
+              "data": {
+                "html": "ทุกคนเป็นกันเองมากครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "acd5577e-8e6d-49d4-87f2-2599625153e2",
+              "data": {
+                "html": "ทั้งพูดคุย แซวกัน หัวเราะกัน และช่วยกันถ่ายรูปตลอดทาง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "79890870-dadc-4315-8565-d7672a43a49f",
+              "data": {
+                "html": "กลายเป็นว่าผมเริ่มชอบการเดินทางในรูปแบบนี้ขึ้นมาแล้วจริง ๆ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "732b0ac4-a656-4e6e-99a1-c5adadef9532",
+              "data": {
+                "html": "บางการเดินทางเริ่มต้นจากการทำความรู้จักกัน และจบลงด้วยความทรงจำที่มีร่วมกัน<br><i>We began as strangers and returned with shared memories.</i>",
+                "size": ""
+              },
+              "type": "thought"
+            },
+            {
+              "id": "cebc149f-a651-46b7-8bd7-5e4f3032f220",
+              "data": {
+                "mood": "forest",
+                "time": "ระหว่างทาง",
+                "title": "15 กิโลกรัมบนแผ่นหลัง",
+                "anchor": "d1-m8",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "be8a29a5-3e15-4756-aee2-e57985f87de5",
+              "data": {
+                "html": "ตอนเริ่มเดิน ผมรู้สึกได้เลยว่าการเลือกกระเป๋าเดินป่าที่ดีมีความสำคัญมาก"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "0d85a829-e145-4c0d-af59-5cf1bcae3116",
+              "data": {
+                "html": "ถึงสัมภาระจะหนักประมาณ 15 กิโลกรัม แต่กระเป๋าช่วยกระจายน้ำหนักได้ดี ทำให้เดินได้สบายกว่าที่คิดไว้"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "6864e015-b0fa-442e-838d-ac7942b2f3b7",
+              "data": {
+                "html": "เดี๋ยวปักตะกร้าให้ไปตำกันนะครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "34f98e3d-617f-49c2-95d2-2a1a70bb6ec0",
+              "data": {
+                "html": "ส่วนวิวระหว่างทางนั้นดีมากจริง ๆ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "1711c06a-8bbf-469f-8f1e-f224ffcaddcf",
+              "data": {
+                "html": "ต้นไม้ แสงแดด อากาศเย็น ๆ และภูเขาที่ทอดยาวออกไปไกลสุดสายตา"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "bdb65912-2b7a-4b74-a53f-21b81d717424",
+              "data": {
+                "html": "เดินไป มองวิวไป หยุดถ่ายรูปบ้าง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "8663cec5-6463-42e3-8eb5-179ab300355a",
+              "data": {
+                "html": "รู้ตัวอีกทีเราก็เดินมาไกลพอสมควรแล้ว"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "1302d09a-85f4-4f31-b483-8d266eb6c211",
+              "data": {
+                "html": "ธรรมชาติมันช่วยให้ใจเราสบายขึ้นได้จริง ๆ นะครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "cbe29536-266c-476a-8a2f-424aaa507c0c",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "5c7c2e6e-ae36-4ee0-ae68-2014c468ccf2"
+                  },
+                  {
+                    "mediaId": "07eac923-7f4b-4c49-a768-d2fb427a0d6c"
+                  },
+                  {
+                    "mediaId": "693f3af1-8849-497c-aead-8213c8766e00"
+                  },
+                  {
+                    "mediaId": "9a307091-954b-465e-942d-873ead670acd"
+                  },
+                  {
+                    "mediaId": "6a2caa1e-0481-48b5-8db1-edd765a17803"
+                  }
+                ],
+                "layout": "collage",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "b06c2e43-78ef-43f0-a056-63a24aa89568",
+              "data": {
+                "label": "วิดีโอเดินป่า บรรยากาศต้นไม้ และจังหวะการเดินจริง",
+                "caption": "",
+                "mediaId": "753f66f8-6a4f-4edf-832f-3dae19f8e9f7"
+              },
+              "type": "video"
+            },
+            {
+              "id": "53086e0b-47f8-4f33-90e7-73193ae02029",
+              "data": {
+                "mood": "day",
+                "time": "มื้อกลางวัน",
+                "title": "มื้อกลางวันวิวภูเขา",
+                "anchor": "d1-lunch",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "f321eec8-681a-4323-b874-dcdadee50def",
+              "data": {
+                "html": "มื้อกลางวันของผมเป็นข้าวเหนียว หมูทอด และไข่ครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "07393d3e-1206-4cd9-9e98-3d7526c3b6c7",
+              "data": {
+                "html": "เป็นอาหารธรรมดาที่เราหากินได้ทั่วไป แต่พอได้มานั่งกินท่ามกลางธรรมชาติ มองภูเขาที่อยู่ตรงหน้า"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "3e1442c3-4e8f-4e6c-8598-db5cea5227a5",
+              "data": {
+                "html": "ทำไมมันถึงอร่อยขึ้นขนาดนี้ก็ไม่รู้"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "30c86941-b5dd-4222-969b-1722451aacae",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "0588d188-2064-4ae6-b99e-dbad879d9b76"
+                  },
+                  {
+                    "mediaId": "acf66085-8d0f-4673-9246-c902f4a14a07"
+                  }
+                ],
+                "layout": "",
+                "caption": "",
+                "position": "right"
+              },
+              "type": "images"
+            },
+            {
+              "id": "35dff490-b578-4f6b-8961-6b797198809a",
+              "data": {
+                "html": "บางครั้งความสุขก็ไม่ได้ต้องการอะไรซับซ้อนเลยครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "0ed5e517-37f7-4a62-b4cb-13e0b91e9200",
+              "data": {
+                "text": "Chapter 02 · The Challenge"
+              },
+              "type": "mark"
+            },
+            {
+              "id": "a8855823-61e4-4087-bcaf-c0b7de4a53f3",
+              "data": {
+                "mood": "day",
+                "time": "13:10",
+                "title": "เนินหมาหอบ",
+                "anchor": "d1-1310",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "006c753f-4c1a-4aa1-9593-5ed1d18fe9c3",
+              "data": {
+                "html": "และแล้วก็มาถึงเนินที่หลายคนพูดถึงกันครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "cf8c123b-2eb5-42da-955a-ccc1a3de39e6",
+              "data": {
+                "html": "<b>เนินหมาหอบ</b>"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "169daeb2-2527-4cc9-bd3d-752a45b09b8d",
+              "data": {
+                "html": "ตอนแรกก็สงสัยเหมือนกันว่าทำไมถึงตั้งชื่อแบบนี้"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "5d16dfa2-63b4-4847-835e-76303ddd166c",
+              "data": {
+                "html": "พอได้เดินขึ้นเองเท่านั้นแหละ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "1734c260-a566-4370-b31b-f34b03cae578",
+              "data": {
+                "html": "อ๋อ... เข้าใจแล้วครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "f57ef745-56b6-43a8-a013-c8cbe58db2c5",
+              "data": {
+                "html": "<b>ชันของแท้เลยทุกคน!</b>"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "9e12a17d-6ca6-41d0-a359-67054be6e35a",
+              "data": {
+                "item": {
+                  "mediaId": "c90c4e83-ad62-4f22-b39e-2dc7b75dbd0e"
+                },
+                "text": [],
+                "tone": "",
+                "layout": "full",
+                "reveal": "",
+                "position": "",
+                "besideCount": 3
+              },
+              "type": "image"
+            },
+            {
+              "id": "4de43578-198b-45f5-9138-7fbd53878515",
+              "data": {
+                "html": "สำหรับผม นี่เป็นช่วงที่กินแรงที่สุดของการเดินขึ้นม่อนจอง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "6fa90083-3ca1-44d1-b5d1-feb6dff20b8d",
+              "data": {
+                "html": "โดยเฉพาะเมื่อมีสัมภาระประมาณ 15 กิโลกรัมอยู่บนหลัง ทุกก้าวต้องใช้แรงมากขึ้นพอสมควร"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "d7ec8f6f-f642-41ed-8854-60b1f5639b64",
+              "data": {
+                "label": "",
+                "caption": "",
+                "mediaId": "c1484e69-771b-47a8-a188-d537f5f934f5"
+              },
+              "type": "video"
+            },
+            {
+              "id": "9f682bcf-a931-4b7c-9911-a0a7e7b269be",
+              "data": {
+                "html": "แต่พอค่อย ๆ เดิน ค่อย ๆ ขึ้นไปทีละก้าว ในที่สุดก็ผ่านมันมาได้ครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "e1c339d0-7935-4b01-9001-c79f853856f3",
+              "data": {
+                "html": "ตอนนั้นรู้สึกขอบคุณตัวเองเหมือนกัน ที่ตั้งใจดูแลร่างกายและออกกำลังกายมาตลอด"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "00c450d5-9053-4dc9-8cf6-a71bbb6aa196",
+              "data": {
+                "html": "สิ่งที่เราทำในแต่ละวัน อาจดูเหมือนไม่ได้เปลี่ยนแปลงอะไรมากนัก แต่เมื่อถึงวันที่ต้องนำมันมาใช้จริง เราจะรู้เลยว่าความพยายามที่ผ่านมาไม่ได้สูญเปล่า"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "28fae6f2-119e-456f-aad5-e1e9d3656acb",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "abac60bc-4d46-4504-b3bb-6708701797ab"
+                  },
+                  {
+                    "mediaId": "10e191bf-ec46-4e75-84ed-431eeefb25ce"
+                  }
+                ],
+                "layout": "two-column",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "661ff43d-c8d4-4a57-b2d8-4f77bb2d76ad",
+              "data": {
+                "text": "Chapter 03 · A Home in the Mountains"
+              },
+              "type": "mark"
+            },
+            {
+              "id": "19280a71-f7c2-465a-9db5-3a1de0a5de83",
+              "data": {
+                "mood": "day",
+                "time": "13:43",
+                "title": "ถึงจุดพักแรม",
+                "anchor": "d1-1343",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "05b18828-03fe-4250-8e81-67e7cad8dd0e",
+              "data": {
+                "html": "ในที่สุดเราก็มาถึงจุดพักแรมแล้วครับ!"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "08e10575-7168-4bb6-a13c-c38fd0a7d0f2",
+              "data": {
+                "html": "สิ่งแรกที่ต้องทำก็คือกางเต็นท์ จัดสัมภาระ และเตรียมที่นอนสำหรับคืนนี้"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "1553ccad-80aa-435e-9fcc-e7cf67e3e717",
+              "data": {
+                "html": "พอจัดการทุกอย่างเรียบร้อย ผมก็ขอตัวไปนอนเติมพลังสักหน่อย"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "f467bfed-8ffc-46be-914e-dc6c6c508802",
+              "data": {
+                "html": "เมื่อคืนแทบไม่ได้นอนเลยครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "98c8e2b1-0409-48b5-a44d-ecd9c03d1787",
+              "data": {
+                "html": "กางเต็นท์เสร็จก็เข้าสู่โหมดประหยัดพลังงานทันที"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "876452d4-2463-462f-9ee1-69e1f4e5dee0",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "316f4cfe-2e98-4e4a-9178-bae6664d0022"
+                  },
+                  {
+                    "mediaId": "af528005-a18a-4d86-8409-b66dc48955fd"
+                  }
+                ],
+                "layout": "two-column",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "f68f1a3f-922b-4ae6-9765-d2e59cb84eaf",
+              "data": {
+                "mood": "day",
+                "time": "15:00",
+                "title": "ตื่นมาเก็บความทรงจำ",
+                "anchor": "d1-1500",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "15d0f5ca-39f1-4ff4-9f5d-3960887d3de7",
+              "data": {
+                "html": "หลังจากได้นอนพักไปสักหน่อย ก็ถึงเวลาออกไปสำรวจม่อนจองกันต่อครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "cf7ba601-55c6-4990-a31e-a71a8b167fa5",
+              "data": {
+                "html": "ช่วงบ่ายพวกเราเดินออกไปถ่ายรูป ชมวิว และใช้เวลาอยู่ด้วยกัน"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "f540e25f-098a-4dd4-bbc5-74d0111979ee",
+              "data": {
+                "html": "พี่ ๆ ในทริปช่วยกันถ่ายรูปให้ ได้ทั้งภาพเท่ ๆ ภาพฮา ๆ และภาพที่เก็บบรรยากาศของวันนั้นไว้ได้เป็นอย่างดี"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "52c3cadb-764c-402c-aeee-061b7482a249",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "c48df131-6d3c-4759-9450-98134bc83629"
+                  },
+                  {
+                    "mediaId": "f72aa721-bcf9-4c7a-bcb5-352c31f67bc6"
+                  }
+                ],
+                "layout": "collage",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "44a22ff2-2742-4e96-bcd6-148d54b691bf",
+              "data": {
+                "html": "เป็นช่วงเวลาที่ผมรู้สึกสบายใจมากครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "5d4ccc14-caff-461c-8681-2825f15076ae",
+              "data": {
+                "html": "บางทีความสนุกของการเดินทาง ก็ไม่ได้ขึ้นอยู่กับสถานที่เพียงอย่างเดียว แต่รวมถึงผู้คนที่เราได้ใช้ช่วงเวลานั้นร่วมกันด้วย"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "cbace3f0-8a2b-4456-af12-ea6549d01344",
+              "data": {
+                "text": "Chapter 04 · Golden Hour"
+              },
+              "type": "mark"
+            },
+            {
+              "id": "5232cde5-d683-4043-83de-54d6fe0ab34f",
+              "data": {
+                "mood": "golden",
+                "time": "Golden Hour",
+                "title": "When the mountains turned to gold.",
+                "anchor": "d1-m12",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "ce803184-1209-43e2-aadb-93a986b745b5",
+              "data": {
+                "html": "พอเข้าสู่ช่วงเย็น แสงอาทิตย์เริ่มเปลี่ยนสี"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "14affcdf-3124-4124-80b0-7d0d819539ab",
+              "data": {
+                "html": "ทุ่งหญ้าที่ทอดยาวไปตามแนวสันเขา ค่อย ๆ กลายเป็นสีเหลืองทอง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "440d0b3c-011a-496c-8d25-2cc240926fee",
+              "data": {
+                "html": "แสงและเงาบนภูเขาเปลี่ยนไปเรื่อย ๆ ตามเวลาที่ผ่านไป"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "8bf525ee-a416-45e1-896e-f763bcb18ea9",
+              "data": {
+                "html": "ตรงหน้าผมคือวิวที่เคยเห็นผ่านหน้าจอมาตลอด"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "02b92257-2e81-4311-b16f-71f2e1ea74f4",
+              "data": {
+                "html": "แต่พอได้มาเห็นด้วยตาตัวเองจริง ๆ มันสวยกว่าที่จินตนาการไว้เยอะมากครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "6779fe6b-3459-404f-b495-7da9301c176d",
+              "data": {
+                "html": "ขอใช้คำที่ตรงกับความรู้สึกตอนนั้นที่สุดเลยนะ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "6e3c6ad0-0d34-45d9-b222-de82cc5bca93",
+              "data": {
+                "html": "<strong>สวยสัสรัสเซีย</strong>",
+                "size": ""
+              },
+              "type": "thought"
+            },
+            {
+              "id": "98d5dea5-04cf-41c7-adb6-c6998807c7b8",
+              "data": {
+                "item": {
+                  "mediaId": "20d53a4c-ec31-492f-b755-7a7fa981964b"
+                },
+                "text": [],
+                "tone": "",
+                "layout": "full",
+                "reveal": "",
+                "position": "",
+                "besideCount": 3
+              },
+              "type": "image"
+            },
+            {
+              "id": "fea296f8-87b1-4cb8-9572-8c0eb3ca873b",
+              "data": {
+                "label": "",
+                "caption": "",
+                "mediaId": "06b43cfd-668c-4ff1-8d9a-2b1e48d89c26"
+              },
+              "type": "video"
+            },
+            {
+              "id": "a753665f-0e3c-43f4-a445-34671b355bf5",
+              "data": {
+                "html": "ตอนนั้นไม่ได้อยากทำอะไรมากเลยครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "30ee04e9-df7d-49d8-905d-3cd69fd739ee",
+              "data": {
+                "html": "แค่อยากยืนอยู่ตรงนั้นนาน ๆ มองวิวตรงหน้า แล้วเก็บรายละเอียดของช่วงเวลานี้ไว้ในความทรงจำ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "09b5ac9a-d5fd-4da2-980b-5873393ee2dc",
+              "data": {
+                "html": "ความเหนื่อยจากการเดินทางทั้งวัน เหมือนจะหายไปหมดเลย"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "9db75ec2-6a1e-4ef0-9a55-84da88182cb8",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "8e7e46a5-34b7-4da7-be06-4f8c7306b74e"
+                  },
+                  {
+                    "mediaId": "bcbc9b2a-9451-47aa-a676-fc78d560358b"
+                  },
+                  {
+                    "mediaId": "b89e0a3e-ab47-4a1a-8749-6965c27b534d"
+                  },
+                  {
+                    "mediaId": "99641be7-7bb1-497f-b75d-b89bd7411c06"
+                  },
+                  {
+                    "mediaId": "15749e77-e10a-4561-9b19-1e11f6e44d37"
+                  },
+                  {
+                    "mediaId": "676bf267-32c9-4d8a-b903-54a24e43d25a"
+                  }
+                ],
+                "layout": "film-strip",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "909ba2e1-895a-44ff-ac89-07f92bbe90dc",
+              "data": {
+                "text": "Chapter 05 · Dinner Under the Stars"
+              },
+              "type": "mark"
+            },
+            {
+              "id": "94ea5e1b-23ca-414a-a0fa-ddd32e8da703",
+              "data": {
+                "mood": "dusk",
+                "time": "Dinner",
+                "title": "มื้อเย็นบนม่อนจอง",
+                "anchor": "d1-m13",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "96139a29-202b-4341-9b98-6662c5ec89c7",
+              "data": {
+                "html": "ทุกคนคิดว่าขึ้นมาอยู่บนดอยแบบนี้ เราจะได้กินอะไรเป็นมื้อเย็นครับ?"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "e5f44669-b5b9-4f3c-8a68-41b688db99e8",
+              "data": {
+                "html": "มาม่าใช่ไหม?"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "8b0919d3-065b-4f6d-9ee7-b5f5a7b19646",
+              "data": {
+                "html": "<b>ผิดครับ!</b>"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "7e31fb17-4cf5-46f8-be18-92bf70c1fa9f",
+              "data": {
+                "html": "ทริปนี้กินชาบูครับทุกคน",
+                "size": ""
+              },
+              "type": "thought"
+            },
+            {
+              "id": "f4dcbddc-c96b-427a-854a-177044aa38a1",
+              "data": {
+                "html": "อากาศเย็น ๆ กับหม้อชาบูร้อน ๆ มีทั้งเนื้อ ผัก และเสียงพูดคุยของเพื่อนร่วมทาง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "f2d12662-ce0b-4234-85c2-5b245500da4a",
+              "data": {
+                "html": "กินไป หัวเราะไป"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "95a3d6ba-a33a-4dcd-a90f-2711b7d72ad1",
+              "data": {
+                "html": "ร้านดังชิดซ้ายไปเลยครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "a1fdd43b-0a39-4e01-b20e-21155d34634c",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "b331a875-4af7-4afd-9f1b-9e81fb2900df"
+                  },
+                  {
+                    "mediaId": "10ce1a6a-37cb-4c73-aba7-5d1143f82ede"
+                  }
+                ],
+                "layout": "collage",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "1a9d7e55-b8bd-48db-b837-cfc9fa359693",
+              "data": {
+                "html": "ต้องขอบคุณทีมงานทุลักทุเลทริปจริง ๆ ที่เตรียมอาหารไว้ให้พวกเราอย่างดี"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "d967dc87-9856-4ae1-8353-d02eca2185dc",
+              "data": {
+                "html": "เป็นมื้อเย็นที่ทั้งอิ่มท้องและอิ่มใจมากครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "c788a4d8-8992-482f-92da-66455ab61cfa",
+              "data": {
+                "mood": "night",
+                "time": "Nightfall",
+                "title": "คืนที่เต็มไปด้วยดวงดาว",
+                "anchor": "d1-m14",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "fa31d0bf-2f26-4536-abcf-b3e3db8941af",
+              "data": {
+                "html": "หลังจากกินข้าวเสร็จ บรรยากาศบนดอยก็เริ่มเงียบลง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "41b6d3c5-7867-4d8c-96c1-e946fae94ff9",
+              "data": {
+                "html": "อากาศเย็นขึ้นเรื่อย ๆ และเมื่อเงยหน้ามองท้องฟ้า ก็เห็นดวงดาวมากมายอยู่เหนือภูเขา"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "8ab55172-0ad6-473f-84cc-9e28acbc4e9d",
+              "data": {
+                "html": "ผมชอบช่วงเวลาที่ได้อยู่กับท้องฟ้าแบบนี้มากครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "8da2a7d2-8e0f-4325-93f9-d15022651c95",
+              "data": {
+                "html": "ไม่มีแสงไฟจากตึกสูง ไม่มีเสียงรถวิ่งผ่านไปมาเหมือนตอนอยู่ในเมือง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "695883a4-ae28-4851-834a-9d167109a6b4",
+              "data": {
+                "html": "มีเพียงบรรยากาศเงียบ ๆ ลมเย็น ๆ และธรรมชาติที่อยู่รอบตัว"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "acaa2a03-3741-43cf-a30a-8f3340ade16f",
+              "data": {
+                "item": {
+                  "mediaId": "473b9981-b7ff-4a2d-844b-58cb707d13ab"
+                },
+                "text": [],
+                "tone": "",
+                "layout": "full",
+                "reveal": "",
+                "position": "",
+                "besideCount": 3
+              },
+              "type": "image"
+            },
+            {
+              "id": "f7a65f6a-d673-4b58-ab25-c037c97cad1f",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "06ae28eb-8b38-4102-859d-0f66342bf2ca"
+                  },
+                  {
+                    "mediaId": "c1460c48-f079-469d-8149-ecacb192a8e3"
+                  },
+                  {
+                    "mediaId": "b56e5160-fd59-4249-ab25-bafa17030129"
+                  },
+                  {
+                    "mediaId": "078bea5c-1d17-43bf-8cae-574704dd1c0b"
+                  },
+                  {
+                    "mediaId": "e6b944b8-cedc-4caa-b960-fc46728d29c4"
+                  },
+                  {
+                    "mediaId": "93daf181-8e0b-45e1-95b6-2a41e918ff30"
+                  }
+                ],
+                "layout": "memory-stack",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "1453da2e-d220-4241-8bff-6bd44cb5ad6c",
+              "data": {
+                "html": "ความสุขง่าย ๆ ที่หาไม่ได้ทุกวัน"
+              },
+              "type": "heading"
+            },
+            {
+              "id": "31290d49-5846-4768-971c-59ca4456bb76",
+              "data": {
+                "html": "คืนนี้อากาศค่อนข้างหนาวครับ แต่ผมเตรียมถุงนอนที่ระบุอุณหภูมิ 0°C มาด้วย สำหรับตัวผมถือว่าอุ่นและนอนสบายมาก"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "4934b31b-0466-4fdb-bfa7-ffdcbbd95269",
+              "data": {
+                "html": "ใครที่จะมา แนะนำให้ตรวจสอบสภาพอากาศและค่า Comfort Rating ของถุงนอนให้เหมาะกับตัวเองด้วยนะครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "10cefa45-51bb-4bc9-afe3-eaaef9326e8b",
+              "data": {
+                "html": "ก่อนเข้านอนก็รู้สึกว่า วันนี้เป็นวันที่เราได้ใช้ชีวิตอย่างเต็มที่จริง ๆ"
+              },
+              "type": "paragraph"
+            }
+          ],
+          "closing": "",
+          "dayNumber": 1
+        },
+        {
+          "id": "ba3c1c1a-0a7b-4b4e-a825-04f5f9d4ff54",
+          "date": "2026-12-08",
+          "mood": "dawn",
+          "route": [
+            "ผาหัวสิงห์",
+            "ผาหลังวาฬ",
+            "ม่อนจอง",
+            "เชียงใหม่"
+          ],
+          "blocks": [
+            {
+              "id": "24d5c4be-3398-44d6-bb30-4bac7410e00d",
+              "data": {
+                "text": "Day 02 · Chasing the First Light"
+              },
+              "type": "mark"
+            },
+            {
+              "id": "6ac02474-3915-4cdc-a683-3ac7876c1667",
+              "data": {
+                "html": "เช้าวันใหม่เหนือขุนเขา"
+              },
+              "type": "heading"
+            },
+            {
+              "id": "491e64a9-6aca-440a-b2f7-2ae068950381",
+              "data": {
+                "mood": "night",
+                "time": "04:30",
+                "title": "ตื่นไปหาแสงแรกของวัน",
+                "anchor": "d2-0430",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "9b541ca6-48c0-4035-abd5-8a8ed5b9879f",
+              "data": {
+                "html": "เช้าวันที่สองเริ่มต้นตั้งแต่ตีสี่ครึ่งครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "c9af3417-82d9-4547-989a-edd69d7e4bb0",
+              "data": {
+                "html": "ยังมืดอยู่เลย อากาศก็หนาว แต่วันนี้มีภารกิจสำคัญที่พลาดไม่ได้"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "9205d67c-d65a-4c98-b3e6-9a10a7494e32",
+              "data": {
+                "html": "เราจะไปชมพระอาทิตย์ขึ้นที่ผาหัวสิงห์กันครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "35aff6b3-e1f5-44e2-9ec5-48b4ec1664f1",
+              "data": {
+                "item": {
+                  "mediaId": "977a72f6-32ac-4706-a287-f7bb9e7b6630"
+                },
+                "text": [],
+                "tone": "",
+                "layout": "polaroid",
+                "reveal": "",
+                "position": "left",
+                "besideCount": 3
+              },
+              "type": "image"
+            },
+            {
+              "id": "4e0e960a-9d5b-452c-bf6e-cd7cf53c4bfc",
+              "data": {
+                "html": "พี่ ๆ ในทริปเตรียมกาแฟมาแจกให้จิบระหว่างรอพระอาทิตย์ขึ้นด้วย"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "44710737-c4ba-4413-a832-3a7a7425d2e8",
+              "data": {
+                "html": "กาแฟร้อน ๆ หนึ่งแก้ว ท่ามกลางอากาศหนาวและภูเขาที่อยู่ตรงหน้า"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "141309a6-7156-497c-aef7-6b1146fb56f3",
+              "data": {
+                "html": "แค่นี้ก็ดีมากแล้วครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "94e7cfca-7b8f-4a8c-b682-08f399f742d3",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "22cad899-386d-418f-b102-0003cfa72031"
+                  },
+                  {
+                    "mediaId": "85c17337-d682-4e39-82ac-966d0142c76e"
+                  },
+                  {
+                    "mediaId": "c0f23f48-00a7-4030-869c-8af3d3c637eb"
+                  },
+                  {
+                    "mediaId": "7038d3cb-1c54-42cf-aef8-e22ec07e1782"
+                  },
+                  {
+                    "mediaId": "55690356-e109-4094-96d9-9e1012bf1ee4"
+                  },
+                  {
+                    "mediaId": "ebf9595b-f403-4e10-8f39-7f78affd86fb"
+                  }
+                ],
+                "layout": "film-strip",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "4c8739fc-3b78-4641-be39-ab72c9c820c5",
+              "data": {
+                "mood": "dawn",
+                "time": "Sunrise",
+                "title": "First Light at Mon Jong",
+                "anchor": "d2-m16",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "f76ae17c-de05-47cf-857a-cccef3bf336f",
+              "data": {
+                "html": "พอท้องฟ้าเริ่มสว่าง สีของภูเขาก็ค่อย ๆ เปลี่ยนไป"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "055af024-edd0-4080-919a-a48b52c59279",
+              "data": {
+                "html": "แสงอาทิตย์เริ่มปรากฏขึ้นจากขอบฟ้า ก่อนจะค่อย ๆ ส่องลงมาตามแนวภูเขาทีละส่วน"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "b48422f2-85ed-487e-b3fd-82b3b8640ff0",
+              "data": {
+                "html": "ทุกอย่างเกิดขึ้นอย่างช้า ๆ แต่สวยงามมาก"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "838b2296-177c-40da-88fb-6523539e0285",
+              "data": {
+                "html": "เหมือนมีใครสักคนกำลังกำกับภาพยนตร์อยู่ตรงหน้าเลยครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "a96d4520-b47b-4c70-8a4b-93d3113d9573",
+              "data": {
+                "html": "ทั้งแสง สี บรรยากาศ และจังหวะเวลาของธรรมชาติ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "dfa49734-0492-4259-b64c-53f494e6e615",
+              "data": {
+                "html": "ไม่มีอะไรต้องปรุงแต่งเพิ่มเลย"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "4d7b835f-2da5-416a-8a2a-d1402815fd68",
+              "data": {
+                "label": "",
+                "caption": "",
+                "mediaId": "bddd2f32-5a05-4c5c-a529-3a1362611bb6"
+              },
+              "type": "video"
+            },
+            {
+              "id": "4d945783-4bed-4692-9c41-0dc05d43fc4a",
+              "data": {
+                "item": {
+                  "mediaId": "7038d3cb-1c54-42cf-aef8-e22ec07e1782"
+                },
+                "text": [],
+                "tone": "",
+                "layout": "full",
+                "reveal": "",
+                "position": "",
+                "besideCount": 3
+              },
+              "type": "image"
+            },
+            {
+              "id": "c21ad2e0-61c4-4dd7-9844-718144b87633",
+              "data": {
+                "html": "บางครั้งการยอมตื่นเช้ากว่าปกติสักหน่อย ก็ทำให้เราได้เห็นโลกในมุมที่สวยกว่าที่เคยเห็นนะครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "bb79a017-c70b-449a-af98-88e0253f5811",
+              "data": {
+                "text": "Chapter 06 · Walking on the Whale"
+              },
+              "type": "mark"
+            },
+            {
+              "id": "fed1f90a-9098-4bb1-ba31-5bed4afb6c10",
+              "data": {
+                "mood": "morning",
+                "time": "ผาหลังวาฬ",
+                "title": "Walking on the Whale",
+                "anchor": "d2-m17",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "cf8df58c-e5de-4f41-96ad-b112b64c9ba7",
+              "data": {
+                "html": "อีกหนึ่งจุดที่ผมตั้งใจอยากมาเก็บภาพก็คือผาหลังวาฬครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "47a96dd2-06d5-4018-9697-6a933acc49c4",
+              "data": {
+                "html": "รูปร่างของแนวสันเขา เมื่อมองจากบางมุม ให้ความรู้สึกเหมือนกำลังยืนอยู่บนหลังของวาฬตัวใหญ่ที่กำลังแหวกว่ายอยู่ท่ามกลางภูเขา"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "0c67c0c9-9c4b-482b-ae5e-059b8ff9bf92",
+              "data": {
+                "html": "ผมเลยลองตั้งกล้องไว้ แล้วเดินเข้าไปอยู่ในเฟรม"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "95de5877-af85-49d6-9936-7b0bfe20fcd4",
+              "data": {
+                "html": "อยากได้ภาพที่ทำให้เห็นขนาดของตัวเราเมื่อเทียบกับธรรมชาติรอบ ๆ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "8838d4b0-4b5b-4153-a9f6-5bfe2754ba31",
+              "data": {
+                "html": "และผลลัพธ์ที่ได้ก็ชอบมากครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "138e5aa8-37b7-448e-8d89-0c85e17a2800",
+              "data": {
+                "item": {
+                  "mediaId": "858acb06-086f-44aa-8121-6b2e20887d4c"
+                },
+                "text": [],
+                "tone": "",
+                "layout": "spotlight",
+                "reveal": "",
+                "position": "",
+                "besideCount": 3
+              },
+              "type": "image"
+            },
+            {
+              "id": "31b60a76-12a8-4eee-a543-8b088d9434cb",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "ae7ce9ac-d35b-4a69-991a-d666161d363a"
+                  },
+                  {
+                    "mediaId": "42a17398-4136-4666-a106-e119759f2288"
+                  }
+                ],
+                "layout": "two-column",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "c63a0bd0-11e2-41af-8d0e-ba87c9bfe872",
+              "data": {
+                "label": "",
+                "caption": "",
+                "mediaId": "27c4abcb-f92f-490a-b740-1301c81d431a"
+              },
+              "type": "video"
+            },
+            {
+              "id": "f069375b-2848-438e-b3d2-e89a22fddfcf",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "2f39cb56-2c26-4769-b994-3a6bd66256d0"
+                  },
+                  {
+                    "mediaId": "b2e1ac13-01ce-4d9c-8da2-fe846c19a76d"
+                  },
+                  {
+                    "mediaId": "e1791900-e6fc-4857-ac43-ba3e5ed97d4c"
+                  },
+                  {
+                    "mediaId": "0ad47ec5-b577-45c9-9479-e3b0f4cb80a0"
+                  }
+                ],
+                "layout": "collage",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "f54f39b0-13ea-48d8-8112-5c7c12e3f815",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "ce552a7e-463d-4f0b-bbfc-37a086874826"
+                  },
+                  {
+                    "mediaId": "f1869fa1-8768-4876-ba4a-127a45b10126"
+                  },
+                  {
+                    "mediaId": "a1ffce5b-86ed-4ce3-b4cd-8b6e58efc10b"
+                  },
+                  {
+                    "mediaId": "6923884b-9ef9-4dd9-9e4d-cbb9c6a47912"
+                  }
+                ],
+                "layout": "film-strip",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "968e2ba3-bc39-4242-9c6c-ec3edc65ec8a",
+              "data": {
+                "text": "Chapter 07 · Time to Say Goodbye"
+              },
+              "type": "mark"
+            },
+            {
+              "id": "4e98058b-cf1d-4861-a63b-3235c095ec07",
+              "data": {
+                "mood": "morning",
+                "time": "Breakfast",
+                "title": "Time to Say Goodbye",
+                "anchor": "d2-m18",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "e2e98264-85c1-4d68-88a9-3baaff865ab5",
+              "data": {
+                "html": "หลังจากเก็บภาพและชมวิวกันจนพอใจแล้ว ก็ถึงเวลาที่ต้องกลับไปเก็บสัมภาระครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "646dd471-fbf7-469f-829f-7d7f4dcdf1f2",
+              "data": {
+                "html": "อาหารเช้าวันนี้มีข้าวแกงกะหรี่ไก่ทอด ขนมจีบ และซาลาเปา"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "9846120f-25f6-43e1-a895-5bd1fec3ed4a",
+              "data": {
+                "html": "ย้ำอีกครั้งครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "0b857eca-4507-4f4e-b2f1-f1d6dfa93e82",
+              "data": {
+                "html": "<strong>เดินป่าทริปนี้กินดีอยู่ดีมาก</strong>"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "60dfd718-5795-456a-ab59-f8eafc2d2ff5",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "3bd32e34-de2a-497d-bcef-45084f3bcbdf"
+                  },
+                  {
+                    "mediaId": "a2a28eb0-83ab-4645-afc2-e667857c080b"
+                  }
+                ],
+                "layout": "collage",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "8737da6d-26d8-4a92-aa37-6c577b74ab68",
+              "data": {
+                "html": "พอกินข้าวเสร็จ เก็บของเรียบร้อย พวกเราก็ถ่ายรูปร่วมกันอีกครั้งก่อนออกเดินทางลงจากดอย"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "f0cdc0f8-a2c8-4c88-8033-261a766b37f2",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "c6ed0653-2cc9-4575-9281-559df07efdb4"
+                  },
+                  {
+                    "mediaId": "445b415c-b4bd-4db0-9461-af072a7cb058"
+                  }
+                ],
+                "layout": "two-column",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "e0bc4a2c-7900-4901-a00e-d2f19f63b588",
+              "data": {
+                "html": "ตอนนั้นแอบใจหายเหมือนกันครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "cacf6fdb-2eeb-45a4-a229-255ce8fa4e70",
+              "data": {
+                "html": "เหมือนเพิ่งมาถึงได้ไม่นาน แต่ตอนนี้กำลังจะต้องเดินทางกลับแล้ว"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "c020c558-9c08-4d37-a092-da053ffe97b2",
+              "data": {
+                "html": "ทำไมเวลาที่มีความสุข มันถึงผ่านไปเร็วจัง",
+                "size": ""
+              },
+              "type": "thought"
+            },
+            {
+              "id": "7094ccd3-c16b-481f-949f-7b355a833902",
+              "data": {
+                "mood": "day",
+                "time": "The Way Back",
+                "title": "การเดินทางลงจากม่อนจอง",
+                "anchor": "d2-m19",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "45f73cc8-f437-4acb-a5a8-3fa48d4ee8ce",
+              "data": {
+                "html": "ขาลงใช้เวลาประมาณ 2–3 ชั่วโมงครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "75b0f1b1-2984-4483-9b59-b40dd6762c7a",
+              "data": {
+                "html": "ถึงจะไม่ได้ใช้แรงปีนขึ้นเหมือนขามา แต่ช่วงลงเข่าต้องรับแรงค่อนข้างมาก โดยเฉพาะถ้าแบกสัมภาระหนัก ๆ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "8fd7b2fe-0236-4a04-8a1b-fd98843a9782",
+              "data": {
+                "html": "ใครมาเดิน แนะนำให้ค่อย ๆ ลงตามจังหวะของตัวเอง ไม่ต้องรีบร้อนนะครับ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "6b405ac4-526c-4ec1-9b69-f03257eb246d",
+              "data": {
+                "html": "ส่วนผมเหมือนจะใช้แบตเตอรี่ไปเกือบหมดตั้งแต่ขาขึ้นแล้ว"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "02b7da0a-5613-4aba-8bcb-3284b795be02",
+              "data": {
+                "html": "ระหว่างเดินลงมีสิ่งที่คิดถึงอยู่สองอย่าง"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "d6c8431d-6b57-43aa-a9da-c065ae0e2b65",
+              "data": {
+                "html": "<strong>กาแฟ และการได้อาบน้ำครับ</strong>"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "54ee8bf8-9d72-47b1-b3ee-2f373e0d5de3",
+              "data": {
+                "html": "หลังจากเดินลงมาถึงจุดรับรถ เราก็นั่งรถ 4x4 กลับไปยังบ้านมูเซอ ก่อนเดินทางกลับเชียงใหม่"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "5354c5d1-b11d-452f-ac5a-1d91989240bd",
+              "data": {
+                "html": "และนั่นก็เป็นจุดสิ้นสุดของการเดินทางสองวันหนึ่งคืนครั้งนี้"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "c127e1df-1cb5-400b-b635-b6742283ee4c",
+              "data": {
+                "items": [
+                  {
+                    "mediaId": "a02ef8f8-8fa2-4717-819d-ceb717bf767c"
+                  },
+                  {
+                    "mediaId": "c48df131-6d3c-4759-9450-98134bc83629"
+                  },
+                  {
+                    "mediaId": "a3e9ae8f-6e37-42fd-bcbb-3b4aaa19b994"
+                  },
+                  {
+                    "mediaId": "108858c3-6bed-44dd-93c5-5115ba25762c"
+                  },
+                  {
+                    "mediaId": "d529ac76-2c8c-41ed-a94c-5d2752546153"
+                  },
+                  {
+                    "mediaId": "48c9cb8e-e0ef-412a-9109-447ed6041bdd"
+                  },
+                  {
+                    "mediaId": "667eee21-8909-4e5e-b473-f7a32d0b9e89"
+                  },
+                  {
+                    "mediaId": "8eec6121-68a1-4e4c-aa85-36fc79eaf1b7"
+                  },
+                  {
+                    "mediaId": "f72aa721-bcf9-4c7a-bcb5-352c31f67bc6"
+                  },
+                  {
+                    "mediaId": "b331a875-4af7-4afd-9f1b-9e81fb2900df"
+                  },
+                  {
+                    "mediaId": "3c86e0ee-0e75-44ca-883f-2668e4831fb1"
+                  },
+                  {
+                    "mediaId": "9b12ed00-b2de-4d01-a3e8-c2923fed63fc"
+                  }
+                ],
+                "layout": "film-strip",
+                "caption": "",
+                "position": ""
+              },
+              "type": "images"
+            },
+            {
+              "id": "088dcd80-6589-4ca3-ac27-d9e5c69d4f2a",
+              "data": {
+                "mood": "evening",
+                "time": "Epilogue",
+                "title": "A Letter to My Future Self",
+                "anchor": "epilogue",
+                "quietTitle": false
+              },
+              "type": "event"
+            },
+            {
+              "id": "c3fa3f63-8fe3-4d58-b2e0-d6b7d670d6d8",
+              "data": {
+                "html": "<i>To the person I am becoming.</i>"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "71004d31-94d8-4a7b-a7be-091a01d79bf7",
+              "data": {
+                "html": "ถึงตัวผมในอนาคต"
+              },
+              "type": "heading"
+            },
+            {
+              "id": "6187e0ac-c647-425b-a6cc-2940c905cb05",
+              "data": {
+                "html": "หวังว่าในวันที่กลับมาอ่านบันทึกนี้ จะยังจำความรู้สึกของตัวเองในช่วงเวลานั้นได้นะ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "2962bba6-552c-472e-b7a5-d92df7f1021d",
+              "data": {
+                "lines": [
+                  "จำได้ว่าเคยแบกกระเป๋าหนัก 15 กิโลกรัมขึ้นภูเขา",
+                  "จำได้ว่าเคยเหนื่อยจนต้องค่อย ๆ เดินขึ้นเนินหมาหอบทีละก้าว",
+                  "จำได้ว่าเคยนั่งกินชาบูท่ามกลางอากาศหนาว",
+                  "จำได้ว่าเคยยืนมองท้องฟ้าที่เต็มไปด้วยดวงดาว และตื่นตั้งแต่ตีสี่ครึ่งเพื่อออกไปพบกับแสงแรกของวัน"
+                ]
+              },
+              "type": "verse"
+            },
+            {
+              "id": "e444f5af-7b91-4449-85ad-82a4c6353088",
+              "data": {
+                "html": "รวมถึงจำได้ว่า ครั้งหนึ่งเราเคยเปิดใจให้กับการเดินทางในรูปแบบใหม่ ได้รู้จักผู้คนที่ไม่เคยรู้จักมาก่อน และได้ใช้เวลาสองวันที่มีความสุขมาก ๆ ร่วมกัน"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "5439e86a-0585-4ef6-83d4-edb98bcbd401",
+              "data": {
+                "html": "สิ่งที่ได้รับจากการเดินทางครั้งนี้ ไม่ได้มีเพียงภาพถ่ายสวย ๆ หรือการได้ไปเยือนสถานที่ที่อยากมานาน"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "45d28bdd-ee34-4f15-b9eb-0c439d9005a7",
+              "data": {
+                "html": "แต่เป็นการได้เรียนรู้ว่า โลกยังมีอะไรให้เราได้สัมผัสอีกมากมาย"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "6636f54d-7e41-442a-85a3-ffed5226eee9",
+              "data": {
+                "lines": [
+                  "ยังมีผู้คนอีกมากที่เราไม่เคยพบเจอ",
+                  "ยังมีสถานที่อีกมากที่เราไม่เคยเดินทางไปถึง",
+                  "และยังมีตัวเราอีกหลายมุมที่รอให้เราได้ทำความรู้จัก"
+                ]
+              },
+              "type": "verse"
+            },
+            {
+              "id": "c272ac5e-6fa5-4fd5-8b6a-9c2ae9a9d03e",
+              "data": {
+                "html": "หวังว่าจะยังมีความอยากรู้อยากเห็นแบบนี้อยู่เสมอ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "ff629cce-bdae-4fa0-af7e-35cf30168f6c",
+              "data": {
+                "html": "หวังว่าจะยังสนุกกับการลองทำอะไรใหม่ ๆ"
+              },
+              "type": "paragraph"
+            },
+            {
+              "id": "c2de4ca5-fa9c-4dc0-9b1e-60f3a93aea57",
+              "data": {
+                "html": "และหวังว่าจะยังให้เวลากับสิ่งที่ทำให้ตัวเองมีความสุข ไม่ว่าชีวิตในวันข้างหน้าจะเป็นอย่างไรก็ตาม"
+              },
+              "type": "paragraph"
+            }
+          ],
+          "closing": "",
+          "dayNumber": 2
+        }
+      ],
+      "trip": {
+        "id": "03a88145-62d5-49ab-90be-c091b1e2919c",
+        "slug": "mon-jong",
+        "tags": [
+          "hiking",
+          "mountain",
+          "camping"
+        ],
+        "title": "Mon Jong",
+        "status": "published",
+        "coverId": "b60e0ee4-77ef-4691-a0cf-202c17e1c436",
+        "endDate": "2026-12-08",
+        "summary": "บางครั้งการเดินทางไม่ได้พาเราไปพบเพียงสถานที่ใหม่ ๆ แต่ยังพาเราไปพบผู้คน ประสบการณ์ และตัวเราในมุมที่ไม่เคยรู้จักมาก่อน และนี่คือเรื่องราวสองวันหนึ่งคืนของผม บนภูเขาที่อยากมาเยือนตั้งแต่ปีที่แล้ว ม่อนจอง",
+        "epigraph": [
+          "บางครั้งการเดินทางไม่ได้พาเราไปพบเพียงสถานที่ใหม่ ๆ แต่ยังพาเราไปพบผู้คน ประสบการณ์ และตัวเราในมุมที่ไม่เคยรู้จักมาก่อน",
+          "และนี่คือเรื่องราวสองวันหนึ่งคืนของผม บนภูเขาที่อยากมาเยือนตั้งแต่ปีที่แล้ว"
+        ],
+        "location": "ม่อนจอง · อมก๋อย · เชียงใหม่",
+        "seoTitle": "ม่อนจอง — การเดินทางสู่สิ่งที่ไม่เคยรู้จัก",
+        "coverMeta": [
+          [
+            "Location",
+            "ม่อนจอง · อมก๋อย"
+          ],
+          [
+            "Date",
+            "07–08.12.2026"
+          ],
+          [
+            "With",
+            "ทุลักทุเลทริป"
+          ],
+          [
+            "Theme",
+            "Beyond the Comfort Zone"
+          ]
+        ],
+        "createdAt": "2026-12-09T10:37:05.12849+00:00",
+        "ogImageId": null,
+        "sortOrder": 0,
+        "startDate": "2026-12-07",
+        "updatedAt": "2026-12-13T06:30:11.149351+00:00",
+        "companions": "ทุลักทุเลทริป",
+        "titleLocal": "ม่อนจอง",
+        "publishedAt": "2026-12-13T07:26:12.669Z",
+        "durationLabel": "2 Days / 1 Night",
+        "seoDescription": "บางครั้งการเดินทางไม่ได้พาเราไปพบเพียงสถานที่ใหม่ ๆ แต่ยังพาเราไปพบผู้คน ประสบการณ์ และตัวเราในมุมที่ไม่เคยรู้จักมาก่อน และนี่คือเรื่องราวสองวันหนึ่งคืนของผม บนภูเขาที่อยากมาเยือนตั้งแต่ปีที่แล้ว ม่อนจอง",
+        "showPlaceholders": true,
+        "publishedVersionId": "6b2027f2-6838-42b3-a785-6e4c0b7cc898"
+      },
+      "media": [
+        {
+          "id": "c48df131-6d3c-4759-9450-98134bc83629",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/c48df131-6d3c-4759-9450-98134bc83629/mxhfkgp2.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 911366,
+          "focus": null,
+          "width": 1501,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/c48df131-6d3c-4759-9450-98134bc83629/mxhfkgp2-500.jpg",
+            "1000": "2026/c48df131-6d3c-4759-9450-98134bc83629/mxhfkgp2-1000.jpg"
+          },
+          "createdAt": "2026-12-10T10:45:26.07604+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-10T10:45:26.07604+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "d529ac76-2c8c-41ed-a94c-5d2752546153",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/d529ac76-2c8c-41ed-a94c-5d2752546153/mxhflx73.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 240506,
+          "focus": null,
+          "width": 1501,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/d529ac76-2c8c-41ed-a94c-5d2752546153/mxhflx73-500.jpg",
+            "1000": "2026/d529ac76-2c8c-41ed-a94c-5d2752546153/mxhflx73-1000.jpg"
+          },
+          "createdAt": "2026-12-10T10:46:11.960068+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-10T10:46:11.960068+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "b3b2e22b-0730-4e40-84b2-b7538b0a08db",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/b3b2e22b-0730-4e40-84b2-b7538b0a08db/mxhg45cn.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 320660,
+          "focus": null,
+          "width": 1080,
+          "camera": "",
+          "height": 1440,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/b3b2e22b-0730-4e40-84b2-b7538b0a08db/mxhg45cn-500.jpg",
+            "1000": "2026/b3b2e22b-0730-4e40-84b2-b7538b0a08db/mxhg45cn-1000.jpg"
+          },
+          "createdAt": "2026-12-10T11:00:39.137735+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-10T11:00:39.137735+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "0588d188-2064-4ae6-b99e-dbad879d9b76",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/0588d188-2064-4ae6-b99e-dbad879d9b76/mxhgbxqx.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 776771,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/0588d188-2064-4ae6-b99e-dbad879d9b76/mxhgbxqx-500.jpg",
+            "1000": "2026/0588d188-2064-4ae6-b99e-dbad879d9b76/mxhgbxqx-1000.jpg"
+          },
+          "createdAt": "2026-12-10T11:06:56.29342+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "12:24",
+          "updatedAt": "2026-12-10T11:06:56.29342+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "9a307091-954b-465e-942d-873ead670acd",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/9a307091-954b-465e-942d-873ead670acd/mxhgdpo3.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 1332233,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/9a307091-954b-465e-942d-873ead670acd/mxhgdpo3-500.jpg",
+            "1000": "2026/9a307091-954b-465e-942d-873ead670acd/mxhgdpo3-1000.jpg"
+          },
+          "createdAt": "2026-12-10T11:08:05.425509+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "11:36",
+          "updatedAt": "2026-12-10T11:08:05.425509+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "f72aa721-bcf9-4c7a-bcb5-352c31f67bc6",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/f72aa721-bcf9-4c7a-bcb5-352c31f67bc6/mxin9755.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 315050,
+          "focus": null,
+          "width": 1501,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/f72aa721-bcf9-4c7a-bcb5-352c31f67bc6/mxin9755-500.webp",
+            "1000": "2026/f72aa721-bcf9-4c7a-bcb5-352c31f67bc6/mxin9755-1000.webp"
+          },
+          "createdAt": "2026-12-11T07:08:01.078637+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T07:08:01.078637+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "c1460c48-f079-469d-8149-ecacb192a8e3",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/c1460c48-f079-469d-8149-ecacb192a8e3/mxiqjria.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 916581,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": null,
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/c1460c48-f079-469d-8149-ecacb192a8e3/mxiqjria-500.jpg",
+            "1000": "2026/c1460c48-f079-469d-8149-ecacb192a8e3/mxiqjria-1000.jpg"
+          },
+          "createdAt": "2026-12-11T08:40:14.227003+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "22:56",
+          "updatedAt": "2026-12-11T08:40:14.227003+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "85c17337-d682-4e39-82ac-966d0142c76e",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/85c17337-d682-4e39-82ac-966d0142c76e/mxiqq98y.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 51422,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/85c17337-d682-4e39-82ac-966d0142c76e/mxiqq98y-500.webp",
+            "1000": "2026/85c17337-d682-4e39-82ac-966d0142c76e/mxiqq98y-1000.webp"
+          },
+          "createdAt": "2026-12-11T08:45:15.803601+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-08",
+          "takenTime": "06:31",
+          "updatedAt": "2026-12-11T08:45:15.803601+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "c6ed0653-2cc9-4575-9281-559df07efdb4",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/c6ed0653-2cc9-4575-9281-559df07efdb4/mxiqqgut.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 37976,
+          "focus": null,
+          "width": 1501,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/c6ed0653-2cc9-4575-9281-559df07efdb4/mxiqqgut-500.webp",
+            "1000": "2026/c6ed0653-2cc9-4575-9281-559df07efdb4/mxiqqgut-1000.webp"
+          },
+          "createdAt": "2026-12-11T08:45:25.391958+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T08:45:25.391958+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "31464c09-e5d6-4cb0-809f-af61f8e0dc96",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/31464c09-e5d6-4cb0-809f-af61f8e0dc96/mxhfvpa2.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 739021,
+          "focus": null,
+          "width": 2000,
+          "camera": "",
+          "height": 1500,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/31464c09-e5d6-4cb0-809f-af61f8e0dc96/mxhfvpa2-500.jpg",
+            "1000": "2026/31464c09-e5d6-4cb0-809f-af61f8e0dc96/mxhfvpa2-1000.jpg"
+          },
+          "createdAt": "2026-12-10T10:53:59.606602+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-11-30",
+          "takenTime": "07:50",
+          "updatedAt": "2026-12-10T10:53:59.606602+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "2ddfb6dc-69d3-4c08-baa6-8239c056227f",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/2ddfb6dc-69d3-4c08-baa6-8239c056227f/mxhfzjuy.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 610464,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/2ddfb6dc-69d3-4c08-baa6-8239c056227f/mxhfzjuy-500.jpg",
+            "1000": "2026/2ddfb6dc-69d3-4c08-baa6-8239c056227f/mxhfzjuy-1000.jpg"
+          },
+          "createdAt": "2026-12-10T10:57:10.941944+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "08:33",
+          "updatedAt": "2026-12-10T10:57:10.941944+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "8eec6121-68a1-4e4c-aa85-36fc79eaf1b7",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/8eec6121-68a1-4e4c-aa85-36fc79eaf1b7/mxhg8ws2.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 1538907,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/8eec6121-68a1-4e4c-aa85-36fc79eaf1b7/mxhg8ws2-500.jpg",
+            "1000": "2026/8eec6121-68a1-4e4c-aa85-36fc79eaf1b7/mxhg8ws2-1000.jpg"
+          },
+          "createdAt": "2026-12-10T11:05:10.094877+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "10:29",
+          "updatedAt": "2026-12-10T11:05:10.094877+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "07eac923-7f4b-4c49-a768-d2fb427a0d6c",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/07eac923-7f4b-4c49-a768-d2fb427a0d6c/mxhgbvau.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 985882,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/07eac923-7f4b-4c49-a768-d2fb427a0d6c/mxhgbvau-500.jpg",
+            "1000": "2026/07eac923-7f4b-4c49-a768-d2fb427a0d6c/mxhgbvau-1000.jpg"
+          },
+          "createdAt": "2026-12-10T11:06:59.735883+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "13:10",
+          "updatedAt": "2026-12-10T11:06:59.735883+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "6a2caa1e-0481-48b5-8db1-edd765a17803",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/6a2caa1e-0481-48b5-8db1-edd765a17803/mxhge54a.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 1139319,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/6a2caa1e-0481-48b5-8db1-edd765a17803/mxhge54a-500.jpg",
+            "1000": "2026/6a2caa1e-0481-48b5-8db1-edd765a17803/mxhge54a-1000.jpg"
+          },
+          "createdAt": "2026-12-10T11:09:03.717525+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "12:42",
+          "updatedAt": "2026-12-10T11:09:03.717525+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "b331a875-4af7-4afd-9f1b-9e81fb2900df",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/b331a875-4af7-4afd-9f1b-9e81fb2900df/mxiqftse.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 433442,
+          "focus": null,
+          "width": 2000,
+          "camera": "",
+          "height": 1501,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/b331a875-4af7-4afd-9f1b-9e81fb2900df/mxiqftse-500.webp",
+            "1000": "2026/b331a875-4af7-4afd-9f1b-9e81fb2900df/mxiqftse-1000.webp"
+          },
+          "createdAt": "2026-12-11T08:37:09.360508+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T08:37:09.360508+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "06ae28eb-8b38-4102-859d-0f66342bf2ca",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/06ae28eb-8b38-4102-859d-0f66342bf2ca/mxiqjulr.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 901562,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": null,
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/06ae28eb-8b38-4102-859d-0f66342bf2ca/mxiqjulr-500.jpg",
+            "1000": "2026/06ae28eb-8b38-4102-859d-0f66342bf2ca/mxiqjulr-1000.jpg"
+          },
+          "createdAt": "2026-12-11T08:40:18.050711+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "22:36",
+          "updatedAt": "2026-12-11T08:40:18.050711+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "c0f23f48-00a7-4030-869c-8af3d3c637eb",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/c0f23f48-00a7-4030-869c-8af3d3c637eb/mxiqq5tb.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 91852,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/c0f23f48-00a7-4030-869c-8af3d3c637eb/mxiqq5tb-500.webp",
+            "1000": "2026/c0f23f48-00a7-4030-869c-8af3d3c637eb/mxiqq5tb-1000.webp"
+          },
+          "createdAt": "2026-12-11T08:45:11.8005+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-08",
+          "takenTime": "06:23",
+          "updatedAt": "2026-12-11T08:45:11.8005+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "445b415c-b4bd-4db0-9461-af072a7cb058",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/445b415c-b4bd-4db0-9461-af072a7cb058/mxiqqi2r.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 28170,
+          "focus": null,
+          "width": 1501,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/445b415c-b4bd-4db0-9461-af072a7cb058/mxiqqi2r-500.webp",
+            "1000": "2026/445b415c-b4bd-4db0-9461-af072a7cb058/mxiqqi2r-1000.webp"
+          },
+          "createdAt": "2026-12-11T08:45:27.137328+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T08:45:27.137328+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "7038d3cb-1c54-42cf-aef8-e22ec07e1782",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/7038d3cb-1c54-42cf-aef8-e22ec07e1782/mxiqqmsh.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 54026,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/7038d3cb-1c54-42cf-aef8-e22ec07e1782/mxiqqmsh-500.webp",
+            "1000": "2026/7038d3cb-1c54-42cf-aef8-e22ec07e1782/mxiqqmsh-1000.webp"
+          },
+          "createdAt": "2026-12-11T08:45:34.796785+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-08",
+          "takenTime": "06:37",
+          "updatedAt": "2026-12-11T08:45:34.796785+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "667eee21-8909-4e5e-b473-f7a32d0b9e89",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/667eee21-8909-4e5e-b473-f7a32d0b9e89/mxhflbu2.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 976568,
+          "focus": null,
+          "width": 2000,
+          "camera": "",
+          "height": 1501,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/667eee21-8909-4e5e-b473-f7a32d0b9e89/mxhflbu2-500.jpg",
+            "1000": "2026/667eee21-8909-4e5e-b473-f7a32d0b9e89/mxhflbu2-1000.jpg"
+          },
+          "createdAt": "2026-12-10T10:45:56.277248+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-10T10:45:56.277248+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "48c9cb8e-e0ef-412a-9109-447ed6041bdd",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/48c9cb8e-e0ef-412a-9109-447ed6041bdd/mxhfpw42.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 911896,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/48c9cb8e-e0ef-412a-9109-447ed6041bdd/mxhfpw42-500.jpg",
+            "1000": "2026/48c9cb8e-e0ef-412a-9109-447ed6041bdd/mxhfpw42-1000.jpg"
+          },
+          "createdAt": "2026-12-10T10:49:25.445086+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "22:46",
+          "updatedAt": "2026-12-10T10:49:25.445086+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "87b9c3c3-27a4-426e-9287-52c83c5f325d",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/87b9c3c3-27a4-426e-9287-52c83c5f325d/mxhfw0ff.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 684999,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/87b9c3c3-27a4-426e-9287-52c83c5f325d/mxhfw0ff-500.jpg",
+            "1000": "2026/87b9c3c3-27a4-426e-9287-52c83c5f325d/mxhfw0ff-1000.jpg"
+          },
+          "createdAt": "2026-12-10T10:54:11.130388+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "02:35",
+          "updatedAt": "2026-12-10T10:54:11.130388+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "a02ef8f8-8fa2-4717-819d-ceb717bf767c",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/a02ef8f8-8fa2-4717-819d-ceb717bf767c/mxhg9c1j.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 1605476,
+          "focus": null,
+          "width": 2000,
+          "camera": "",
+          "height": 1501,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/a02ef8f8-8fa2-4717-819d-ceb717bf767c/mxhg9c1j-500.jpg",
+            "1000": "2026/a02ef8f8-8fa2-4717-819d-ceb717bf767c/mxhg9c1j-1000.jpg"
+          },
+          "createdAt": "2026-12-10T11:05:32.63865+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-10T11:05:32.63865+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "acf66085-8d0f-4673-9246-c902f4a14a07",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/acf66085-8d0f-4673-9246-c902f4a14a07/mxhgcnpg.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 738913,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/acf66085-8d0f-4673-9246-c902f4a14a07/mxhgcnpg-500.jpg",
+            "1000": "2026/acf66085-8d0f-4673-9246-c902f4a14a07/mxhgcnpg-1000.jpg"
+          },
+          "createdAt": "2026-12-10T11:07:18.528391+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "12:24",
+          "updatedAt": "2026-12-10T11:07:18.528391+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "06b43cfd-668c-4ff1-8d9a-2b1e48d89c26",
+          "alt": "",
+          "kind": "video",
+          "mime": "video/quicktime",
+          "note": "",
+          "path": "2026/06b43cfd-668c-4ff1-8d9a-2b1e48d89c26/clip.mov",
+          "tags": [],
+          "album": null,
+          "bytes": 27778139,
+          "focus": null,
+          "width": 1080,
+          "camera": "",
+          "height": 1920,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": "3fdf6ac8-842c-41fa-b86f-16791e5e8371",
+          "variants": {},
+          "createdAt": "2026-12-11T07:10:21.435818+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T07:10:21.435818+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "078bea5c-1d17-43bf-8cae-574704dd1c0b",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/078bea5c-1d17-43bf-8cae-574704dd1c0b/mxiqjl0j.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 875738,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": null,
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/078bea5c-1d17-43bf-8cae-574704dd1c0b/mxiqjl0j-500.jpg",
+            "1000": "2026/078bea5c-1d17-43bf-8cae-574704dd1c0b/mxiqjl0j-1000.jpg"
+          },
+          "createdAt": "2026-12-11T08:40:07.17954+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "22:11",
+          "updatedAt": "2026-12-11T08:40:07.17954+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "e6b944b8-cedc-4caa-b960-fc46728d29c4",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/e6b944b8-cedc-4caa-b960-fc46728d29c4/mxiqjxjg.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 778775,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": null,
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/e6b944b8-cedc-4caa-b960-fc46728d29c4/mxiqjxjg-500.jpg",
+            "1000": "2026/e6b944b8-cedc-4caa-b960-fc46728d29c4/mxiqjxjg-1000.jpg"
+          },
+          "createdAt": "2026-12-11T08:40:21.268056+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "22:44",
+          "updatedAt": "2026-12-11T08:40:21.268056+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "b56e5160-fd59-4249-ab25-bafa17030129",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/b56e5160-fd59-4249-ab25-bafa17030129/mxiqk01e.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 911896,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": null,
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/b56e5160-fd59-4249-ab25-bafa17030129/mxiqk01e-500.jpg",
+            "1000": "2026/b56e5160-fd59-4249-ab25-bafa17030129/mxiqk01e-1000.jpg"
+          },
+          "createdAt": "2026-12-11T08:40:25.412946+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "22:46",
+          "updatedAt": "2026-12-11T08:40:25.412946+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "a3e9ae8f-6e37-42fd-bcbb-3b4aaa19b994",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/a3e9ae8f-6e37-42fd-bcbb-3b4aaa19b994/mxhflne1.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 345132,
+          "focus": null,
+          "width": 1501,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/a3e9ae8f-6e37-42fd-bcbb-3b4aaa19b994/mxhflne1-500.jpg",
+            "1000": "2026/a3e9ae8f-6e37-42fd-bcbb-3b4aaa19b994/mxhflne1-1000.jpg"
+          },
+          "createdAt": "2026-12-10T10:46:01.78275+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-10T10:46:01.78275+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "22cad899-386d-418f-b102-0003cfa72031",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/22cad899-386d-418f-b102-0003cfa72031/mxhfq4tx.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 309653,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/22cad899-386d-418f-b102-0003cfa72031/mxhfq4tx-500.jpg",
+            "1000": "2026/22cad899-386d-418f-b102-0003cfa72031/mxhfq4tx-1000.jpg"
+          },
+          "createdAt": "2026-12-10T10:49:36.393307+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-08",
+          "takenTime": "05:42",
+          "updatedAt": "2026-12-10T10:49:36.393307+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "5accb782-e087-4dbd-8896-a03621b7b204",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/5accb782-e087-4dbd-8896-a03621b7b204/mxhg12ld.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 607387,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/5accb782-e087-4dbd-8896-a03621b7b204/mxhg12ld-500.jpg",
+            "1000": "2026/5accb782-e087-4dbd-8896-a03621b7b204/mxhg12ld-1000.jpg"
+          },
+          "createdAt": "2026-12-10T10:58:13.614844+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "06:35",
+          "updatedAt": "2026-12-10T10:58:13.614844+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "5c7c2e6e-ae36-4ee0-ae68-2014c468ccf2",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/5c7c2e6e-ae36-4ee0-ae68-2014c468ccf2/mxhgb8di.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 1665492,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/5c7c2e6e-ae36-4ee0-ae68-2014c468ccf2/mxhgb8di-500.jpg",
+            "1000": "2026/5c7c2e6e-ae36-4ee0-ae68-2014c468ccf2/mxhgb8di-1000.jpg"
+          },
+          "createdAt": "2026-12-10T11:06:19.493028+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "11:39",
+          "updatedAt": "2026-12-10T11:06:19.493028+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "693f3af1-8849-497c-aead-8213c8766e00",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/693f3af1-8849-497c-aead-8213c8766e00/mxhgcqcr.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 1705448,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/693f3af1-8849-497c-aead-8213c8766e00/mxhgcqcr-500.jpg",
+            "1000": "2026/693f3af1-8849-497c-aead-8213c8766e00/mxhgcqcr-1000.jpg"
+          },
+          "createdAt": "2026-12-10T11:07:45.482938+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "12:18",
+          "updatedAt": "2026-12-10T11:07:45.482938+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "c1484e69-771b-47a8-a188-d537f5f934f5",
+          "alt": "",
+          "kind": "video",
+          "mime": "video/quicktime",
+          "note": "",
+          "path": "2026/c1484e69-771b-47a8-a188-d537f5f934f5/clip.mov",
+          "tags": [],
+          "album": null,
+          "bytes": 20591173,
+          "focus": null,
+          "width": 1080,
+          "camera": "",
+          "height": 1920,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": "0446bead-f30f-49e8-8bb5-ed62c28a818b",
+          "variants": {},
+          "createdAt": "2026-12-11T07:06:27.385879+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T07:06:27.385879+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "316f4cfe-2e98-4e4a-9178-bae6664d0022",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/316f4cfe-2e98-4e4a-9178-bae6664d0022/mxiqdcl9.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 523348,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/316f4cfe-2e98-4e4a-9178-bae6664d0022/mxiqdcl9-500.webp",
+            "1000": "2026/316f4cfe-2e98-4e4a-9178-bae6664d0022/mxiqdcl9-1000.webp"
+          },
+          "createdAt": "2026-12-11T08:35:14.221301+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "15:35",
+          "updatedAt": "2026-12-11T08:35:14.221301+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "93daf181-8e0b-45e1-95b6-2a41e918ff30",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/93daf181-8e0b-45e1-95b6-2a41e918ff30/mxiqjp70.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 729028,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": null,
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/93daf181-8e0b-45e1-95b6-2a41e918ff30/mxiqjp70-500.jpg",
+            "1000": "2026/93daf181-8e0b-45e1-95b6-2a41e918ff30/mxiqjp70-1000.jpg"
+          },
+          "createdAt": "2026-12-11T08:40:10.230715+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "22:58",
+          "updatedAt": "2026-12-11T08:40:10.230715+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "473b9981-b7ff-4a2d-844b-58cb707d13ab",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/473b9981-b7ff-4a2d-844b-58cb707d13ab/mxiqk385.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 865428,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": null,
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/473b9981-b7ff-4a2d-844b-58cb707d13ab/mxiqk385-500.jpg",
+            "1000": "2026/473b9981-b7ff-4a2d-844b-58cb707d13ab/mxiqk385-1000.jpg"
+          },
+          "createdAt": "2026-12-11T08:40:28.772221+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "22:49",
+          "updatedAt": "2026-12-11T08:40:28.772221+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "977a72f6-32ac-4706-a287-f7bb9e7b6630",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/977a72f6-32ac-4706-a287-f7bb9e7b6630/mxiqn921.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 98562,
+          "focus": null,
+          "width": 1501,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/977a72f6-32ac-4706-a287-f7bb9e7b6630/mxiqn921-500.webp",
+            "1000": "2026/977a72f6-32ac-4706-a287-f7bb9e7b6630/mxiqn921-1000.webp"
+          },
+          "createdAt": "2026-12-11T08:42:55.695418+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T08:42:55.695418+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "27c4abcb-f92f-490a-b740-1301c81d431a",
+          "alt": "",
+          "kind": "video",
+          "mime": "video/mp4",
+          "note": "",
+          "path": "2026/27c4abcb-f92f-490a-b740-1301c81d431a/clip.mp4",
+          "tags": [],
+          "album": null,
+          "bytes": 46511709,
+          "focus": null,
+          "width": 1080,
+          "camera": "",
+          "height": 1920,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": "74176734-4737-4788-bc34-039959c59535",
+          "variants": {},
+          "createdAt": "2026-12-11T09:04:57.138457+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T09:04:57.138457+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "108858c3-6bed-44dd-93c5-5115ba25762c",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/108858c3-6bed-44dd-93c5-5115ba25762c/mxhflrnz.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 580510,
+          "focus": null,
+          "width": 1501,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/108858c3-6bed-44dd-93c5-5115ba25762c/mxhflrnz-500.jpg",
+            "1000": "2026/108858c3-6bed-44dd-93c5-5115ba25762c/mxhflrnz-1000.jpg"
+          },
+          "createdAt": "2026-12-10T10:46:09.015213+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-10T10:46:09.015213+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "ebf9595b-f403-4e10-8f39-7f78affd86fb",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/ebf9595b-f403-4e10-8f39-7f78affd86fb/mxiqrcuk.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 300439,
+          "focus": null,
+          "width": 2000,
+          "camera": "",
+          "height": 1500,
+          "tripId": null,
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/ebf9595b-f403-4e10-8f39-7f78affd86fb/mxiqrcuk-500.jpg",
+            "1000": "2026/ebf9595b-f403-4e10-8f39-7f78affd86fb/mxiqrcuk-1000.jpg"
+          },
+          "createdAt": "2026-12-11T08:46:07.355588+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-08",
+          "takenTime": "06:09",
+          "updatedAt": "2026-12-11T08:46:07.355588+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "55690356-e109-4094-96d9-9e1012bf1ee4",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/jpeg",
+          "note": "",
+          "path": "2026/55690356-e109-4094-96d9-9e1012bf1ee4/mxiqrf3i.jpg",
+          "tags": [],
+          "album": null,
+          "bytes": 892536,
+          "focus": null,
+          "width": 2000,
+          "camera": "",
+          "height": 1500,
+          "tripId": null,
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/55690356-e109-4094-96d9-9e1012bf1ee4/mxiqrf3i-500.jpg",
+            "1000": "2026/55690356-e109-4094-96d9-9e1012bf1ee4/mxiqrf3i-1000.jpg"
+          },
+          "createdAt": "2026-12-11T08:46:11.350511+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-08",
+          "takenTime": "06:09",
+          "updatedAt": "2026-12-11T08:46:11.350511+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "858acb06-086f-44aa-8121-6b2e20887d4c",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/858acb06-086f-44aa-8121-6b2e20887d4c/mxiqv6bw.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 397398,
+          "focus": null,
+          "width": 2000,
+          "camera": "",
+          "height": 1333,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/858acb06-086f-44aa-8121-6b2e20887d4c/mxiqv6bw-500.webp",
+            "1000": "2026/858acb06-086f-44aa-8121-6b2e20887d4c/mxiqv6bw-1000.webp"
+          },
+          "createdAt": "2026-12-11T08:49:08.537607+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-08",
+          "takenTime": "07:03",
+          "updatedAt": "2026-12-11T08:49:08.537607+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "bddd2f32-5a05-4c5c-a529-3a1362611bb6",
+          "alt": "",
+          "kind": "video",
+          "mime": "video/quicktime",
+          "note": "",
+          "path": "2026/bddd2f32-5a05-4c5c-a529-3a1362611bb6/clip.mov",
+          "tags": [],
+          "album": null,
+          "bytes": 22125081,
+          "focus": null,
+          "width": 2160,
+          "camera": "",
+          "height": 3840,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": "2f4182dc-de2f-4095-82e6-8a5a3bd88458",
+          "variants": {},
+          "createdAt": "2026-12-11T08:52:33.338764+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T08:52:33.338764+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "3bd32e34-de2a-497d-bcef-45084f3bcbdf",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/3bd32e34-de2a-497d-bcef-45084f3bcbdf/mxirmijd.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 851652,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/3bd32e34-de2a-497d-bcef-45084f3bcbdf/mxirmijd-500.webp",
+            "1000": "2026/3bd32e34-de2a-497d-bcef-45084f3bcbdf/mxirmijd-1000.webp"
+          },
+          "createdAt": "2026-12-11T09:10:23.421353+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-08",
+          "takenTime": "09:03",
+          "updatedAt": "2026-12-11T09:10:23.421353+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "f9e494ab-89ff-48f3-81b4-22e82e29440f",
+          "alt": "ผมสะพายเป้สีส้มที่ป้ายทางเดินขึ้นม่อนจอง",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/f9e494ab-89ff-48f3-81b4-22e82e29440f/mxkgsqbo.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 948146,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/f9e494ab-89ff-48f3-81b4-22e82e29440f/mxkgsqbo-500.webp",
+            "1000": "2026/f9e494ab-89ff-48f3-81b4-22e82e29440f/mxkgsqbo-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:43:00.123063+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "11:24",
+          "updatedAt": "2026-12-12T13:43:00.123063+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "c90c4e83-ad62-4f22-b39e-2dc7b75dbd0e",
+          "alt": "ทางชันขึ้นเนินหมาหอบ",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/c90c4e83-ad62-4f22-b39e-2dc7b75dbd0e/mxkgt075.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 741014,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/c90c4e83-ad62-4f22-b39e-2dc7b75dbd0e/mxkgt075-500.webp",
+            "1000": "2026/c90c4e83-ad62-4f22-b39e-2dc7b75dbd0e/mxkgt075-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:43:15.967971+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "13:10",
+          "updatedAt": "2026-12-12T13:43:15.967971+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "10e191bf-ec46-4e75-84ed-431eeefb25ce",
+          "alt": "ผมกับเป้และไม้เท้าบนเนินหมาหอบ",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/10e191bf-ec46-4e75-84ed-431eeefb25ce/mxkgtcc6.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 335974,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/10e191bf-ec46-4e75-84ed-431eeefb25ce/mxkgtcc6-500.webp",
+            "1000": "2026/10e191bf-ec46-4e75-84ed-431eeefb25ce/mxkgtcc6-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:43:24.293719+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "13:33",
+          "updatedAt": "2026-12-12T13:43:24.293719+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "abac60bc-4d46-4504-b3bb-6708701797ab",
+          "alt": "ผมกับป้ายเนินหมาหอบ",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/abac60bc-4d46-4504-b3bb-6708701797ab/mxkgtirt.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 545394,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/abac60bc-4d46-4504-b3bb-6708701797ab/mxkgtirt-500.webp",
+            "1000": "2026/abac60bc-4d46-4504-b3bb-6708701797ab/mxkgtirt-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:43:36.723822+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "13:24",
+          "updatedAt": "2026-12-12T13:43:36.723822+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "8e7e46a5-34b7-4da7-be06-4f8c7306b74e",
+          "alt": "นั่งมองภูเขากับเพื่อนร่วมทาง",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/8e7e46a5-34b7-4da7-be06-4f8c7306b74e/mxkgtsdf.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 148584,
+          "focus": null,
+          "width": 1368,
+          "camera": "",
+          "height": 912,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/8e7e46a5-34b7-4da7-be06-4f8c7306b74e/mxkgtsdf-500.webp",
+            "1000": "2026/8e7e46a5-34b7-4da7-be06-4f8c7306b74e/mxkgtsdf-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:43:39.300402+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "16:22",
+          "updatedAt": "2026-12-12T13:43:39.300402+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "bcbc9b2a-9451-47aa-a676-fc78d560358b",
+          "alt": "เอนตัวบนสันเขาหน้าผาหัวสิงห์",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/bcbc9b2a-9451-47aa-a676-fc78d560358b/mxkgtucu.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 461694,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/bcbc9b2a-9451-47aa-a676-fc78d560358b/mxkgtucu-500.webp",
+            "1000": "2026/bcbc9b2a-9451-47aa-a676-fc78d560358b/mxkgtucu-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:43:55.550354+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "17:19",
+          "updatedAt": "2026-12-12T13:43:55.550354+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "b89e0a3e-ab47-4a1a-8749-6965c27b534d",
+          "alt": "ยืนบนแนวสันเขายามเย็น",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/b89e0a3e-ab47-4a1a-8749-6965c27b534d/mxkgu6w9.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 384840,
+          "focus": null,
+          "width": 1333,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/b89e0a3e-ab47-4a1a-8749-6965c27b534d/mxkgu6w9-500.webp",
+            "1000": "2026/b89e0a3e-ab47-4a1a-8749-6965c27b534d/mxkgu6w9-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:44:16.395323+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "17:40",
+          "updatedAt": "2026-12-12T13:44:16.395323+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "99641be7-7bb1-497f-b75d-b89bd7411c06",
+          "alt": "ทุ่งหญ้าสีทองตามแนวสันเขา",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/99641be7-7bb1-497f-b75d-b89bd7411c06/mxkgun09.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 237978,
+          "focus": null,
+          "width": 2000,
+          "camera": "",
+          "height": 1333,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/99641be7-7bb1-497f-b75d-b89bd7411c06/mxkgun09-500.webp",
+            "1000": "2026/99641be7-7bb1-497f-b75d-b89bd7411c06/mxkgun09-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:44:50.195911+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "17:56",
+          "updatedAt": "2026-12-12T13:44:50.195911+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "15749e77-e10a-4561-9b19-1e11f6e44d37",
+          "alt": "นั่งบนทุ่งหญ้าสีทอง",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/15749e77-e10a-4561-9b19-1e11f6e44d37/mxkgvd1h.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 344474,
+          "focus": null,
+          "width": 1333,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/15749e77-e10a-4561-9b19-1e11f6e44d37/mxkgvd1h-500.webp",
+            "1000": "2026/15749e77-e10a-4561-9b19-1e11f6e44d37/mxkgvd1h-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:45:18.980675+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "17:58",
+          "updatedAt": "2026-12-12T13:45:18.980675+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "676bf267-32c9-4d8a-b903-54a24e43d25a",
+          "alt": "ชูตะเกียงตอนพระอาทิตย์ตก",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/676bf267-32c9-4d8a-b903-54a24e43d25a/mxkgvzcq.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 50850,
+          "focus": null,
+          "width": 1333,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/676bf267-32c9-4d8a-b903-54a24e43d25a/mxkgvzcq-500.webp",
+            "1000": "2026/676bf267-32c9-4d8a-b903-54a24e43d25a/mxkgvzcq-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:45:43.486836+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "18:10",
+          "updatedAt": "2026-12-12T13:45:43.486836+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "10ce1a6a-37cb-4c73-aba7-5d1143f82ede",
+          "alt": "หม้อชาบู เนื้อ และผักบนผ้าปู",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/10ce1a6a-37cb-4c73-aba7-5d1143f82ede/mxkgwi5k.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 261808,
+          "focus": null,
+          "width": 2000,
+          "camera": "",
+          "height": 1125,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/10ce1a6a-37cb-4c73-aba7-5d1143f82ede/mxkgwi5k-500.webp",
+            "1000": "2026/10ce1a6a-37cb-4c73-aba7-5d1143f82ede/mxkgwi5k-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:45:48.292191+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "19:00",
+          "updatedAt": "2026-12-12T13:45:48.292191+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "ae7ce9ac-d35b-4a69-991a-d666161d363a",
+          "alt": "ยืนเหนือทะเลหมอกยามเช้า",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/ae7ce9ac-d35b-4a69-991a-d666161d363a/mxkgwltw.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 153186,
+          "focus": null,
+          "width": 2000,
+          "camera": "",
+          "height": 1333,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/ae7ce9ac-d35b-4a69-991a-d666161d363a/mxkgwltw-500.webp",
+            "1000": "2026/ae7ce9ac-d35b-4a69-991a-d666161d363a/mxkgwltw-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:46:18.56548+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-08",
+          "takenTime": "06:46",
+          "updatedAt": "2026-12-12T13:46:18.56548+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "42a17398-4136-4666-a106-e119759f2288",
+          "alt": "แนวหน้าผาของสันเขา",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/42a17398-4136-4666-a106-e119759f2288/mxkgx97z.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 306802,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/42a17398-4136-4666-a106-e119759f2288/mxkgx97z-500.webp",
+            "1000": "2026/42a17398-4136-4666-a106-e119759f2288/mxkgx97z-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:46:23.918362+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-08",
+          "takenTime": "07:39",
+          "updatedAt": "2026-12-12T13:46:23.918362+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "9143295e-eff6-4600-a349-77b865b3aa31",
+          "alt": "เส้นทางรถ 4x4 ไปจุดเริ่มเดิน",
+          "kind": "video",
+          "mime": "video/mp4",
+          "note": "",
+          "path": "2026/9143295e-eff6-4600-a349-77b865b3aa31/clip.mp4",
+          "tags": [],
+          "album": null,
+          "bytes": 41843586,
+          "focus": null,
+          "width": 720,
+          "camera": "",
+          "height": 1280,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": "5c159358-546c-4c96-a068-b8c5d95bce1b",
+          "variants": {},
+          "createdAt": "2026-12-12T13:47:53.164415+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T13:47:53.164415+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "753f66f8-6a4f-4edf-832f-3dae19f8e9f7",
+          "alt": "เดินป่าใต้ต้นสน",
+          "kind": "video",
+          "mime": "video/mp4",
+          "note": "",
+          "path": "2026/753f66f8-6a4f-4edf-832f-3dae19f8e9f7/clip.mp4",
+          "tags": [],
+          "album": null,
+          "bytes": 11591316,
+          "focus": null,
+          "width": 720,
+          "camera": "",
+          "height": 1280,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": "1168abee-a694-4823-aecb-2de923b3bf95",
+          "variants": {},
+          "createdAt": "2026-12-12T13:48:18.761259+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T13:48:18.761259+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "c1c3fbf1-cda9-45ad-9cb9-af56f8e539ef",
+          "alt": "ผมเดินบนสันเขาท่ามกลางภูเขาและทะเลหมอก",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/c1c3fbf1-cda9-45ad-9cb9-af56f8e539ef/mxkgzu05.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 196276,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/c1c3fbf1-cda9-45ad-9cb9-af56f8e539ef/mxkgzu05-500.webp",
+            "1000": "2026/c1c3fbf1-cda9-45ad-9cb9-af56f8e539ef/mxkgzu05-1000.webp"
+          },
+          "createdAt": "2026-12-12T13:48:21.957266+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-08",
+          "takenTime": "07:29",
+          "updatedAt": "2026-12-12T13:48:21.957266+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "07e1d28e-69cc-40ff-84e3-4601e6ee85ac",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/07e1d28e-69cc-40ff-84e3-4601e6ee85ac/mxkiaxv6.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 420522,
+          "focus": null,
+          "width": 1333,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/07e1d28e-69cc-40ff-84e3-4601e6ee85ac/mxkiaxv6-500.webp",
+            "1000": "2026/07e1d28e-69cc-40ff-84e3-4601e6ee85ac/mxkiaxv6-1000.webp"
+          },
+          "createdAt": "2026-12-12T14:25:23.088147+00:00",
+          "legacyKey": null,
+          "takenDate": "2026-12-07",
+          "takenTime": "11:20",
+          "updatedAt": "2026-12-12T14:25:23.088147+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "20d53a4c-ec31-492f-b755-7a7fa981964b",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/20d53a4c-ec31-492f-b755-7a7fa981964b/mxkijt3u.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 68518,
+          "focus": null,
+          "width": 1500,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/20d53a4c-ec31-492f-b755-7a7fa981964b/mxkijt3u-500.webp",
+            "1000": "2026/20d53a4c-ec31-492f-b755-7a7fa981964b/mxkijt3u-1000.webp"
+          },
+          "createdAt": "2026-12-12T14:31:54.417075+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T14:31:54.417075+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "ac94b101-222e-4fdc-b0f2-7911ca820be1",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/ac94b101-222e-4fdc-b0f2-7911ca820be1/mxkirqex.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 83548,
+          "focus": null,
+          "width": 960,
+          "camera": "",
+          "height": 1706,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/ac94b101-222e-4fdc-b0f2-7911ca820be1/mxkirqex-500.webp",
+            "1000": "2026/ac94b101-222e-4fdc-b0f2-7911ca820be1/mxkirqex-1000.webp"
+          },
+          "createdAt": "2026-12-12T14:38:01.977989+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T14:38:01.977989+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "fa1ad95b-2fac-4afe-aeca-065255e2caaa",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/fa1ad95b-2fac-4afe-aeca-065255e2caaa/mxkirry0.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 85840,
+          "focus": null,
+          "width": 960,
+          "camera": "",
+          "height": 1706,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/fa1ad95b-2fac-4afe-aeca-065255e2caaa/mxkirry0-500.webp",
+            "1000": "2026/fa1ad95b-2fac-4afe-aeca-065255e2caaa/mxkirry0-1000.webp"
+          },
+          "createdAt": "2026-12-12T14:38:03.957786+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T14:38:03.957786+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "5e9fe1ee-289a-4311-a943-131e0469534c",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/5e9fe1ee-289a-4311-a943-131e0469534c/mxkit32b.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 151284,
+          "focus": null,
+          "width": 1080,
+          "camera": "",
+          "height": 1920,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/5e9fe1ee-289a-4311-a943-131e0469534c/mxkit32b-500.webp",
+            "1000": "2026/5e9fe1ee-289a-4311-a943-131e0469534c/mxkit32b-1000.webp"
+          },
+          "createdAt": "2026-12-12T14:39:05.837462+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T14:39:05.837462+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "7cec7d03-a26c-437c-a454-60d12c0f640c",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/7cec7d03-a26c-437c-a454-60d12c0f640c/mxkit5bd.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 203144,
+          "focus": null,
+          "width": 1080,
+          "camera": "",
+          "height": 1920,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/7cec7d03-a26c-437c-a454-60d12c0f640c/mxkit5bd-500.webp",
+            "1000": "2026/7cec7d03-a26c-437c-a454-60d12c0f640c/mxkit5bd-1000.webp"
+          },
+          "createdAt": "2026-12-12T14:39:08.394517+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T14:39:08.394517+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "af528005-a18a-4d86-8409-b66dc48955fd",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/af528005-a18a-4d86-8409-b66dc48955fd/mxkiuzkr.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 582272,
+          "focus": null,
+          "width": 2000,
+          "camera": "",
+          "height": 912,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/af528005-a18a-4d86-8409-b66dc48955fd/mxkiuzkr-500.webp",
+            "1000": "2026/af528005-a18a-4d86-8409-b66dc48955fd/mxkiuzkr-1000.webp"
+          },
+          "createdAt": "2026-12-12T14:40:37.4188+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T14:40:37.4188+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "3c86e0ee-0e75-44ca-883f-2668e4831fb1",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/3c86e0ee-0e75-44ca-883f-2668e4831fb1/mxkj57co.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 254164,
+          "focus": null,
+          "width": 1501,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/3c86e0ee-0e75-44ca-883f-2668e4831fb1/mxkj57co-500.webp",
+            "1000": "2026/3c86e0ee-0e75-44ca-883f-2668e4831fb1/mxkj57co-1000.webp"
+          },
+          "createdAt": "2026-12-12T14:48:34.593614+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T14:48:34.593614+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "2f39cb56-2c26-4769-b994-3a6bd66256d0",
+          "alt": "มุมสูงจากโดรน: แนวสันเขาผาหลังวาฬ กับพวกเราที่ขอบผา",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/2f39cb56-2c26-4769-b994-3a6bd66256d0/mxkl5yji.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 298538,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/2f39cb56-2c26-4769-b994-3a6bd66256d0/mxkl5yji-500.webp",
+            "1000": "2026/2f39cb56-2c26-4769-b994-3a6bd66256d0/mxkl5yji-1000.webp"
+          },
+          "createdAt": "2026-12-12T15:45:07.246828+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T15:45:07.246828+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "b2e1ac13-01ce-4d9c-8da2-fe846c19a76d",
+          "alt": "มุมสูงจากโดรน: พวกเราบนยอดเนิน เหนือทะเลหมอก",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/b2e1ac13-01ce-4d9c-8da2-fe846c19a76d/mxkl61ou.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 706436,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/b2e1ac13-01ce-4d9c-8da2-fe846c19a76d/mxkl61ou-500.webp",
+            "1000": "2026/b2e1ac13-01ce-4d9c-8da2-fe846c19a76d/mxkl61ou-1000.webp"
+          },
+          "createdAt": "2026-12-12T15:45:16.299262+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T15:45:16.299262+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "e1791900-e6fc-4857-ac43-ba3e5ed97d4c",
+          "alt": "มุมบนลงล่างจากโดรน: พวกเรายืนล้อมวงบนทุ่งหญ้า",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/e1791900-e6fc-4857-ac43-ba3e5ed97d4c/mxkl68nn.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 974644,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/e1791900-e6fc-4857-ac43-ba3e5ed97d4c/mxkl68nn-500.webp",
+            "1000": "2026/e1791900-e6fc-4857-ac43-ba3e5ed97d4c/mxkl68nn-1000.webp"
+          },
+          "createdAt": "2026-12-12T15:45:31.603972+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T15:45:31.603972+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "0ad47ec5-b577-45c9-9479-e3b0f4cb80a0",
+          "alt": "มุมสูงจากโดรน: ทางเดินไปตามสันเขา",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/0ad47ec5-b577-45c9-9479-e3b0f4cb80a0/mxkl6kgm.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 591488,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/0ad47ec5-b577-45c9-9479-e3b0f4cb80a0/mxkl6kgm-500.webp",
+            "1000": "2026/0ad47ec5-b577-45c9-9479-e3b0f4cb80a0/mxkl6kgm-1000.webp"
+          },
+          "createdAt": "2026-12-12T15:45:41.372863+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T15:45:41.372863+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "ce552a7e-463d-4f0b-bbfc-37a086874826",
+          "alt": "พวกเราเต้นบนสันเขาผาหลังวาฬ ภาพที่ 1",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/ce552a7e-463d-4f0b-bbfc-37a086874826/mxkl6s1v.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 169828,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/ce552a7e-463d-4f0b-bbfc-37a086874826/mxkl6s1v-500.webp",
+            "1000": "2026/ce552a7e-463d-4f0b-bbfc-37a086874826/mxkl6s1v-1000.webp"
+          },
+          "createdAt": "2026-12-12T15:45:46.909748+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T15:45:46.909748+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "f1869fa1-8768-4876-ba4a-127a45b10126",
+          "alt": "พวกเราเต้นบนสันเขาผาหลังวาฬ ภาพที่ 2",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/f1869fa1-8768-4876-ba4a-127a45b10126/mxkl6w9i.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 184306,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/f1869fa1-8768-4876-ba4a-127a45b10126/mxkl6w9i-500.webp",
+            "1000": "2026/f1869fa1-8768-4876-ba4a-127a45b10126/mxkl6w9i-1000.webp"
+          },
+          "createdAt": "2026-12-12T15:45:51.897184+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T15:45:51.897184+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "a1ffce5b-86ed-4ce3-b4cd-8b6e58efc10b",
+          "alt": "พวกเราเต้นบนสันเขาผาหลังวาฬ ภาพที่ 3",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/a1ffce5b-86ed-4ce3-b4cd-8b6e58efc10b/mxkl7053.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 183818,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/a1ffce5b-86ed-4ce3-b4cd-8b6e58efc10b/mxkl7053-500.webp",
+            "1000": "2026/a1ffce5b-86ed-4ce3-b4cd-8b6e58efc10b/mxkl7053-1000.webp"
+          },
+          "createdAt": "2026-12-12T15:45:57.184523+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T15:45:57.184523+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "6923884b-9ef9-4dd9-9e4d-cbb9c6a47912",
+          "alt": "พวกเราเต้นบนสันเขาผาหลังวาฬ ภาพที่ 4",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/6923884b-9ef9-4dd9-9e4d-cbb9c6a47912/mxkl7471.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 164268,
+          "focus": null,
+          "width": 1125,
+          "camera": "",
+          "height": 2000,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/6923884b-9ef9-4dd9-9e4d-cbb9c6a47912/mxkl7471-500.webp",
+            "1000": "2026/6923884b-9ef9-4dd9-9e4d-cbb9c6a47912/mxkl7471-1000.webp"
+          },
+          "createdAt": "2026-12-12T15:46:02.037265+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T15:46:02.037265+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "9b12ed00-b2de-4d01-a3e8-c2923fed63fc",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/9b12ed00-b2de-4d01-a3e8-c2923fed63fc/mxklptau.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 388528,
+          "focus": null,
+          "width": 1477,
+          "camera": "",
+          "height": 1108,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/9b12ed00-b2de-4d01-a3e8-c2923fed63fc/mxklptau-500.webp",
+            "1000": "2026/9b12ed00-b2de-4d01-a3e8-c2923fed63fc/mxklptau-1000.webp"
+          },
+          "createdAt": "2026-12-12T16:00:33.175163+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T16:00:33.175163+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "a2a28eb0-83ab-4645-afc2-e667857c080b",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/a2a28eb0-83ab-4645-afc2-e667857c080b/mxklq2wb.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 159962,
+          "focus": null,
+          "width": 1108,
+          "camera": "",
+          "height": 1477,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/a2a28eb0-83ab-4645-afc2-e667857c080b/mxklq2wb-500.webp",
+            "1000": "2026/a2a28eb0-83ab-4645-afc2-e667857c080b/mxklq2wb-1000.webp"
+          },
+          "createdAt": "2026-12-12T16:00:44.474273+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T16:00:44.474273+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "b60e0ee4-77ef-4691-a0cf-202c17e1c436",
+          "alt": "ผมยืนมองพระอาทิตย์ขึ้นเหนือทิวเขาม่อนจอง",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/b60e0ee4-77ef-4691-a0cf-202c17e1c436/mxlg2wsg.webp",
+          "tags": [],
+          "album": null,
+          "bytes": 114474,
+          "focus": "28% 60%",
+          "width": 1920,
+          "camera": "",
+          "height": 1080,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {
+            "500": "2026/b60e0ee4-77ef-4691-a0cf-202c17e1c436/mxlg2wsg-500.webp",
+            "1000": "2026/b60e0ee4-77ef-4691-a0cf-202c17e1c436/mxlg2wsg-1000.webp"
+          },
+          "createdAt": "2026-12-13T06:10:32.201271+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-13T06:10:32.201271+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "1168abee-a694-4823-aecb-2de923b3bf95",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/753f66f8-6a4f-4edf-832f-3dae19f8e9f7/poster.webp",
+          "tags": [
+            "poster"
+          ],
+          "album": null,
+          "bytes": 312042,
+          "focus": null,
+          "width": 720,
+          "camera": "",
+          "height": 1280,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {},
+          "createdAt": "2026-12-12T13:48:17.761178+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T13:48:17.761178+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "5c159358-546c-4c96-a068-b8c5d95bce1b",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/9143295e-eff6-4600-a349-77b865b3aa31/poster.webp",
+          "tags": [
+            "poster"
+          ],
+          "album": null,
+          "bytes": 157848,
+          "focus": null,
+          "width": 720,
+          "camera": "",
+          "height": 1280,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {},
+          "createdAt": "2026-12-12T13:47:52.330836+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-12T13:47:52.330836+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "74176734-4737-4788-bc34-039959c59535",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/27c4abcb-f92f-490a-b740-1301c81d431a/poster.webp",
+          "tags": [
+            "poster"
+          ],
+          "album": null,
+          "bytes": 93708,
+          "focus": null,
+          "width": 1080,
+          "camera": "",
+          "height": 1920,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {},
+          "createdAt": "2026-12-11T09:04:56.967537+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T09:04:56.967537+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "2f4182dc-de2f-4095-82e6-8a5a3bd88458",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/bddd2f32-5a05-4c5c-a529-3a1362611bb6/poster.webp",
+          "tags": [
+            "poster"
+          ],
+          "album": null,
+          "bytes": 38546,
+          "focus": null,
+          "width": 2160,
+          "camera": "",
+          "height": 3840,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {},
+          "createdAt": "2026-12-11T08:52:33.234366+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T08:52:33.234366+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "3fdf6ac8-842c-41fa-b86f-16791e5e8371",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/06b43cfd-668c-4ff1-8d9a-2b1e48d89c26/poster.webp",
+          "tags": [
+            "poster"
+          ],
+          "album": null,
+          "bytes": 65172,
+          "focus": null,
+          "width": 1080,
+          "camera": "",
+          "height": 1920,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {},
+          "createdAt": "2026-12-11T07:10:21.322182+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T07:10:21.322182+00:00",
+          "originalPath": null
+        },
+        {
+          "id": "0446bead-f30f-49e8-8bb5-ed62c28a818b",
+          "alt": "",
+          "kind": "image",
+          "mime": "image/webp",
+          "note": "",
+          "path": "2026/c1484e69-771b-47a8-a188-d537f5f934f5/poster.webp",
+          "tags": [
+            "poster"
+          ],
+          "album": null,
+          "bytes": 223412,
+          "focus": null,
+          "width": 1080,
+          "camera": "",
+          "height": 1920,
+          "tripId": "03a88145-62d5-49ab-90be-c091b1e2919c",
+          "caption": "",
+          "location": "",
+          "posterId": null,
+          "variants": {},
+          "createdAt": "2026-12-11T07:06:27.093274+00:00",
+          "legacyKey": null,
+          "takenDate": null,
+          "takenTime": null,
+          "updatedAt": "2026-12-11T07:06:27.093274+00:00",
+          "originalPath": null
+        }
+      ],
+      "notes": {
+        "lede": "สำหรับใครที่อยากไปสัมผัสความสวยงามของดอยม่อนจอง แต่ยังไม่รู้ว่าจะเริ่มต้นอย่างไร ผมอยากแนะนำการเดินทางกับทุลักทุเลทริปครับ\n\nทริปนี้เป็นครั้งแรกที่ผมลองเปิดใจเดินทางกับกลุ่มคนที่ไม่เคยรู้จักกันมาก่อน จากความกังวลในตอนแรก กลับกลายเป็นหนึ่งในการเดินทางที่สนุกและน่าจดจำมาก ๆ ทั้งการดูแลของทีมงาน อาหารระหว่างทริป และความเป็นกันเองของเพื่อนร่วมทาง\n\nสำหรับใครที่ไม่มีเพื่อนไปด้วย ผมอยากบอกว่าไม่ต้องรอแล้วครับ ลองออกเดินทางดูสักครั้ง บางทีเราอาจได้พบเพื่อนใหม่ระหว่างทางก็ได้",
+        "facts": [
+          [
+            "สถานที่",
+            "ดอยม่อนจอง อำเภออมก๋อย จังหวัดเชียงใหม่"
+          ],
+          [
+            "วันที่เดินทาง",
+            "7–8 ธันวาคม 2569"
+          ],
+          [
+            "ระยะเวลาทริป",
+            "2 วัน 1 คืน"
+          ],
+          [
+            "ผู้จัดทริป",
+            "ทุลักทุเลทริป"
+          ],
+          [
+            "ค่าทริป",
+            "3,000 บาท/คน"
+          ],
+          [
+            "เงินมัดจำ",
+            "1,500 บาท"
+          ],
+          [
+            "การเดินทางขึ้นดอย",
+            "รถ 4x4 และเดินเท้า"
+          ],
+          [
+            "ระยะเดินเท้า ไป–กลับ",
+            "12.63 กม. (วัดด้วย Garmin)"
+          ],
+          [
+            "เวลาเดินจริง ไป–กลับ",
+            "4 ชม. 46 นาที ไม่รวมเวลาพัก · เฉลี่ย 22 นาที 41 วินาที ต่อ กม."
+          ],
+          [
+            "ที่พัก",
+            "กางเต็นท์บนดอยม่อนจอง"
+          ],
+          [
+            "น้ำหนักสัมภาระของผม",
+            "ประมาณ 15 กิโลกรัม"
+          ],
+          [
+            "ระดับความยาก",
+            "มีทางชัน ควรเตรียมร่างกายก่อนเดินทาง"
+          ]
+        ],
+        "route": {
+          "d": "M151.5 18L157 18.5L163.5 26L174.5 50L173.5 63L179.5 68L179.5 77L177.5 81L184.5 86L186.5 89L188.5 98L193.5 105L195.5 118L197.5 122L197.5 129L190 136.5L179 140.5L168.5 148L165.5 156L164.5 165L159 173.5L150 179.5L138 190.5L134 191.5L124 198.5L115 196.5L105.5 206L103.5 222L104.5 235L102.5 242L98.5 247L99.5 256L107.5 264L109.5 269L110.5 275L108.5 279L98 287.5L84 291.5L70 300.5L53 301.5L42 308.5L40.5 311L39.5 325L36.5 328L35.5 332L30.5 337L30.5 341L28.5 345L36.5 365L38.5 380L36.5 408L39.5 413L40.5 425L35.5 441L38.5 450L45.5 456L51.5 465L52.5 476L50.5 488L43.5 497L38.5 500L36.5 505L46.5 516L49.5 521L51.5 529L65.5 547L65.5 554L61.5 565L58 569.5L51.5 574L49.5 583L43.5 592L45.5 598L51.5 602L56.5 612L55.5 629L59.5 637L65 639.5L71.5 646L73 649.5L85 651.5L98.5 665L98.5 670L102.5 677L106 678.5L111 684.5L119 688.5L130.5 701L130.5 707L126.5 716L126.5 719L131.5 728L131.5 731L137 736.5L156 736.5L161 738.5L162.5 741L161 746.5L157 748.5L149 747.5L143 748.5L137 751.5L129 758.5L121 759.5L117 757.5L107 757.5L105.5 760L109.5 771L121.5 795L125.5 810L138.5 827L144.5 844L154.5 857L159.5 867L160.5 888L173.5 905L177.5 917L183.5 922L185.5 927L186.5 936L190.5 946L202.5 961L204.5 964L204.5 967L209.5 972L210.5 981L217.5 997L217.5 1000L227.5 1019L226.5 1028L227.5 1034L233.5 1039L233.5 1041L232.5 1048L233.5 1064L240.5 1074L241.5 1079L246.5 1087L246.5 1090L243.5 1094L243.5 1101L241.5 1104L239 1105.5L232.5 1104L231.5 1102L232.5 1086L222.5 1067L220.5 1053L221.5 1044L216.5 1037L215.5 1020L207.5 1005L199.5 984L198.5 977L195.5 974L191.5 965L185.5 959L179.5 950L175.5 939L173.5 928L169.5 925L164.5 915L163.5 910L156.5 903L155.5 900L149.5 893L147.5 884L149.5 873L144.5 862L139.5 857L132.5 846L121.5 823L116.5 818L109.5 797L98.5 774L93.5 761L93.5 752L100 746.5L104.5 745L96.5 737L94.5 724L85.5 712L80.5 701L69.5 690L66.5 679L60.5 671L51.5 646L43.5 631L44.5 614L37.5 607L31.5 593L31.5 587L40.5 574L39.5 573L40.5 566L46 563.5L51.5 558L53.5 552L51.5 550L51.5 547L41.5 535L38.5 526L27.5 515L24.5 508L25.5 496L28 491.5L38.5 485L40.5 481L39.5 476L41.5 472L38.5 465L27.5 454L23.5 440L27.5 430L27.5 416L24.5 411L26.5 375L24.5 370L24.5 365L21.5 360L20.5 354L17.5 350L17.5 340L19.5 331L24.5 327L27.5 320L28.5 305L36 297.5L38 297.5L51 289.5L67 288.5L85 277.5L94 276.5L98.5 272L88.5 262L86.5 248L86.5 245L91.5 237L92.5 208L97.5 189L111 176.5L118 174.5L124.5 170L127.5 164L127.5 160L129.5 156L133.5 153L137.5 142L135.5 129L131.5 124L130.5 120L131.5 111L130.5 101L134.5 87L143.5 70L145.5 57L147.5 54L145.5 44L149.5 36L149.5 29L147.5 27L147.5 22ZM158 43.5L156.5 46L158.5 56L154.5 68L154.5 73L151.5 81L148.5 84L141.5 103L142.5 104L141.5 119L145.5 124L149.5 143L146.5 148L143.5 158L138.5 164L137.5 170L131.5 180L133 180.5L142 172.5L152.5 164L154.5 160L153.5 156L158.5 142L171 132.5L178 128.5L183 127.5L186.5 124L183.5 111L177.5 101L177.5 97L166.5 84L167.5 73L162.5 67L163.5 52L159.5 44ZM69 660.5L68.5 662L74.5 670L80.5 685L90.5 696L95.5 707L104.5 718L106.5 731L122 745.5L125 746.5L127 744.5L127.5 743L121.5 737L120.5 732L115.5 725L115.5 713L118.5 708L118.5 705L112 697.5L106 694.5L92.5 682L88.5 676L87.5 670L79 661.5Z",
+          "note": "Garmin · ไป–กลับ · ไม่รวมเวลาพัก",
+          "stats": [
+            [
+              "12.63",
+              "กม."
+            ],
+            [
+              "4:46:19",
+              "เวลาเดิน"
+            ],
+            [
+              "22:41",
+              "นาที/กม."
+            ]
+          ],
+          "viewBox": "0 0 269 1122"
+        },
+        "split": [],
+        "places": [
+          {
+            "key": "place-1",
+            "area": "อมก๋อย · เชียงใหม่",
+            "name": "เชียงใหม่ ม่อนจอง",
+            "embed": "https://www.google.com/maps?q=17.5689945,98.5238601&z=14&output=embed",
+            "coordinates": "17.5689945, 98.5238601"
+          }
+        ],
+        "aliases": {},
+        "mapNote": "แผนที่นี้แสดงจุดสำคัญตามลำดับการเดินทางของผม เส้นทางขึ้นดอยต้องใช้รถ 4x4 และเดินเท้าในบางช่วง ควรเดินทางตามคำแนะนำของเจ้าหน้าที่ ไกด์ และผู้จัดทริป",
+        "contacts": [
+          {
+            "desc": "ผู้จัดทริปม่อนจอง 2 วัน 1 คืน  @tulaktuletrip  LINE: @tulaktule  เลขใบอนุญาตนำเที่ยวที่ระบุในโปรไฟล์: 22/00891",
+            "host": "",
+            "href": "https://www.instagram.com/tulaktuletrip/",
+            "title": "ติดต่อและจองทริป",
+            "external": true
+          }
+        ],
+        "expenses": [
+          {
+            "note": "",
+            "label": "ค่าทริปต่อคน",
+            "amount": "3,000"
+          }
+        ],
+        "sections": [
+          {
+            "en": "",
+            "html": "ขั้นตอนการจองจากประสบการณ์ของผม\n\n1. ติดต่อสอบถามและเลือกรอบเดินทางที่ต้องการ\n2. ชำระเงินมัดจำ 1,500 บาท\n3. รอทางผู้จัดทริปดำเนินการลงทะเบียนขึ้นดอยม่อนจอง\n4. หากลงทะเบียนได้สำเร็จ ให้ชำระเงินส่วนที่เหลืออีก 1,500 บาท\n5. หากไม่สามารถลงทะเบียนได้ทัน ทางผู้จัดทริปจะคืนเงินมัดจำ\n\nรวมค่าทริปทั้งหมด 3,000 บาทต่อคน\n\nแนะนำให้ติดตามประกาศรอบเดินทางล่วงหน้า และสอบถามเงื่อนไขการคืนเงินกับผู้จัดทริปอีกครั้งก่อนชำระเงิน",
+            "kind": "html",
+            "title": "การจองทริปม่อนจอง",
+            "anchor": "note-1"
+          },
+          {
+            "en": "",
+            "html": "การเดินทางครั้งนี้เริ่มต้นจากตัวเมืองเชียงใหม่ มุ่งหน้าไปยังอำเภออมก๋อย จากนั้นเดินทางไปลงทะเบียนและต่อรถไปยังบ้านมูเซอ ก่อนเปลี่ยนเป็นรถ 4x4 ของชาวบ้านเพื่อเดินทางไปยังจุดเริ่มเดินขึ้นดอยม่อนจอง\n\nเส้นทางรถ 4x4 ค่อนข้างขรุขระและใช้เวลาพอสมควร ใครที่เมารถง่ายแนะนำให้เตรียมตัวไว้ด้วยครับ เพราะอาจจะระบมกันตั้งแต่ยังไม่ได้เริ่มเดินขึ้นดอยเลย ",
+            "kind": "html",
+            "title": "การเดินทาง",
+            "anchor": "note-2"
+          },
+          {
+            "en": "",
+            "html": "เส้นทางเดินขึ้นดอยม่อนจองมีช่วงที่ค่อนข้างชัน โดยเฉพาะเนินหมาหอบ ซึ่งเป็นช่วงที่ใช้พลังงานเยอะที่สุดสำหรับผม\n\nก่อนเดินทาง ผมออกกำลังกายประมาณ 5–6 วันต่อสัปดาห์ เพราะตั้งใจจะแบกสัมภาระน้ำหนักประมาณ 15 กิโลกรัมขึ้นไปด้วยตัวเอง\n\nแนะนำให้ฝึกความแข็งแรงของกล้ามเนื้อขา ฝึกเดินขึ้นลงทางลาดชัน และฝึกเดินโดยสะพายกระเป๋าก่อนออกเดินทางจริง โดยเฉพาะช่วงขาลงควรเดินอย่างระมัดระวัง เพราะหัวเข่าต้องรับภาระมากขึ้น\n\nไม่จำเป็นต้องแข่งกับใครครับ เดินในจังหวะของตัวเองและมีความสุขกับธรรมชาติระหว่างทางก็พอ",
+            "kind": "html",
+            "title": "การเตรียมร่างกาย",
+            "anchor": "note-3"
+          },
+          {
+            "en": "",
+            "html": "เนื่องจากเป็นการเดินป่าและพักค้างคืนบนดอย ควรเตรียมอุปกรณ์ให้เหมาะสมกับสภาพอากาศและสัมภาระที่ต้องแบก\n\n- กระเป๋าเดินป่าที่กระจายน้ำหนักได้ดี\n- เต็นท์และแผ่นรองนอน\n- ถุงนอนที่มี Comfort Rating เหมาะกับอุณหภูมิ\n- เสื้อกันหนาวและเสื้อกันลม\n- รองเท้าเดินป่าที่มีพื้นยึดเกาะดี\n- ไฟฉายคาดหัว\n- ไม้เท้าเดินป่า\n- น้ำดื่มและอาหารเติมพลัง\n- พาวเวอร์แบงก์\n- ยาประจำตัวและอุปกรณ์ปฐมพยาบาล\n- กล้องและแบตเตอรี่สำรองสำหรับเก็บความทรงจำ\n\nสำหรับผมใช้ถุงนอนที่ระบุอุณหภูมิ 0°C แล้วรู้สึกว่าอบอุ่นและนอนหลับสบายมากครับ แต่ควรตรวจสอบสภาพอากาศและอุณหภูมิที่ถุงนอนรองรับจริงก่อนเดินทางด้วย\n\nอย่าลืมสอบถามผู้จัดทริปก่อนว่า มีอุปกรณ์อะไรจัดเตรียมไว้ให้แล้วบ้าง จะได้ไม่ต้องซื้อหรือแบกของเกินความจำเป็นเหมือนผม",
+            "kind": "html",
+            "title": "อุปกรณ์ที่ควรเตรียม",
+            "anchor": "note-4"
+          },
+          {
+            "en": "",
+            "html": "สำหรับผม ประทับใจทริปนี้มากครับ จากตอนแรกที่กังวลว่าจะเข้ากับคนอื่นได้ไหม กลายเป็นว่าทุกคนเป็นกันเองมากจนความกังวลหายไปหมดเลย\n\nเรื่องอาหารก็เป็นอีกอย่างที่ประทับใจ ทั้งชาบูบนดอย กาแฟร้อน ๆ ระหว่างรอชมพระอาทิตย์ขึ้นที่ผาหัวสิงห์ และข้าวแกงกะหรี่ไก่ทอด ขนมจีบ ซาลาเปา ก่อนเดินทางกลับ\n\nเป็นทริปที่ไม่ได้มีดีแค่จุดหมายปลายทาง แต่ยังมีผู้คนและบรรยากาศระหว่างทางที่ทำให้การเดินทางครั้งนี้พิเศษขึ้นไปอีก\n\nสำหรับใครที่อยากเริ่มต้นเดินป่า หรืออยากลองออกเดินทางกับเพื่อนใหม่ ๆ ผมว่าการเดินทางแบบนี้เป็นอีกหนึ่งประสบการณ์ที่น่าลองครับ",
+            "kind": "html",
+            "title": "ความประทับใจต่อทุลักทุเลทริป",
+            "anchor": "note-5"
+          }
+        ],
+        "splitNote": "ค่าทริปเป็นราคาต่อคน ไม่ต้องหารกับผู้ร่วมเดินทาง",
+        "disclaimer": "ข้อมูลทั้งหมดอ้างอิงจากประสบการณ์เดินทางของผมในวันที่ 7–8 ธันวาคม 2569 ราคา รอบเดินทาง และเงื่อนไขการจองอาจเปลี่ยนแปลงได้ แนะนำให้สอบถามกับทางทุลักทุเลทริปโดยตรงก่อนจอง",
+        "expensesBefore": "ทริปม่อนจองครั้งนี้ผมเดินทางกับทุลักทุเลทริป โดยมีค่าทริปทั้งหมด 3,000 บาทต่อคน แบ่งชำระเป็นเงินมัดจำและเงินส่วนที่เหลือหลังจากลงทะเบียนสำเร็จ ค่าใช้จ่ายนี้ยังไม่รวมอุปกรณ์เดินป่าส่วนตัวและค่าใช้จ่ายเพิ่มเติมอื่น ๆ ของผม"
+      },
+      "ending": {
+        "photo": {
+          "mediaId": "c1c3fbf1-cda9-45ad-9cb9-af56f8e539ef"
+        },
+        "title": "แล้วเจอกันใหม่นะ ม่อนจอง",
+        "heading": "Epilogue",
+        "prelude": [
+          [
+            "บางครั้งการเปิดใจให้กับสิ่งที่ไม่คุ้นเคย ก็พาเราไปพบความสุขในแบบที่ไม่เคยรู้จัก<br><i>Sometimes, stepping beyond the familiar leads us to a kind of happiness we never knew existed.</i>"
+          ]
+        ],
+        "signoff": "อย่าลืมออกไปใช้ชีวิตกันนะครับ :)",
+        "stanzas": [
+          [
+            "ขอบคุณทุลักทุเลทริป ที่ดูแลพวกเราเป็นอย่างดีตลอดการเดินทาง"
+          ],
+          [
+            "ขอบคุณพี่ ๆ และทุกคนที่ได้มาร่วมสร้างความทรงจำดี ๆ ด้วยกัน"
+          ],
+          [
+            "ขอบคุณตัวเองที่ยังคงมีความสุขกับการออกเดินทางและการค้นพบสิ่งใหม่ ๆ"
+          ],
+          [
+            "และขอบคุณนะ ม่อนจอง",
+            "ดีใจมากที่ปีนี้เราได้เจอกันสักที"
+          ],
+          [
+            "แล้วเจอกันใหม่ครับ"
+          ]
+        ]
+      },
+      "schema": 1,
+      "gallery": []
+    },
     {
       "days": [
         {
